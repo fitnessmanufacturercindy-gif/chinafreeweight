@@ -77,7 +77,6 @@ const portugueseRoutes = [
   "/pt/blog/anilha-olimpica-vs-padrao",
   "/pt/blog/lista-equipamentos-academia-profissional",
   "/pt/blog/planejamento-area-pesos-livres"
-  ,"/pt/produtos/racks-e-bancos"
   ,"/pt/produtos/acessorios-de-academia"
   ,"/pt/fabricante/halteres-sextavados-de-borracha"
   ,"/pt/produtos/halteres/halter-ferro-fundido"
@@ -132,7 +131,6 @@ const portugueseRoutesWithSpanish = new Set([
   "/pt/blog/lista-equipamentos-academia-profissional",
   "/pt/blog/planejamento-area-pesos-livres",
   "/pt/projetos",
-  "/pt/produtos/racks-e-bancos",
   "/pt/produtos/acessorios-de-academia",
   "/pt/fabricante/halteres-sextavados-de-borracha",
   "/pt/produtos/halteres/halter-ferro-fundido",
@@ -169,7 +167,6 @@ const spanishRoutes = [
   "/es/blog/lista-equipos-gimnasio-profesional",
   "/es/blog/planificar-zona-peso-libre",
   "/es/proyectos",
-  "/es/productos/racks-y-bancos",
   "/es/productos/accesorios-de-gimnasio",
   "/es/fabricante/mancuernas-hexagonales-de-goma",
   "/es/blog/como-elegir-mancuernas-para-gimnasio-profesional",
@@ -200,7 +197,6 @@ const spanishRoutesWithEnglish = new Set([
   "/es/blog",
   "/es/blog/como-elegir-fabricante-equipos-fitness",
   "/es/proyectos",
-  "/es/productos/racks-y-bancos",
   "/es/productos/accesorios-de-gimnasio",
   "/es/fabricante/mancuernas-hexagonales-de-goma",
   "/es/blog/como-elegir-mancuernas-para-gimnasio-profesional",

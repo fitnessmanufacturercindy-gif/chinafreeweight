@@ -1829,10 +1829,10 @@ test("legacy redirects land on published pages without hiding live routes or cha
 });
 
 test("legacy exhibition image URLs redirect permanently to existing AVIF files", () => {
-  assert.equal(legacyAssetRedirects.length, 3);
+  assert.equal(legacyAssetRedirects.filter(({ source }) => !source.endsWith("/")).length, 3);
   for (const { source, destination, permanent } of legacyAssetRedirects) {
-    assert.match(source, /\.avif-\d+$/);
-    assert.equal(destination, source.replace(/-\d+$/, ""));
+    assert.match(source, /\.avif-\d+\/?$/);
+    assert.equal(destination, source.replace(/-\d+\/?$/, ""));
     assert.equal(permanent, true);
     assert.ok(existsSync(`public${destination}`), destination);
   }

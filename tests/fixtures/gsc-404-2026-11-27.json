@@ -1,0 +1,1640 @@
+[
+  {
+    "sourcePath": "/ar",
+    "expectedStatus": 200,
+    "expectedTargetPath": null,
+    "action": "none",
+    "category": "other"
+  },
+  {
+    "sourcePath": "/assets/exhibitions/pbf-exhibition-01.avif-0",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/assets/exhibitions/pbf-exhibition-01.avif",
+    "action": "308",
+    "category": "asset/file path (malformed carousel key)"
+  },
+  {
+    "sourcePath": "/assets/exhibitions/pbf-exhibition-05.avif-4",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/assets/exhibitions/pbf-exhibition-05.avif",
+    "action": "308",
+    "category": "asset/file path (malformed carousel key)"
+  },
+  {
+    "sourcePath": "/assets/exhibitions/pbf-exhibition-07.avif-15",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/assets/exhibitions/pbf-exhibition-07.avif",
+    "action": "308",
+    "category": "asset/file path (malformed carousel key)"
+  },
+  {
+    "sourcePath": "/blog",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/resources",
+    "action": "308",
+    "category": "old URL structure"
+  },
+  {
+    "sourcePath": "/blogg",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/blogg",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/contato",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/contato",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/contatti",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/contatti",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches category index)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/cable-crossover-bodenplatten",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/cable-crossover-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/cable-crossover-station",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-aufbewahrung",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-drei-stationen",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-einzelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-fuenf-stationen",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-klappbar-wand",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-sechs-saeulen",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/functional-trainer-wandmontage",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/half-rack-kniebeugen",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/hantelbank-flach-schraeg-negativ",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/hantelbank-gewerblich-verstellbar",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/home-gym-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/home-gym-rack-individuell",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/kabelzug-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/kompakte-hantelbank-verstellbar",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/kompaktes-kabelzug-power-rack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/multi-jungle-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/multi-jungle-trainingssystem",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/olympia-hantelbank-scheibenablage",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/power-rack-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/power-rack-vollrahmen",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/private-home-gym-rack-system",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/schwerlast-hantelbank-verstellbar",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/smith-kniebeugen-rack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/smith-machine",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/smith-machine-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/smith-rack-doppelzug",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/smith-trainer-doppelzug",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/trainingsrack-acht-saeulen",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/de/produkte/racks-hantelbaenke/verstellbare-hantelbank",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/produkte",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/du-an",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/du-an",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches category index)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/banco-ajustable-reforzado",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/banco-de-musculacion-ajustable",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/banco-inclinado-plano-declinado",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/banco-olimpico-con-almacenamiento-discos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/cruce-de-poleas-con-bases-de-suelo",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/entrenador-funcional-cable-cross",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/entrenador-funcional-de-seis-columnas",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/entrenador-funcional-plegable-de-pared",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/estacion-funcional-cinco-puestos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/estacion-funcional-tres-puestos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/estacion-multifuncional-multi-jungle",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/estructura-smith-para-sentadillas",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/jaula-de-potencia-compacta-con-poleas",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/jaula-potencia-entrenador-funcional",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/maquina-de-cruce-de-poleas",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/rack-personalizado-para-gimnasio-domestico",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/es/productos/racks-y-bancos/rack-smith-con-doble-polea",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fabbrica",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/fabbrica",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/fabrik",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/fabrik",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/fabryka",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/fabryka",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches category index)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/banc-incline-plat-decline",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/banc-musculation-reglable",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/banc-olympique-rangement-disques",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/banc-reglable-compact",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/banc-reglable-professionnel",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/banc-reglable-renforce",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/cable-crossover-plaques-sol",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/half-rack-squat",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/machine-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/power-rack-cadre-complet",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/power-rack-compact-poulies",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/power-rack-station-fonctionnelle",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/rack-entrainement-huit-colonnes",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/rack-home-gym-personnalise",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/rack-squat-smith",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/smith-machine-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/smith-machine-double-poulie",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/smith-machine-professionnelle",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/smith-rack-double-poulie",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/smith-station-fonctionnelle-trois-en-un",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-cable-cross",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-cinq-postes",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-individuelle",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-murale",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-murale-pliable",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-rangement",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-six-colonnes",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-fonctionnelle-trois-postes",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/station-multi-jungle",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/fr/produits/racks-bancs/systeme-rack-salle-privee",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/fr/produits",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/gym-flooring",
+    "expectedStatus": 404,
+    "expectedTargetPath": null,
+    "action": "404",
+    "category": "other"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/bench-adjustable-heavy-duty",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/bench-adjustable-komersial",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/bench-adjustable-kompak",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/bench-beban-adjustable",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/bench-incline-flat-decline",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/cable-crossover-dengan-floor-plate",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/full-rack-squat",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-cable-cross",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-dinding",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-home-gym",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-lima-stasiun",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-lipat-dinding",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/functional-trainer-satu-stasiun",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/half-rack-squat",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/mesin-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/multi-jungle-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/olympic-bench-dengan-penyimpanan-plate",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/power-rack-kabel-kompak",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/rack-home-gym-kustom",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/rack-latihan-delapan-kolom",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/sistem-rack-home-gym-premium",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/smith-functional-trainer-3-in-1",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/smith-machine",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/id/produk/rak-bangku/smith-machine-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches category index)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-a-parete",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-a-stazione-singola",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-a-tre-stazioni",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-cable-cross",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-con-stoccaggio",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-per-home-gym",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/functional-trainer-richiudibile-a-parete",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/half-rack-per-squat",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/macchina-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/panca-inclinabile-piana-e-declinabile",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/panca-olimpica-con-porta-dischi",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/power-rack-compatto-con-cavi",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/rack-personalizzato-per-home-gym",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/sistema-di-allenamento-multi-jungle",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/smith-functional-trainer-3-in-1",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/it/prodotti/rack-panche/telaio-smith-per-squat",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/adjustable-weight-bench",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/cable-crossover-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/cable-crossover-machine",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/commercial-adjustable-bench",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/compact-adjustable-bench",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/eight-column-training-rack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/heavy-duty-adjustable-bench",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/home-gym-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/incline-flat-decline-bench",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/single-station-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/storage-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/ko/products/racks-benches/three-in-one-smith-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/ko/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/kontak",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/kontak",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/kontakt",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/de/kontakt",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/lien-he",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/lien-he",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/manufacturer/weight-plate-manufacturer",
+    "expectedStatus": 410,
+    "expectedTargetPath": null,
+    "action": "410",
+    "category": "other"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/achtkoloms-training-rack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/cable-cross-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/floor-schijf-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/incline-flat-decline-fitnessbank",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/multi-jungle-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/opklapbare-wand-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/thuisfitness-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/wandgemonteerde-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/nl/producten/racks-banken/zware-duty-verstelbare-fitnessbank",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/oem-marka-wlasna",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/oem-marka-wlasna",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/oem-merek-sendiri",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/oem-merek-sendiri",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/pabrik",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/pabrik",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/pl/produkty/stojaki-lawki/brama-funkcjonalna-ze-storage",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/produkty",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pl/produkty/stojaki-lawki/half-rack-do-przysiadow",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/produkty",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pl/produkty/stojaki-lawki/maszyna-smitha-z-cable-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/produkty",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pl/produkty/stojaki-lawki/osmiokolumnowy-system-treningowy",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/produkty",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pl/produkty/stojaki-lawki/stojak-smitha-z-podwojnym-wyciagiem",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/produkty",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pl/produkty/stojaki-lawki/szesciokolumnowa-brama-funkcjonalna",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pl/produkty",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/prodotti",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/prodotti/manubri",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/it/prodotti/manubri",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/producten",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/producten/halterschijven",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/nl/producten/halterschijven",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/productos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/productos",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/products/racks-benches/cable-crossover-machine",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/products/racks-benches/six-column-functional-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/products/racks-benches/smith-squat-frame",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/products",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/produk",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/produk/dumbbell",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/id/produk/dumbbell",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/produkter",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/produkter/hantlar",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter/hantlar",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/produkter/viktskivor",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter/viktskivor",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/produtos/anilhas",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos/anilhas",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/produtos/halteres",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos/halteres",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/proyectos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/es/proyectos",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches category index)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/banco-ajustavel-reforcado",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/banco-olimpico-com-suporte-para-anilhas",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/half-rack-para-agachamento",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/power-rack-compacto-com-cabos",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/power-rack-treinador-funcional",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/sistema-de-rack-para-academia-particular",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/treinador-funcional-crossover",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/pt/produtos/racks-e-bancos/treinador-funcional-para-home-gym",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/pt/produtos",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/resources/cable-attachment-sku-compatibility-register",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/resources/are-cable-machine-attachments-universal",
+    "action": "308",
+    "category": "old language path or slug (renamed article)"
+  },
+  {
+    "sourcePath": "/san-pham",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/san-pham/banh-ta",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham/banh-ta",
+    "action": "308",
+    "category": "old language path or slug (unprefixed foreign slug)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/cable-cross-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/floor-plate-kabelkryss",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/half-frame-squatrack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/hel-frame-squatrack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/home-gym-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/incline-flat-decline-bench",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/justerbar-traningsbank",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/kabelkryss-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/kommersiell-justerbar-bank",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/kompakt-cable-power-rack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/kompakt-justerbar-bank",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/kundanpassad-home-gym-rack",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/multistations-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/olympic-bench-with-plate-storage",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/power-rack-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/private-home-gym-racksystem",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/six-column-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/smith-dual-pulley-trainer",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/smith-kabelkryss-machine",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/smith-squat-frame",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/storage-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/three-in-one-smith-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/trestations-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/vaggmonterad-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/sv/produkter/rack-bank/vaggmonterad-hopfallbar-funktionell-kabelstation",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/sv/produkter",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/functional-trainer-ba-tram",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/functional-trainer-cable-cross",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/functional-trainer-gan-tuong-gap-gon",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/functional-trainer-mot-tram",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/ghe-olympic-co-gia-banh-ta",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/half-rack-squat",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/khung-tap-tam-tru",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/power-rack-khung-day-du",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  },
+  {
+    "sourcePath": "/vi/san-pham/khung-ghe-tap/smith-machine-ro-roc-doi",
+    "expectedStatus": 308,
+    "expectedTargetPath": "/vi/san-pham",
+    "action": "308",
+    "category": "discontinued product (racks/benches/trainer detail page)"
+  }
+]

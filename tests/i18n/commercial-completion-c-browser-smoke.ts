@@ -50,7 +50,6 @@ async function main() {
     }
 
     for(const path of [
-      "/pt/produtos/racks-e-bancos/multi-jungle-training-system",
       "/es/productos/accesorios-de-gimnasio/esterilla-tpe",
       "/ko/products/gym-accessories/bosu-ball"
     ]) {

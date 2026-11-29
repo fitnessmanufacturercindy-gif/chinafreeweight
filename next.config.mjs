@@ -3,9 +3,24 @@ import { PHASE_PRODUCTION_BUILD } from "next/constants.js";
 import createNextIntlPlugin from "next-intl/plugin";
 
 const redirects = [...legacyRedirects, ...legacyAssetRedirects];
+const apexHost = [{ type: "host", value: "chinafreeweight.com" }];
+const wwwOrigin = "https://www.chinafreeweight.com";
+const manufacturerRedirects = [
+  "/manufacturer/rubber-hex-dumbbell-manufacturer/",
+  "/manufacturer/rubber-hex-dumbbell-manufacturer"
+].map((source) => ({
+  source,
+  destination: "/manufacturer/rubber-hex-dumbbells-manufacturer",
+  permanent: true
+}));
+
+function redirectFromApex({ source, destination }) {
+  return { source, has: apexHost, destination: `${wwwOrigin}${destination}`, permanent: true };
+}
 
 /** @type {import("next").NextConfig} */
 const nextConfig = {
+  skipTrailingSlashRedirect: true,
   experimental: {
     globalNotFound: true,
     ...(process.platform === "win32" && {
@@ -35,29 +50,21 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      ...redirects.map(({ source, destination }) => ({
-        source,
-        has: [{ type: "host", value: "chinafreeweight.com" }],
-        destination: `https://www.chinafreeweight.com${destination}`,
-        permanent: true
-      })),
+      ...redirects.map(redirectFromApex),
       ...redirects,
+      ...manufacturerRedirects.map(redirectFromApex),
+      ...manufacturerRedirects,
+      // Slash-strip before the apex catch-all so /foo/ on the apex host is a
+      // single hop to https://www.chinafreeweight.com/foo, not a chain through
+      // /foo/ on www. /:path+ does not match `/`, so the catch-all still sends
+      // chinafreeweight.com/ to www.
+      redirectFromApex({ source: "/:path+/", destination: "/:path+" }),
       {
-        source: "/manufacturer/rubber-hex-dumbbell-manufacturer",
-        destination: "/manufacturer/rubber-hex-dumbbells-manufacturer",
+        source: "/:path+/",
+        destination: "/:path+",
         permanent: true
       },
-      {
-        source: "/:path*",
-        has: [
-          {
-            type: "host",
-            value: "chinafreeweight.com"
-          }
-        ],
-        destination: "https://www.chinafreeweight.com/:path*",
-        permanent: true
-      }
+      redirectFromApex({ source: "/:path*", destination: "/:path*" })
     ];
   }
 };
