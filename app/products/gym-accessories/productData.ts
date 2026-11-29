@@ -1,4 +1,6 @@
-export type GymAccessoryProduct = {
+import type { ProductExtras } from "../types";
+
+export type GymAccessoryProduct = ProductExtras & {
   slug: string;
   name: string;
   range: string;

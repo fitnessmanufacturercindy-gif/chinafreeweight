@@ -3925,6 +3925,9 @@ html[lang="nl"] .main-nav {
 .localized-checklist li::before { content: "✓"; position: absolute; left: 18px; color: #d14124; font-weight: 900; }
 .localized-related > div { display: flex; flex-wrap: wrap; gap: 12px; }
 .localized-related a { border: 1px solid #d7d9dc; border-radius: 999px; padding: 10px 16px; color: #202328; background: white; }
+.internal-link-list ul { padding-inline-start: 1.5rem; }
+.internal-link-list li + li { margin-top: 0.4rem; }
+.internal-link-list a { text-decoration: underline; text-underline-offset: 0.18em; }
 .localized-faq details { border-top: 1px solid #d9dcdf; padding: 18px 0; }
 .localized-faq summary { cursor: pointer; font-size: 18px; font-weight: 750; }
 .localized-final-cta { background: #17191c; color: white; padding: 38px; border-radius: 18px; }

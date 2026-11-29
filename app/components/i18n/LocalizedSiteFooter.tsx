@@ -15,6 +15,9 @@ const footerCopy = {
   nl: { prefix: "/nl", since: "Sinds", factory: "productielocatie van", email: "E-mail", links: [["/producten", "Producten"], ["/fabriek", "Fabriek"], ["/oem-private-label", "OEM"], ["/blog", "Inkoopgidsen"], ["/contact", "Contact"]] }
 } as const;
 
+export const dutchCatalogLabel = footerCopy.nl.links[0][1];
+export const dutchGuidesLabel = footerCopy.nl.links[3][1];
+
 export default function LocalizedSiteFooter({ locale }: { locale: InternalLocale }) {
   if (locale !== "pt-BR" && locale !== "es" && locale !== "de" && locale !== "fr" && locale !== "vi" && locale !== "sv" && locale !== "it" && locale !== "ko" && locale !== "id" && locale !== "pl" && locale !== "nl") return null;
   const copy = footerCopy[locale];

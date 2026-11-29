@@ -9,8 +9,13 @@ import { decideLocaleRequest } from "../../lib/i18n/request-policy";
 import { gonePaths } from "../../lib/seo/gone-paths";
 import { legacyAssetRedirects, legacyRedirects } from "../../lib/seo/legacy-redirects.mjs";
 import { buildPublishedSitemap } from "../../lib/seo/sitemap";
-import nextConfig from "../../next.config.mjs";
+import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants.js";
+import nextConfigExport from "../../next.config.mjs";
 import fixture from "../fixtures/gsc-404-2026-11-27.json";
+
+// next.config.mjs exports a phase function (build-time publication cutoff); any non-build phase returns the shared config.
+const nextConfig: NextConfig = typeof nextConfigExport === "function" ? nextConfigExport(PHASE_DEVELOPMENT_SERVER) : nextConfigExport;
 
 const rules = [...legacyRedirects, ...legacyAssetRedirects];
 const branchSuffix = "/:path*";

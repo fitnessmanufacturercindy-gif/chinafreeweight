@@ -1,4 +1,6 @@
-export type WeightPlateProduct = {
+import type { ProductExtras } from "../types";
+
+export type WeightPlateProduct = ProductExtras & {
   slug: string;
   name: string;
   range: string;
