@@ -1,4 +1,5 @@
 import { legacyAssetRedirects, legacyRedirects } from "./lib/seo/legacy-redirects.mjs";
+import { PHASE_PRODUCTION_BUILD } from "next/constants.js";
 import createNextIntlPlugin from "next-intl/plugin";
 
 const redirects = [...legacyRedirects, ...legacyAssetRedirects];
@@ -63,4 +64,13 @@ const nextConfig = {
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
-export default withNextIntl(nextConfig);
+export default function config(phase) {
+  if (phase !== PHASE_PRODUCTION_BUILD) return withNextIntl(nextConfig);
+
+  // Inline one cutoff in all built routes, including XML handlers that may run at request time.
+  process.env.CFW_PUBLICATION_BUILD_TIME ??= String(Date.now());
+  return withNextIntl({
+    ...nextConfig,
+    env: { CFW_PUBLICATION_BUILD_TIME: process.env.CFW_PUBLICATION_BUILD_TIME }
+  });
+}

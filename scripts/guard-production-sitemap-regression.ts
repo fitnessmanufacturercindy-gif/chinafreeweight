@@ -1,10 +1,19 @@
 import assert from "node:assert/strict";
 import robots from "../app/robots";
+import { sitemapEntriesFor } from "../app/seo-data";
 import { siteUrl } from "../app/site";
 import { GET as imageSitemap } from "../app/sitemaps/images.xml/route";
 import { GET as videoSitemap } from "../app/sitemaps/videos.xml/route";
 import { isSitemapPagePath, sitemapPageUrl } from "../lib/seo/sitemap-eligibility";
 import sitemap from "../app/sitemap";
+import blogSitemapBaseline from "../tests/i18n/blog-sitemap-2026-11-29.json";
+
+const candidateSitemap = sitemap();
+const candidatePaths = new Set(candidateSitemap.map(({ url }) => new URL(url).pathname));
+const candidateBlogPaths = new Set(sitemapEntriesFor("blog").map(({ url }) => new URL(url).pathname));
+const missingBlogs = blogSitemapBaseline.filter((path) => !candidatePaths.has(path) || !candidateBlogPaths.has(path));
+assert.deepEqual(missingBlogs, [], "Existing blog URLs disappeared from the sitemap");
+console.log(`Blog sitemap baseline passed: all ${blogSitemapBaseline.length} existing blog URLs present.`);
 
 const shouldRun = process.env.VERCEL_ENV === "production" || process.env.SITEMAP_REGRESSION_CHECK === "1";
 
@@ -27,7 +36,7 @@ function comparableUrl(value: string) {
 }
 
 async function checkCandidate() {
-  const entries = sitemap();
+  const entries = candidateSitemap;
   const urls = new Set(entries.map(({ url }) => url));
   assert.equal(urls.size, entries.length);
   for (const entry of entries) {
