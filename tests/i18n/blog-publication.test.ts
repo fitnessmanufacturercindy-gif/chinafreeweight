@@ -126,7 +126,7 @@ test("a staggered locale enters the route, sitemap, hreflang, index and links to
       assert.equal(Boolean(delayed), released);
       assert.equal(dayZero.alternates.languages.id, released ? url : undefined);
       if (delayed) assert.deepEqual(delayed.alternates.languages, dayZero.alternates.languages);
-      assert.equal((await blogSitemap().text()).includes(`<loc>${url}</loc>`), released);
+      assert.equal((await (await blogSitemap()).text()).includes(`<loc>${url}</loc>`), released);
 
       const index = await renderRoute({ locale: "id", segments: ["blog"] });
       assert.equal(index.includes(`href="${delayedPath}"`), released);
