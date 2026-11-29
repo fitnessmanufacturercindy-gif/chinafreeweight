@@ -1,3 +1,4 @@
+import { canLinkToBlogPath } from "../../../resources/blog-links";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { existsSync } from "node:fs";
@@ -92,11 +93,12 @@ function slugify(value: string) {
     .replace(/^-|-$/g, "");
 }
 
-function inlineFormat(text: string) {
+function inlineFormat(text: string, publicPath: string) {
   const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
 
   return parts.map((part, index) => {
     const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link && !canLinkToBlogPath(link[2], publicPath)) return link[1];
     if (link) {
       const external = /^https?:\/\//.test(link[2]);
       return (
@@ -146,7 +148,8 @@ function renderArticleImage(image: ResourceImage, key: string) {
   );
 }
 
-function renderMarkdown(content: string, images: ResourceImage[]) {
+function renderMarkdown(content: string, images: ResourceImage[], publicPath: string) {
+  const format = (text: string) => inlineFormat(text, publicPath);
   const lines = content.split("\n");
   const blocks: ReactNode[] = [];
   let index = 0;
@@ -206,12 +209,12 @@ function renderMarkdown(content: string, images: ResourceImage[]) {
         <div className="article-table-wrap" key={`table-${index}`}>
           <table>
             <thead>
-              <tr>{headers.map((header) => <th key={header}>{inlineFormat(header)}</th>)}</tr>
+              <tr>{headers.map((header) => <th key={header}>{format(header)}</th>)}</tr>
             </thead>
             <tbody>
               {rows.map((row, rowIndex) => (
                 <tr key={`row-${rowIndex}`}>
-                  {row.map((cell, cellIndex) => <td key={`${rowIndex}-${cellIndex}`}>{inlineFormat(cell)}</td>)}
+                  {row.map((cell, cellIndex) => <td key={`${rowIndex}-${cellIndex}`}>{format(cell)}</td>)}
                 </tr>
               ))}
             </tbody>
@@ -229,7 +232,7 @@ function renderMarkdown(content: string, images: ResourceImage[]) {
       }
       blocks.push(
         <ul className="article-checklist" key={`ul-${index}`}>
-          {items.map((item) => <li key={item}><CheckCircle2 size={18} /> <span>{inlineFormat(item)}</span></li>)}
+          {items.map((item) => <li key={item}><CheckCircle2 size={18} /> <span>{format(item)}</span></li>)}
         </ul>
       );
       continue;
@@ -243,7 +246,7 @@ function renderMarkdown(content: string, images: ResourceImage[]) {
       }
       blocks.push(
         <ol className="article-steps" key={`ol-${index}`}>
-          {items.map((item) => <li key={item}><span>{inlineFormat(item)}</span></li>)}
+          {items.map((item) => <li key={item}><span>{format(item)}</span></li>)}
         </ol>
       );
       continue;
@@ -276,7 +279,7 @@ function renderMarkdown(content: string, images: ResourceImage[]) {
     const paragraph = paragraphLines.join(" ");
     blocks.push(
       <p className={faqMode ? "faq-answer" : undefined} key={`p-${index}`}>
-        {inlineFormat(paragraph)}
+        {format(paragraph)}
       </p>
     );
   }
@@ -383,7 +386,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
       </section>
 
       <div className="article-layout">
-        <article className="article-content">{renderMarkdown(post.content, post.articleImages)}</article>
+        <article className="article-content">{renderMarkdown(post.content, post.articleImages, `/resources/${post.slug}`)}</article>
 
         <aside className="article-sidebar" aria-label="Related products and enquiries">
           <div className="sidebar-card sidebar-products">
