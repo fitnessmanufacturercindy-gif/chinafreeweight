@@ -1,10 +1,19 @@
 import assert from "node:assert/strict";
 import robots from "../app/robots";
+import { sitemapEntriesFor } from "../app/seo-data";
 import { siteUrl } from "../app/site";
 import { GET as imageSitemap } from "../app/sitemaps/images.xml/route";
 import { GET as videoSitemap } from "../app/sitemaps/videos.xml/route";
 import { isSitemapPagePath, sitemapPageUrl } from "../lib/seo/sitemap-eligibility";
 import sitemap from "../app/sitemap";
+import blogSitemapBaseline from "../tests/i18n/blog-sitemap-2026-11-29.json";
+
+const candidateSitemap = sitemap();
+const candidatePaths = new Set(candidateSitemap.map(({ url }) => new URL(url).pathname));
+const candidateBlogPaths = new Set(sitemapEntriesFor("blog").map(({ url }) => new URL(url).pathname));
+const missingBlogs = blogSitemapBaseline.filter((path) => !candidatePaths.has(path) || !candidateBlogPaths.has(path));
+assert.deepEqual(missingBlogs, [], "Existing blog URLs disappeared from the sitemap");
+console.log(`Blog sitemap baseline passed: all ${blogSitemapBaseline.length} existing blog URLs present.`);
 
 const shouldRun = process.env.VERCEL_ENV === "production" || process.env.SITEMAP_REGRESSION_CHECK === "1";
 
@@ -14,11 +23,22 @@ if (!shouldRun) {
 }
 
 const productionOrigin = (process.env.SITEMAP_GUARD_BASE_URL || "https://www.chinafreeweight.com").replace(/\/$/u, "");
+const intentionalLbDumbbellRemovals = [
+  "/products/dumbbells/cpu-dumbbell-lb",
+  "/products/dumbbells/cpu-square-dumbbell-lb",
+  "/products/dumbbells/neoprene-dumbbell-lb",
+  "/products/dumbbells/hex-dumbbell-lb",
+  "/products/dumbbells/pu-dumbbell-lb",
+  "/products/dumbbells/tpu-dumbbell-lb",
+  "/products/dumbbells/sus304-dumbbell-lb",
+  "/products/dumbbells/adjustable-dumbbell-lb",
+  "/products/dumbbells/tpu-adjustable-dumbbell-lb"
+];
 const allowlist = new Set(
-  (process.env.SITEMAP_REMOVAL_ALLOWLIST || "")
+  intentionalLbDumbbellRemovals.concat((process.env.SITEMAP_REMOVAL_ALLOWLIST || "")
     .split(",")
     .map((value) => value.trim())
-    .filter(Boolean)
+    .filter(Boolean))
 );
 
 function comparableUrl(value: string) {
@@ -27,7 +47,7 @@ function comparableUrl(value: string) {
 }
 
 async function checkCandidate() {
-  const entries = sitemap();
+  const entries = candidateSitemap;
   const urls = new Set(entries.map(({ url }) => url));
   assert.equal(urls.size, entries.length);
   for (const entry of entries) {

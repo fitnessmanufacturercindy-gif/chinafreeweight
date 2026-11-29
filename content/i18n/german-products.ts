@@ -1,3 +1,4 @@
+import { productGallerySrc, type ProductGalleryImage } from "../../app/products/types";
 import { dumbbellProducts } from "../../app/products/dumbbells/productData";
 import { weightPlateProducts } from "../../app/products/weight-plates/productData";
 import { gymAccessoryProducts } from "../../app/products/gym-accessories/productData";
@@ -10,7 +11,7 @@ type ProductSource = {
   range: string;
   type: string;
   image: string;
-  gallery?: string[];
+  gallery?: ProductGalleryImage[];
 };
 
 type CategoryKey = "dumbbells" | "plates" | "racks" | "accessories";
@@ -190,7 +191,8 @@ function processText(profile: GermanProductProfile) {
 }
 
 function productImages(profile: GermanProductProfile): LocalizedImage[] {
-  const sources = profile.source.gallery?.length ? profile.source.gallery : [profile.source.image];
+  const gallery = profile.category === "dumbbells" ? profile.source.gallery : undefined;
+  const sources = gallery?.length ? gallery.map(productGallerySrc) : [profile.source.image];
   return sources.map((src, index) => ({
     id: `produktbild-${index + 1}`,
     src: germanImagePath(src, profile.deSlug, index),

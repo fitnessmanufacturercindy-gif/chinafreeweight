@@ -17,7 +17,6 @@ const corePages = [
   { type: "category", path: "/products/dumbbells" },
   { type: "category", path: "/products/weight-plates" },
   { type: "category", path: "/products/gym-accessories" },
-  { type: "category", path: "/products/racks-benches" },
   { type: "resources", path: "/resources" },
   { type: "resource-detail", path: "/resources/how-to-choose-commercial-dumbbells" },
   { type: "resource-detail", path: "/resources/evaluate-oem-gym-equipment-factory-china" },
@@ -33,7 +32,6 @@ const corePages = [
   { type: "product", path: "/products/weight-plates/cpu-bumper-plate" },
   { type: "product", path: "/products/gym-accessories/rubber-coated-gym-handle-sets" },
   { type: "product", path: "/products/gym-accessories/cable-machine-attachments" },
-  { type: "product", path: "/products/racks-benches/private-home-gym-rack-system" }
 ];
 const pages = PATH_FILTER.length ? corePages.filter((page) => PATH_FILTER.includes(page.path)) : corePages;
 

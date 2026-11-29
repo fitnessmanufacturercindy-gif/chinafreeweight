@@ -1,13 +1,16 @@
 ﻿import type { Metadata } from "next";
+import { nextSiblingProducts } from "../../../../../lib/content/internal-links";
 import { notFound } from "next/navigation";
 import { CmsDetail, cmsMetadata } from "../../../../components/CmsPilot";
 import { findCmsEntry } from "../../../../../lib/content/wordpress";
 import { ArrowRight, CheckCircle2, Factory, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../../components/MegaMenu";
+import { ProductComparison, ProductFaqJsonLd, ProductGallery, ProductQuickAnswer, ProductSpecifications } from "../../../../components/ProductDetailExtras";
 import { siteUrl, sourcingFacts } from "../../../../site";
 import { dumbbellProducts, getDumbbellProduct } from "../../../../products/dumbbells/productData";
 import { getEnglishPageMetadata } from "../../../../../lib/seo/english-alternates";
 import { buildProductPageJsonLd } from "../../../../../lib/seo/schema";
+import { productGallerySrc } from "../../../../products/types";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -54,8 +57,8 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
     notFound();
   }
 
-  const related = dumbbellProducts.filter((item) => item.slug !== product.slug).slice(0, 4);
-  const faqs = product.faqs ?? [
+  const related = nextSiblingProducts(dumbbellProducts, product.slug, (item) => item.slug);
+  const faqs = product.faqs?.length ? product.faqs : [
     {
       question: "Can this product support OEM customization?",
       answer: "Yes. Logo, color details, packaging, and carton marks can be discussed based on the selected material, target quantity, and buyer market."
@@ -76,27 +79,17 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
       answer: "This depends on the selected material and use scenario. PBF can help match the dumbbell type with commercial gym, retail, or OEM requirements."
     }
   ];
+  const gallery = product.gallery?.map(productGallerySrc).filter((src) => src.trim());
   const jsonLd = buildProductPageJsonLd({
     url: `${siteUrl}/products/dumbbells/${product.slug}`,
     name: product.name,
     description: `${product.copy} Weight range: ${product.range}.`,
     sku: product.slug,
-    images: (product.gallery ?? [product.image]).map((image) => `${siteUrl}${image}`),
+    images: (gallery?.length ? gallery : [product.image]).map((image) => `${siteUrl}${image}`),
     inLanguage: "en"
   });
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer
-      }
-    }))
-  };
-  const videoJsonLd = product.video ? {
+  const hasExistingVideo = product.slug === "textured-rubber-hex-dumbbell" && product.video;
+  const videoJsonLd = hasExistingVideo ? {
     "@context": "https://schema.org",
     "@type": "VideoObject",
     name: `${product.name} product detail video`,
@@ -109,7 +102,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
   return (
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      <ProductFaqJsonLd faqs={faqs} />
       {videoJsonLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }} /> : null}
       <header className="products-header">
         <a className="products-brand" href="/">
@@ -162,43 +155,18 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
         </div>
       </section>
 
-      {product.gallery ? (
-        <section className="products-section product-gallery-strip">
-          <div className="section-heading-wide">
-            <div>
-              <span>Product photos</span>
-              <h2>Real product details for quotation review</h2>
-            </div>
-            <p>
-              Review the dumbbell head, handle knurling, surface finish, and
-              weight marking details before confirming custom logo or weight
-              requirements.
-            </p>
-          </div>
-          <div className="detail-photo-grid">
-            {product.gallery.map((image, index) => (
-              <img src={image} alt={`${product.name} product detail ${index + 1}`} key={image} loading="lazy" decoding="async" />
-            ))}
-            {product.video ? (
-              <figure className="product-detail-video">
-                <video controls playsInline preload="metadata" poster={product.videoPoster}>
-                  <source src={product.video} type="video/mp4" />
-                  Your browser does not support the product video.
-                </video>
-                <figcaption>Real product video showing the textured rubber head, hex profile, weight marking, and knurled handle.</figcaption>
-              </figure>
-            ) : null}
-          </div>
-        </section>
-      ) : null}
-
-      {product.quickAnswer ? (
-        <section className="products-section product-quick-answer" aria-labelledby="quick-answer-title">
-          <span>Quick answer</span>
-          <h2 id="quick-answer-title">What should buyers know about this rubber hex dumbbell?</h2>
-          <p>{product.quickAnswer}</p>
-        </section>
-      ) : null}
+      <ProductSpecifications specs={product.specs} />
+      <ProductGallery
+        product={product}
+        videoCaption={hasExistingVideo ? "Real product video showing the textured rubber head, hex profile, weight marking, and knurled handle." : undefined}
+      >
+        <p>
+          Review the dumbbell head, handle knurling, surface finish, and
+          weight marking details before confirming custom logo or weight
+          requirements.
+        </p>
+      </ProductGallery>
+      <ProductQuickAnswer product={product} />
 
       <section className="products-section detail-seo-grid">
         <article>
@@ -217,12 +185,14 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
         <article>
           <span>Buyer decision guide</span>
           <h2>What buyers usually compare</h2>
-          <p>
-            Buyers evaluating this product usually compare durability, finish,
-            weight range, order quantity, OEM options, and export packing. Clear
-            answers to these points help the purchasing team prepare a faster
-            and more accurate quotation request.
-          </p>
+          <ProductComparison product={product} siblings={dumbbellProducts} categoryPath="/products/dumbbells">
+            <p>
+              Buyers evaluating this product usually compare durability, finish,
+              weight range, order quantity, OEM options, and export packing. Clear
+              answers to these points help the purchasing team prepare a faster
+              and more accurate quotation request.
+            </p>
+          </ProductComparison>
         </article>
       </section>
 

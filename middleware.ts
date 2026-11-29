@@ -1,13 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { decideLocaleRequest } from "./lib/i18n/request-policy";
-
-const gonePaths = new Set([
-  "/manufacturer/chrome-dumbbell-manufacturer",
-  "/manufacturer/urethane-dumbbell-manufacturer",
-  "/oem/oem-dumbbells",
-  "/oem/private-label-dumbbells",
-  "/manufacturer/weight-plate-manufacturer"
-]);
+import { gonePaths } from "./lib/seo/gone-paths";
 
 export function middleware(request: NextRequest) {
   if (gonePaths.has(request.nextUrl.pathname)) {
