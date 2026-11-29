@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
+import "./lb-dumbbell-redirects.test";
 import sitemap from "../../app/sitemap";
 import { siteUrl as configuredSiteUrl } from "../../app/site";
 import { getLanguageSwitchOptions, resolveLanguageSwitchTarget } from "../../app/components/i18n/LanguageSwitcher";
@@ -671,7 +672,7 @@ test("multilingual sitemap retains all English routes and adds every published l
   const dutchUrls = urls.filter((url) => new URL(url).pathname === "/nl" || new URL(url).pathname.startsWith("/nl/"));
   const arabicUrls = urls.filter((url) => new URL(url).pathname === "/ar" || new URL(url).pathname.startsWith("/ar/"));
   const englishUrls = urls.filter((url) => !portugueseUrls.includes(url) && !spanishUrls.includes(url) && !germanUrls.includes(url) && !frenchUrls.includes(url) && !vietnameseUrls.includes(url) && !swedishUrls.includes(url) && !italianUrls.includes(url) && !arabicUrls.includes(url) && !koreanUrls.includes(url) && !indonesianUrls.includes(url) && !polishUrls.includes(url) && !dutchUrls.includes(url));
-  assert.equal(englishUrls.length, 182);
+  assert.equal(englishUrls.length, 173);
   assert.equal(portugueseUrls.length, 163);
   assert.equal(spanishUrls.length, 163);
   assert.equal(germanUrls.length, 167);
@@ -684,7 +685,7 @@ test("multilingual sitemap retains all English routes and adds every published l
   assert.equal(indonesianUrls.length, 160);
   assert.equal(polishUrls.length, 161);
   assert.equal(dutchUrls.length, 160);
-  assert.equal(new Set(urls).size, 2032);
+  assert.equal(new Set(urls).size, 2023);
   assert.ok(urls.includes(configuredSiteUrl));
   assert.ok(urls.includes(`${configuredSiteUrl}/products/dumbbells`));
   assert.ok(urls.includes(`${configuredSiteUrl}/resources/how-to-choose-commercial-dumbbells`));
@@ -745,7 +746,7 @@ test("main sitemap contains all public URLs with the complete products hub clust
   const indonesian = entries.filter((entry) => /^\/id(?:\/|$)/.test(new URL(entry.url).pathname));
   const polish = entries.filter((entry) => /^\/pl(?:\/|$)/.test(new URL(entry.url).pathname));
   const dutch = entries.filter((entry) => /^\/nl(?:\/|$)/.test(new URL(entry.url).pathname));
-  assert.equal(english.length, 182);
+  assert.equal(english.length, 173);
   assert.equal(portuguese.length, 163);
   assert.equal(spanish.length, 163);
   assert.equal(german.length, 167);
@@ -758,7 +759,7 @@ test("main sitemap contains all public URLs with the complete products hub clust
   assert.equal(indonesian.length, 160);
   assert.equal(polish.length, 161);
   assert.equal(dutch.length, 160);
-  assert.equal(new Set(entries.map((entry) => entry.url)).size, 2032);
+  assert.equal(new Set(entries.map((entry) => entry.url)).size, 2023);
   for (const path of ["/products", "/pt/produtos", "/es/productos", "/de/produkte", "/fr/produits", "/vi/san-pham", "/sv/produkter", "/it/prodotti", "/ko/products", "/id/produk", "/pl/produkty", "/nl/producten"]) {
     const entry = entries.find((item) => new URL(item.url).pathname === path);
     assert.deepEqual(entry?.alternates?.languages, {

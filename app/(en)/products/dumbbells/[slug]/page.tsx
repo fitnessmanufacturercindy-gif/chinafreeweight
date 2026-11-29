@@ -136,6 +136,12 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
               <span>Weight range</span>
               <strong>{product.range}</strong>
             </div>
+            {product.lbRange ? (
+              <div>
+                <span>LB range</span>
+                <strong>{product.lbRange}</strong>
+              </div>
+            ) : null}
             <div>
               <span>Product type</span>
               <strong>{product.type}</strong>
