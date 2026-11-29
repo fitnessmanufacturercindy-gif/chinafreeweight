@@ -2,7 +2,6 @@ export type DumbbellProduct = {
   slug: string;
   name: string;
   range: string;
-  lbRange?: string;
   type: string;
   image: string;
   copy: string;
@@ -97,7 +96,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     slug: "cpu-dumbbell-kg",
     name: "CPU Dumbbell",
     range: "2.5-50 kg, 2.5 kg increments",
-    lbRange: "5-120 lb, 5 lb increments",
     type: "CPU coating",
     image: "/assets/products/dumbbells/catalog-v2/cpu-dumbbell-kg.webp",
     copy: "A durable commercial dumbbell option for gym floors, dealer programs, and private label free weight lines.",
@@ -110,7 +108,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     slug: "cpu-square-dumbbell-kg",
     name: "CPU Square Dumbbell",
     range: "2.5-35 kg, 2.5 kg increments",
-    lbRange: "5-70 lb, 5 lb increments",
     type: "CPU coating",
     image: "/assets/products/dumbbells/catalog-v2/cpu-square-dumbbell-kg.webp",
     copy: "Compact square-head design for stable storage, clean display, and frequent commercial use.",
@@ -223,7 +220,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     slug: "neoprene-dumbbell-kg",
     name: "Neoprene Dumbbell",
     range: "1-10 kg",
-    lbRange: "2-12 lb",
     type: "Neoprene",
     image: "/assets/products/dumbbells/catalog-v2/neoprene-dumbbell-kg.webp",
     copy: "Colorful light dumbbell series for studios, group training, home fitness, and retail packs.",
@@ -236,7 +232,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     slug: "pu-dumbbell-kg",
     name: "PU Dumbbell",
     range: "2.5-50 kg, 2.5 kg increments",
-    lbRange: "5 / 10 / 15 / 25 / 35 / 45 lb",
     type: "PU coating",
     image: "/assets/products/dumbbells/catalog-v2/pu-dumbbell-kg.webp",
     copy: "Premium PU dumbbells for buyers who need a clean finish, long service life, and professional display.",
@@ -249,7 +244,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     slug: "sus304-dumbbell-kg",
     name: "SUS304 Dumbbell",
     range: "2.5-50 kg, 2.5 kg increments",
-    lbRange: "2-200 lb, 5 lb increments",
     type: "Stainless steel",
     image: "/assets/products/dumbbells/catalog-v2/sus304-dumbbell-kg.webp",
     copy: "Stainless steel dumbbell option for premium clubs, showrooms, hotel gyms, and high-end projects.",
@@ -262,7 +256,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     slug: "tpu-dumbbell-kg",
     name: "TPU Dumbbell",
     range: "2.5-70 kg, 2.5 kg increments",
-    lbRange: "5-130 lb, 5 lb increments",
     type: "TPU coating",
     image: "/assets/products/dumbbells/catalog-v2/tpu-dumbbell-kg.webp",
     copy: "TPU-coated dumbbells for commercial use, stronger surface protection, and custom logo programs.",

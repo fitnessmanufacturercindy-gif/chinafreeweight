@@ -12,13 +12,13 @@ import { GET as productsSitemap } from "../../app/sitemaps/products.xml/route";
 
 const category = "/products/dumbbells";
 const pairs = [
-  ["cpu-dumbbell-lb", "cpu-dumbbell-kg", "5-120 lb, 5 lb increments"],
-  ["cpu-square-dumbbell-lb", "cpu-square-dumbbell-kg", "5-70 lb, 5 lb increments"],
-  ["neoprene-dumbbell-lb", "neoprene-dumbbell-kg", "2-12 lb"],
+  ["cpu-dumbbell-lb", "cpu-dumbbell-kg"],
+  ["cpu-square-dumbbell-lb", "cpu-square-dumbbell-kg"],
+  ["neoprene-dumbbell-lb", "neoprene-dumbbell-kg"],
   ["hex-dumbbell-lb", "hex-dumbbell-kg"],
-  ["pu-dumbbell-lb", "pu-dumbbell-kg", "5 / 10 / 15 / 25 / 35 / 45 lb"],
-  ["tpu-dumbbell-lb", "tpu-dumbbell-kg", "5-130 lb, 5 lb increments"],
-  ["sus304-dumbbell-lb", "sus304-dumbbell-kg", "2-200 lb, 5 lb increments"],
+  ["pu-dumbbell-lb", "pu-dumbbell-kg"],
+  ["tpu-dumbbell-lb", "tpu-dumbbell-kg"],
+  ["sus304-dumbbell-lb", "sus304-dumbbell-kg"],
   ["adjustable-dumbbell-lb", "adjustable-dumbbell-kg"],
   ["tpu-adjustable-dumbbell-lb", "adjustable-dumbbell-kg"]
 ] as const;
@@ -41,9 +41,9 @@ test("retired English LB dumbbells redirect directly to live KG routes", async (
   assert.equal(seoPaths.size, 65);
   assert.equal(productUrls.filter((url) => new URL(url).pathname.startsWith("/products/")).length, 65);
   assert.equal(productUrls.filter((url) => !new URL(url).pathname.startsWith("/products/")).length, 638);
-  assert.equal(dumbbellProducts.filter((product) => product.lbRange !== undefined).length, 6);
+  assert.ok(dumbbellProducts.every((product) => !("lbRange" in product)), "no LB range is carried onto KG pages");
 
-  for (const [sourceSlug, targetSlug, lbRange] of pairs) {
+  for (const [sourceSlug, targetSlug] of pairs) {
     const source = `${category}/${sourceSlug}`;
     const destination = `${category}/${targetSlug}`;
     assert.deepEqual(redirects.filter((rule) => rule.source === source), [
@@ -59,7 +59,6 @@ test("retired English LB dumbbells redirect directly to live KG routes", async (
       rule.source.endsWith("/:path*") && destination.startsWith(rule.source.slice(0, -6)) && !rule.has?.length
     )), destination);
     assert.ok(staticSlugs.has(targetSlug) && products.has(targetSlug), destination);
-    assert.equal(products.get(targetSlug)?.lbRange, lbRange, destination);
     assert.ok(!staticSlugs.has(sourceSlug) && !products.has(sourceSlug), source);
     assert.ok(!seoPaths.has(source) && seoPaths.has(destination), source);
     assert.ok(!sitemapUrls.has(`${siteUrl}${source}`) && sitemapUrls.has(`${siteUrl}${destination}`), source);
