@@ -1,3 +1,4 @@
+import "./internal-links.test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join } from "node:path";

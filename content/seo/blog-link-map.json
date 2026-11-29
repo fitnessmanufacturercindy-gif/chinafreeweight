@@ -1,0 +1,2228 @@
+[
+  {
+    "en_slug": "do-dumbbells-help-with-bone-density",
+    "en_path": "/resources/do-dumbbells-help-with-bone-density",
+    "title": "Do Dumbbells Help Improve Bone Density? Evidence and Training Guide",
+    "cluster": "consumer-faq",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "can-i-build-muscle-with-only-dumbbells",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "how-are-dumbbells-weighed",
+      "why-is-it-called-a-dumbbell"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "why-is-it-called-a-dumbbell",
+    "en_path": "/resources/why-is-it-called-a-dumbbell",
+    "title": "Why Is It Called a Dumbbell? The Name, History, and Modern Design",
+    "cluster": "consumer-faq",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "dumbbell-head-handle-construction-guide",
+      "do-dumbbells-help-with-bone-density",
+      "can-i-build-muscle-with-only-dumbbells"
+    ],
+    "n_related_guides": 7
+  },
+  {
+    "en_slug": "can-i-build-muscle-with-only-dumbbells",
+    "en_path": "/resources/can-i-build-muscle-with-only-dumbbells",
+    "title": "Can I Build Muscle With Only Dumbbells? A Complete Training Guide",
+    "cluster": "consumer-faq",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "do-dumbbells-help-with-bone-density",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "how-are-dumbbells-weighed",
+      "why-is-it-called-a-dumbbell"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "how-are-bumper-plates-made",
+    "en_path": "/resources/how-are-bumper-plates-made",
+    "title": "How Are Bumper Plates Made? Materials, Molding, and Quality Control",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "how-cast-iron-weight-plates-are-made",
+      "training-vs-competition-bumper-plates",
+      "weight-plates-vs-bumper-plates-b2b-guide",
+      "bumper-plate-bounce-shore-hardness-drop-test",
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "commercial-kettlebell-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "how-are-dumbbells-weighed",
+    "en_path": "/resources/how-are-dumbbells-weighed",
+    "title": "How Are Dumbbells Weighed? Factory Measurement and Quality Control",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "how-to-choose-commercial-dumbbells",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "low-odor-rubber-dumbbells-weight-plates-guide",
+      "commercial-kettlebell-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "evaluate-oem-gym-equipment-factory-china",
+    "en_path": "/resources/evaluate-oem-gym-equipment-factory-china",
+    "title": "How to Evaluate an OEM Gym Equipment Factory in China Before Placing a Free Weight Order",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "oem-free-weight-sample-approval-process",
+      "oem-free-weight-supplier-quality-agreement-guide",
+      "verify-oem-free-weight-test-reports-certificates",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "tt-vs-letter-of-credit-free-weight-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "how-to-choose-commercial-dumbbells",
+    "en_path": "/resources/how-to-choose-commercial-dumbbells",
+    "title": "How to Choose Commercial Dumbbells for Gyms, Dealers, and OEM Brands",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "how-are-dumbbells-weighed",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "low-odor-rubber-dumbbells-weight-plates-guide",
+      "plan-commercial-dumbbell-set"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "weight-plates-vs-bumper-plates-b2b-guide",
+    "en_path": "/resources/weight-plates-vs-bumper-plates-b2b-guide",
+    "title": "Weight Plates vs Bumper Plates: A B2B Buyer Guide for Gym Projects and Distributors",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-rubber-urethane-weight-plates",
+      "how-are-bumper-plates-made",
+      "how-cast-iron-weight-plates-are-made",
+      "training-vs-competition-bumper-plates",
+      "bumper-plate-bounce-shore-hardness-drop-test"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "free-weight-lot-batch-traceability-guide",
+    "en_path": "/resources/free-weight-lot-batch-traceability-guide",
+    "title": "How to Build Lot Traceability for OEM Free Weights",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "free-weight-reorder-batch-consistency",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "wholesale-free-weight-warranty-claims-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "tt-vs-letter-of-credit-free-weight-order-guide",
+    "en_path": "/resources/tt-vs-letter-of-credit-free-weight-order-guide",
+    "title": "How to Choose Payment Terms for a Wholesale Free-Weight Order",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "free-weight-moq-mixed-sku-order-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "free-weight-reorder-batch-consistency"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "exw-fob-cif-ddp-free-weight-import-guide",
+    "en_path": "/resources/exw-fob-cif-ddp-free-weight-import-guide",
+    "title": "How to Choose Trade Terms for a Wholesale Free-Weight Order",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "free-weight-aql-inspection-defect-classification-guide",
+      "how-many-dumbbells-fit-container-loading-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "bumper-plate-hub-rust-corrosion-inspection-guide",
+    "en_path": "/resources/bumper-plate-hub-rust-corrosion-inspection-guide",
+    "title": "How Should Buyers Inspect Rust-Colored Staining on Bumper Plate Hubs?",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "bumper-plate-loose-insert-hub-retention-guide",
+      "bumper-plate-bounce-shore-hardness-drop-test",
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "bumper-plate-thickness-sleeve-capacity-guide",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "weight-plate-storage-rack-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "rubber-dumbbell-mold-line-flash-inspection-guide",
+    "en_path": "/resources/rubber-dumbbell-mold-line-flash-inspection-guide",
+    "title": "How Should Buyers Inspect Mold Lines and Surface Defects on Rubber Dumbbells?",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "classic-rubber-round-dumbbell",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/classic-rubber-round-dumbbell",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "rubber-dumbbell-shore-hardness-guide",
+      "rubber-dumbbell-surface-bloom-oily-residue-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "custom-logo-cable-attachments-private-label-guide",
+    "en_path": "/resources/custom-logo-cable-attachments-private-label-guide",
+    "title": "How Should Buyers Add a Custom Logo to Cable Attachments?",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "are-cable-machine-attachments-universal",
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "triceps-rope-attachment-buying-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "bumper-plate-cracks-edge-splits-inspection-guide",
+    "en_path": "/resources/bumper-plate-cracks-edge-splits-inspection-guide",
+    "title": "How Should Buyers Inspect Bumper Plate Cracks, Splits and Shedding?",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "bumper-plate-bounce-shore-hardness-drop-test",
+      "bumper-plate-hub-rust-corrosion-inspection-guide",
+      "bumper-plate-loose-insert-hub-retention-guide",
+      "bumper-plate-thickness-sleeve-capacity-guide",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-storage-rack-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "oem-free-weight-supplier-quality-agreement-guide",
+    "en_path": "/resources/oem-free-weight-supplier-quality-agreement-guide",
+    "title": "What Should an OEM Free-Weight Supplier Quality Agreement Include?",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "oem-free-weight-sample-approval-process",
+      "verify-oem-free-weight-test-reports-certificates",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "private-label-free-weight-gtin-barcode-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "how-many-dumbbells-fit-container-loading-guide",
+    "en_path": "/resources/how-many-dumbbells-fit-container-loading-guide",
+    "title": "How Should Buyers Plan a Container Load of Dumbbells and Weight Plates?",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-color-dumbbells-weight-plates-guide",
+      "custom-logo-options-dumbbells-weight-plates",
+      "export-packaging-dumbbells-weight-plates",
+      "kg-vs-lb-dumbbells-weight-plates-ordering",
+      "pre-shipment-inspection-dumbbells-weight-plates",
+      "free-weight-failed-inspection-corrective-action-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "wholesale-free-weight-warranty-claims-guide",
+    "en_path": "/resources/wholesale-free-weight-warranty-claims-guide",
+    "title": "How Should Buyers Structure Free-Weight Warranty Claims?",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "exw-fob-cif-ddp-free-weight-import-guide",
+      "landed-cost-wholesale-free-weights"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "free-weight-failed-inspection-corrective-action-guide",
+    "en_path": "/resources/free-weight-failed-inspection-corrective-action-guide",
+    "title": "What Should Buyers Do After a Free-Weight Inspection Fails?",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "exw-fob-cif-ddp-free-weight-import-guide",
+      "wholesale-free-weight-warranty-claims-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "custom-free-weight-tooling-mold-ownership-guide",
+    "en_path": "/resources/custom-free-weight-tooling-mold-ownership-guide",
+    "title": "How Buyers Should Control Tooling for Custom Free Weights",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-free-weight-production-lead-time-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-color-dumbbells-weight-plates-guide",
+      "custom-logo-options-dumbbells-weight-plates",
+      "free-weight-lot-batch-traceability-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "verify-oem-free-weight-test-reports-certificates",
+    "en_path": "/resources/verify-oem-free-weight-test-reports-certificates",
+    "title": "How Buyers Should Verify Free-Weight Test Reports",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "oem-free-weight-sample-approval-process",
+      "oem-free-weight-supplier-quality-agreement-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "landed-cost-wholesale-free-weights"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "fixed-dumbbell-impact-validation-guide",
+    "en_path": "/resources/fixed-dumbbell-impact-validation-guide",
+    "title": "How to Specify Impact Validation for Fixed Dumbbells",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "fixed-vs-rotating-dumbbell-handles",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "urethane-dumbbell-surface-defects-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "cable-attachment-weld-quality-inspection-guide",
+    "en_path": "/resources/cable-attachment-weld-quality-inspection-guide",
+    "title": "How Should Buyers Inspect Welds on Cable Attachments?",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "are-cable-machine-attachments-universal",
+      "lat-pulldown-bar-buying-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "fixed-vs-rotating-dumbbell-handles",
+    "en_path": "/resources/fixed-vs-rotating-dumbbell-handles",
+    "title": "Should Commercial Dumbbells Use Fixed or Rotating Handles?",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "fixed-dumbbell-impact-validation-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "rubber-coating-peeling-cracking-inspection"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "custom-free-weight-production-lead-time-guide",
+    "en_path": "/resources/custom-free-weight-production-lead-time-guide",
+    "title": "What Controls the Production Time for Custom Dumbbells and Weight Plates?",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-color-dumbbells-weight-plates-guide",
+      "custom-logo-options-dumbbells-weight-plates",
+      "free-weight-lot-batch-traceability-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "free-weight-moq-mixed-sku-order-guide",
+    "en_path": "/resources/free-weight-moq-mixed-sku-order-guide",
+    "title": "How to Plan MOQ for a Mixed-SKU Dumbbell and Weight-Plate Order",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "tt-vs-letter-of-credit-free-weight-order-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "free-weight-failed-inspection-corrective-action-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "free-weight-aql-inspection-defect-classification-guide",
+    "en_path": "/resources/free-weight-aql-inspection-defect-classification-guide",
+    "title": "How to Classify Defects and Set AQL Sampling for Free-Weight Orders",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "exw-fob-cif-ddp-free-weight-import-guide",
+      "how-many-dumbbells-fit-container-loading-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "private-label-free-weight-gtin-barcode-guide",
+    "en_path": "/resources/private-label-free-weight-gtin-barcode-guide",
+    "title": "How to Plan GTINs and Carton Labels for Private-Label Free Weights",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "exw-fob-cif-ddp-free-weight-import-guide",
+      "free-weight-reorder-batch-consistency"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "weight-plate-storage-rack-buying-guide",
+    "en_path": "/resources/weight-plate-storage-rack-buying-guide",
+    "title": "How to Specify Weight Plate Storage for a Commercial Gym",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-weight-plate-finish-coating-guide",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-grip-openings-handling-guide",
+      "weight-plate-markings-readability-durability-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "neoprene-vs-vinyl-dumbbells-buyer-guide",
+    "en_path": "/resources/neoprene-vs-vinyl-dumbbells-buyer-guide",
+    "title": "Neoprene vs Vinyl Dumbbells: What Should Bulk Buyers Specify?",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "neoprene-dumbbell-kg",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/neoprene-dumbbell-kg",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "how-are-dumbbells-weighed",
+      "how-to-choose-commercial-dumbbells",
+      "plan-commercial-dumbbell-set"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "urethane-dumbbell-surface-defects-inspection-guide",
+    "en_path": "/resources/urethane-dumbbell-surface-defects-inspection-guide",
+    "title": "How Should Buyers Inspect Urethane Dumbbell Surface Defects?",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "pu-dumbbell-kg",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/pu-dumbbell-kg",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "rubber-dumbbell-surface-bloom-oily-residue-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "olympic-barbell-maintenance-cleaning-guide",
+    "en_path": "/resources/olympic-barbell-maintenance-cleaning-guide",
+    "title": "How to Maintain Olympic Barbells in a Commercial Gym",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-weight-tolerance-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-export-packaging-guide",
+    "en_path": "/resources/olympic-barbell-export-packaging-guide",
+    "title": "How to Specify Export Packaging for Olympic Barbells",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-knurling-guide-commercial-gym",
+      "olympic-barbell-shaft-diameter-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "custom-dumbbell-end-cap-logo-insert-guide",
+    "en_path": "/resources/custom-dumbbell-end-cap-logo-insert-guide",
+    "title": "How to Specify and Inspect Custom Dumbbell End Caps",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "dumbbell-head-handle-construction-guide",
+      "fixed-dumbbell-impact-validation-guide",
+      "neoprene-vs-vinyl-dumbbells-buyer-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "cable-attachment-chrome-plating-corrosion-guide",
+    "en_path": "/resources/cable-attachment-chrome-plating-corrosion-guide",
+    "title": "How to Specify and Inspect Cable Attachment Finishes",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "cable-attachment-weld-quality-inspection-guide",
+      "are-cable-machine-attachments-universal",
+      "custom-logo-cable-attachments-private-label-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "rubber-dumbbell-surface-bloom-oily-residue-guide",
+    "en_path": "/resources/rubber-dumbbell-surface-bloom-oily-residue-guide",
+    "title": "How to Inspect Oily or Bloomed Rubber Dumbbells",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "classic-rubber-round-dumbbell",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/classic-rubber-round-dumbbell",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "rubber-dumbbell-mold-line-flash-inspection-guide",
+      "rubber-dumbbell-shore-hardness-guide",
+      "urethane-dumbbell-surface-defects-inspection-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "rubber-dumbbell-shore-hardness-guide",
+    "en_path": "/resources/rubber-dumbbell-shore-hardness-guide",
+    "title": "How to Specify Shore Hardness for Rubber Dumbbells",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "classic-rubber-round-dumbbell",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/classic-rubber-round-dumbbell",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "rubber-dumbbell-mold-line-flash-inspection-guide",
+      "rubber-dumbbell-surface-bloom-oily-residue-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "weight-plate-edge-rim-handling-guide",
+    "en_path": "/resources/weight-plate-edge-rim-handling-guide",
+    "title": "How Should Buyers Specify Weight Plate Edges and Grip Rims?",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "weight-plate-grip-openings-handling-guide",
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-markings-readability-durability-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "how-cast-iron-weight-plates-are-made",
+    "en_path": "/resources/how-cast-iron-weight-plates-are-made",
+    "title": "How Are Cast-Iron Weight Plates Made?",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cast-iron-weight-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cast-iron-weight-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-rubber-urethane-weight-plates",
+      "how-are-bumper-plates-made",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "weight-plates-vs-bumper-plates-b2b-guide",
+      "change-plates-vs-fractional-plates-buying-guide",
+      "commercial-kettlebell-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "cable-attachment-swivel-rotation-inspection-guide",
+    "en_path": "/resources/cable-attachment-swivel-rotation-inspection-guide",
+    "title": "How to Specify and Inspect Cable Attachment Swivels",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-weld-quality-inspection-guide",
+      "are-cable-machine-attachments-universal",
+      "lat-pulldown-bar-buying-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "hex-dumbbell-head-alignment-anti-roll-guide",
+    "en_path": "/resources/hex-dumbbell-head-alignment-anti-roll-guide",
+    "title": "How to Inspect Hex Dumbbell Head Alignment and Anti-Roll Stability",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "hex-dumbbell-kg",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/hex-dumbbell-kg",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "dumbbell-head-handle-construction-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "rubber-coating-peeling-cracking-inspection"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "weight-plate-markings-readability-durability-guide",
+    "en_path": "/resources/weight-plate-markings-readability-durability-guide",
+    "title": "How to Specify Readable, Durable Weight Plate Markings",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-weight-plate-finish-coating-guide",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-grip-openings-handling-guide",
+      "weight-plate-outside-diameter-profile-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "low-odor-rubber-dumbbells-weight-plates-guide",
+    "en_path": "/resources/low-odor-rubber-dumbbells-weight-plates-guide",
+    "title": "How to Specify Low-Odor Rubber Dumbbells and Weight Plates",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "classic-rubber-round-dumbbell",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/classic-rubber-round-dumbbell",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "rubber-vs-urethane-dumbbells-commercial-gyms",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "how-are-dumbbells-weighed",
+      "plan-commercial-dumbbell-set"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-shaft-diameter-guide",
+    "en_path": "/resources/olympic-barbell-shaft-diameter-guide",
+    "title": "How to Specify Olympic Barbell Shaft Diameter for a Commercial Order",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-weight-tolerance-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "commercial-dumbbell-rack-compatibility-guide",
+    "en_path": "/resources/commercial-dumbbell-rack-compatibility-guide",
+    "title": "How to Specify a Commercial Dumbbell Rack That Fits the Actual Set",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "dumbbell-head-handle-construction-guide",
+      "fixed-dumbbell-impact-validation-guide",
+      "neoprene-vs-vinyl-dumbbells-buyer-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "change-plates-vs-fractional-plates-buying-guide",
+    "en_path": "/resources/change-plates-vs-fractional-plates-buying-guide",
+    "title": "How to Buy Change Plates and Fractional Plates for a Commercial Gym",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-mini-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-mini-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-rubber-urethane-weight-plates",
+      "how-are-bumper-plates-made",
+      "how-cast-iron-weight-plates-are-made",
+      "training-vs-competition-bumper-plates",
+      "weight-plates-vs-bumper-plates-b2b-guide",
+      "weight-plate-tolerance-bulk-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-weight-plate-flatness-warp-inspection",
+    "en_path": "/resources/olympic-weight-plate-flatness-warp-inspection",
+    "title": "How to Inspect Olympic Weight Plate Flatness in a Bulk Order",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-weight-plate-finish-coating-guide",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-grip-openings-handling-guide",
+      "weight-plate-markings-readability-durability-guide",
+      "weight-plate-outside-diameter-profile-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "olympic-barbell-weight-tolerance-inspection-guide",
+    "en_path": "/resources/olympic-barbell-weight-tolerance-inspection-guide",
+    "title": "How to Verify Olympic Barbell Weight in a Bulk Order",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "smooth-vs-grooved-olympic-barbell-sleeves"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "custom-color-dumbbells-weight-plates-guide",
+    "en_path": "/resources/custom-color-dumbbells-weight-plates-guide",
+    "title": "How to Approve Custom Colors for Dumbbells and Weight Plates",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-logo-options-dumbbells-weight-plates",
+      "export-packaging-dumbbells-weight-plates",
+      "kg-vs-lb-dumbbells-weight-plates-ordering",
+      "pre-shipment-inspection-dumbbells-weight-plates",
+      "custom-free-weight-production-lead-time-guide",
+      "evaluate-oem-gym-equipment-factory-china"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "cast-iron-weight-plate-finish-coating-guide",
+    "en_path": "/resources/cast-iron-weight-plate-finish-coating-guide",
+    "title": "How to Specify Finishes for Cast-Iron Weight Plates",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cast-iron-weight-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cast-iron-weight-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-rubber-urethane-weight-plates",
+      "how-cast-iron-weight-plates-are-made",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-grip-openings-handling-guide",
+      "weight-plate-tolerance-bulk-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "smooth-vs-grooved-olympic-barbell-sleeves",
+    "en_path": "/resources/smooth-vs-grooved-olympic-barbell-sleeves",
+    "title": "Smooth or Grooved Olympic Barbell Sleeves?",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-whip-stiffness-buyer-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-whip-stiffness-buyer-guide",
+    "en_path": "/resources/olympic-barbell-whip-stiffness-buyer-guide",
+    "title": "How to Specify Olympic Barbell Whip and Stiffness",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-tensile-yield-strength-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "lat-pulldown-bar-buying-inspection-guide",
+    "en_path": "/resources/lat-pulldown-bar-buying-inspection-guide",
+    "title": "How to Buy and Inspect a Commercial Lat Pulldown Bar",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "lat-pulldown-handles",
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/lat-pulldown-handles",
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "are-cable-machine-attachments-universal",
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "triceps-rope-attachment-buying-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "triceps-rope-attachment-buying-inspection-guide",
+    "en_path": "/resources/triceps-rope-attachment-buying-inspection-guide",
+    "title": "How to Buy and Inspect a Commercial Triceps Rope Attachment",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "triceps-rope-handles",
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/triceps-rope-handles",
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "cable-attachment-weld-quality-inspection-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "weight-plate-grip-openings-handling-guide",
+    "en_path": "/resources/weight-plate-grip-openings-handling-guide",
+    "title": "How to Specify and Inspect Weight Plate Grip Openings",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "weight-plate-edge-rim-handling-guide",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-markings-readability-durability-guide",
+      "weight-plate-outside-diameter-profile-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+    "en_path": "/resources/olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+    "title": "How to Choose and Inspect Barbell Bearings vs Bushings",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "olympic-barbell-sleeve-retention-end-cap-guide",
+      "olympic-barbell-straightness-sleeve-wobble-inspection",
+      "olympic-plate-hole-barbell-sleeve-fit-guide",
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-maintenance-cleaning-guide",
+      "olympic-barbell-tensile-yield-strength-guide"
+    ],
+    "n_related_guides": 7
+  },
+  {
+    "en_slug": "olympic-barbell-collar-buying-inspection-guide",
+    "en_path": "/resources/olympic-barbell-collar-buying-inspection-guide",
+    "title": "How to Specify and Inspect Olympic Barbell Collars",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-knurling-guide-commercial-gym",
+      "olympic-barbell-shaft-diameter-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-sleeve-retention-end-cap-guide",
+    "en_path": "/resources/olympic-barbell-sleeve-retention-end-cap-guide",
+    "title": "How to Inspect Olympic Barbell Sleeve Retention and End Caps",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-straightness-sleeve-wobble-inspection",
+      "olympic-plate-hole-barbell-sleeve-fit-guide",
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-weight-tolerance-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "bumper-plate-loose-insert-hub-retention-guide",
+    "en_path": "/resources/bumper-plate-loose-insert-hub-retention-guide",
+    "title": "How to Inspect Bumper Plate Insert and Hub Retention",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "bumper-plate-hub-rust-corrosion-inspection-guide",
+      "bumper-plate-bounce-shore-hardness-drop-test",
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "bumper-plate-thickness-sleeve-capacity-guide",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "weight-plate-storage-rack-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "cable-attachment-handle-diameter-grip-guide",
+    "en_path": "/resources/cable-attachment-handle-diameter-grip-guide",
+    "title": "How to Specify Cable Attachment Handle Diameter and Grip",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "cable-attachment-weld-quality-inspection-guide",
+      "are-cable-machine-attachments-universal",
+      "custom-logo-cable-attachments-private-label-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-tensile-yield-strength-guide",
+    "en_path": "/resources/olympic-barbell-tensile-yield-strength-guide",
+    "title": "How to Verify Olympic Barbell Tensile and Yield Strength",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "smooth-vs-grooved-olympic-barbell-sleeves"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "rubber-coating-peeling-cracking-inspection",
+    "en_path": "/resources/rubber-coating-peeling-cracking-inspection",
+    "title": "How to Prevent and Inspect Peeling Rubber Coatings on Dumbbells and Plates",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "classic-rubber-round-dumbbell",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/classic-rubber-round-dumbbell",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "low-odor-rubber-dumbbells-weight-plates-guide",
+      "rubber-dumbbell-mold-line-flash-inspection-guide",
+      "rubber-dumbbell-shore-hardness-guide",
+      "rubber-dumbbell-surface-bloom-oily-residue-guide",
+      "rubber-vs-urethane-dumbbells-commercial-gyms"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "weight-plate-outside-diameter-profile-guide",
+    "en_path": "/resources/weight-plate-outside-diameter-profile-guide",
+    "title": "Weight Plate Outside Diameter and Profile for Commercial Buying",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-weight-plate-finish-coating-guide",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-grip-openings-handling-guide",
+      "weight-plate-markings-readability-durability-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "dumbbell-handle-diameter-knurling-specification",
+    "en_path": "/resources/dumbbell-handle-diameter-knurling-specification",
+    "title": "How to Specify Dumbbell Handle Diameter and Knurling",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "dumbbell-head-handle-construction-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "fixed-dumbbell-impact-validation-guide",
+      "neoprene-vs-vinyl-dumbbells-buyer-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "cable-attachment-load-rating-inspection-guide",
+    "en_path": "/resources/cable-attachment-load-rating-inspection-guide",
+    "title": "How to Specify and Verify Cable Attachment Load Ratings",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "cable-attachment-weld-quality-inspection-guide",
+      "are-cable-machine-attachments-universal",
+      "lat-pulldown-bar-buying-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "bumper-plate-bounce-shore-hardness-drop-test",
+    "en_path": "/resources/bumper-plate-bounce-shore-hardness-drop-test",
+    "title": "How to Specify Bumper Plate Bounce and Shore Hardness",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "bumper-plate-hub-rust-corrosion-inspection-guide",
+      "bumper-plate-loose-insert-hub-retention-guide",
+      "bumper-plate-thickness-sleeve-capacity-guide",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "can-i-build-muscle-with-only-dumbbells"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-straightness-sleeve-wobble-inspection",
+    "en_path": "/resources/olympic-barbell-straightness-sleeve-wobble-inspection",
+    "title": "How to Inspect Olympic Barbell Straightness and Sleeve Wobble",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-sleeve-retention-end-cap-guide",
+      "olympic-plate-hole-barbell-sleeve-fit-guide",
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-coating-finish-guide",
+      "smooth-vs-grooved-olympic-barbell-sleeves"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "bumper-plate-thickness-sleeve-capacity-guide",
+    "en_path": "/resources/bumper-plate-thickness-sleeve-capacity-guide",
+    "title": "How to Calculate Bumper Plate Capacity from Plate Thickness",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "bumper-plate-bounce-shore-hardness-drop-test",
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "bumper-plate-hub-rust-corrosion-inspection-guide",
+      "bumper-plate-loose-insert-hub-retention-guide",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "change-plates-vs-fractional-plates-buying-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-knurling-guide-commercial-gym",
+    "en_path": "/resources/olympic-barbell-knurling-guide-commercial-gym",
+    "title": "How to Specify Olympic Barbell Knurling for a Commercial Gym",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-shaft-diameter-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-plate-hole-barbell-sleeve-fit-guide",
+    "en_path": "/resources/olympic-plate-hole-barbell-sleeve-fit-guide",
+    "title": "How to Specify Olympic Plate Hole and Barbell Sleeve Fit",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-sleeve-retention-end-cap-guide",
+      "olympic-barbell-straightness-sleeve-wobble-inspection",
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-whip-stiffness-buyer-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "olympic-barbell-coating-finish-guide",
+    "en_path": "/resources/olympic-barbell-coating-finish-guide",
+    "title": "Olympic Barbell Coatings for Commercial Gyms: A Buyer’s Guide",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-olympic-barbell-buying-guide",
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-knurling-guide-commercial-gym",
+      "olympic-barbell-maintenance-cleaning-guide",
+      "olympic-barbell-tensile-yield-strength-guide"
+    ],
+    "n_related_guides": 7
+  },
+  {
+    "en_slug": "fixed-vs-adjustable-dumbbells-commercial-gym",
+    "en_path": "/resources/fixed-vs-adjustable-dumbbells-commercial-gym",
+    "title": "Fixed vs Adjustable Dumbbells: A Commercial Gym Buying Guide",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "adjustable-dumbbell-kg",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/adjustable-dumbbell-kg",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "bulk-oem-steel-dumbbells",
+      "fixed-dumbbell-impact-validation-guide",
+      "fixed-vs-rotating-dumbbell-handles",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "how-are-dumbbells-weighed",
+      "hex-dumbbell-head-alignment-anti-roll-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "kg-vs-lb-dumbbells-weight-plates-ordering",
+    "en_path": "/resources/kg-vs-lb-dumbbells-weight-plates-ordering",
+    "title": "Ordering Dumbbells and Weight Plates in KG or LB",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-color-dumbbells-weight-plates-guide",
+      "custom-logo-options-dumbbells-weight-plates",
+      "export-packaging-dumbbells-weight-plates",
+      "pre-shipment-inspection-dumbbells-weight-plates",
+      "commercial-free-weight-area-design",
+      "free-weight-moq-mixed-sku-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "dumbbell-head-handle-construction-guide",
+    "en_path": "/resources/dumbbell-head-handle-construction-guide",
+    "title": "How to Specify and Inspect Dumbbell Head-to-Handle Construction",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "dumbbell-handle-diameter-knurling-specification",
+      "hex-dumbbell-head-alignment-anti-roll-guide",
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "urethane-dumbbell-surface-defects-inspection-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "commercial-olympic-barbell-buying-guide",
+    "en_path": "/resources/commercial-olympic-barbell-buying-guide",
+    "title": "How to Choose an Olympic Barbell for a Commercial Gym or Bulk Order",
+    "cluster": "olympic-barbell",
+    "related_product_slugs": [
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "olympic-barbell-bearing-vs-bushing-sleeve-rotation-guide",
+      "olympic-barbell-coating-finish-guide",
+      "olympic-barbell-collar-buying-inspection-guide",
+      "olympic-barbell-export-packaging-guide",
+      "olympic-barbell-knurling-guide-commercial-gym",
+      "olympic-barbell-maintenance-cleaning-guide",
+      "olympic-barbell-whip-stiffness-buyer-guide"
+    ],
+    "n_related_guides": 7
+  },
+  {
+    "en_slug": "weight-plate-tolerance-bulk-order-guide",
+    "en_path": "/resources/weight-plate-tolerance-bulk-order-guide",
+    "title": "How to Specify Weight Plate Tolerance for a Bulk Order",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "rubber-olympic-plate",
+      "cast-iron-weight-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/rubber-olympic-plate",
+      "/products/weight-plates/cast-iron-weight-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "cast-iron-weight-plate-finish-coating-guide",
+      "olympic-weight-plate-flatness-warp-inspection",
+      "weight-plate-edge-rim-handling-guide",
+      "weight-plate-grip-openings-handling-guide",
+      "weight-plate-markings-readability-durability-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "are-cable-machine-attachments-universal",
+    "en_path": "/resources/are-cable-machine-attachments-universal",
+    "title": "Are Cable Machine Attachments Universal? A Compatibility and OEM Buying Guide",
+    "cluster": "cable-attachments",
+    "related_product_slugs": [
+      "cable-machine-attachments"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/cable-machine-attachments"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "custom-logo-cable-attachments-private-label-guide",
+      "cable-attachment-chrome-plating-corrosion-guide",
+      "cable-attachment-handle-diameter-grip-guide",
+      "cable-attachment-load-rating-inspection-guide",
+      "cable-attachment-swivel-rotation-inspection-guide",
+      "do-dumbbells-help-with-bone-density",
+      "triceps-rope-attachment-buying-inspection-guide"
+    ],
+    "n_related_guides": 7
+  },
+  {
+    "en_slug": "bulk-oem-steel-dumbbells",
+    "en_path": "/resources/bulk-oem-steel-dumbbells",
+    "title": "Bulk OEM Steel Dumbbells: Why Are Solid Steel Dumbbells Becoming So Popular?",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "twelve-sided-steel-dumbbell",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/twelve-sided-steel-dumbbell",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "how-are-dumbbells-weighed",
+      "how-to-choose-commercial-dumbbells",
+      "low-odor-rubber-dumbbells-weight-plates-guide",
+      "why-is-it-called-a-dumbbell"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "commercial-dumbbell-maintenance-cleaning-replacement",
+    "en_path": "/resources/commercial-dumbbell-maintenance-cleaning-replacement",
+    "title": "Commercial Dumbbell Maintenance, Cleaning and Replacement",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "dumbbell-head-handle-construction-guide",
+      "fixed-dumbbell-impact-validation-guide",
+      "fixed-vs-rotating-dumbbell-handles"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "commercial-kettlebell-buying-guide",
+    "en_path": "/resources/commercial-kettlebell-buying-guide",
+    "title": "Commercial Kettlebell Buying Guide",
+    "cluster": "kettlebell",
+    "related_product_slugs": [
+      "vinyl-kettlebell",
+      "cast-iron-kettlebell",
+      "competition-kettlebell"
+    ],
+    "related_product_paths": [
+      "/products/gym-accessories/vinyl-kettlebell",
+      "/products/gym-accessories/cast-iron-kettlebell",
+      "/products/gym-accessories/competition-kettlebell"
+    ],
+    "category_fallback_paths": [
+      "/products/gym-accessories"
+    ],
+    "related_guide_slugs": [
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "bulk-oem-steel-dumbbells"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "hex-vs-round-dumbbells-commercial-gyms",
+    "en_path": "/resources/hex-vs-round-dumbbells-commercial-gyms",
+    "title": "Hex vs Round Dumbbells for Commercial Gyms",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "hex-dumbbell-kg",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/hex-dumbbell-kg",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "rubber-vs-urethane-dumbbells-commercial-gyms",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "hex-dumbbell-head-alignment-anti-roll-guide",
+      "how-are-dumbbells-weighed",
+      "rubber-coating-peeling-cracking-inspection"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "commercial-free-weight-area-design",
+    "en_path": "/resources/commercial-free-weight-area-design",
+    "title": "How to Plan a Commercial Free Weight Area",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "exw-fob-cif-ddp-free-weight-import-guide",
+      "free-weight-aql-inspection-defect-classification-guide",
+      "evaluate-oem-gym-equipment-factory-china",
+      "landed-cost-wholesale-free-weights"
+    ],
+    "n_related_guides": 7
+  },
+  {
+    "en_slug": "rubber-vs-urethane-dumbbells-commercial-gyms",
+    "en_path": "/resources/rubber-vs-urethane-dumbbells-commercial-gyms",
+    "title": "Rubber vs Urethane Dumbbells for Commercial Gyms",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "pu-dumbbell-kg",
+      "cpu-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/pu-dumbbell-kg",
+      "/products/dumbbells/cpu-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "hex-vs-round-dumbbells-commercial-gyms",
+      "low-odor-rubber-dumbbells-weight-plates-guide",
+      "bulk-oem-steel-dumbbells",
+      "fixed-vs-adjustable-dumbbells-commercial-gym",
+      "how-are-dumbbells-weighed"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "cast-iron-rubber-urethane-weight-plates",
+    "en_path": "/resources/cast-iron-rubber-urethane-weight-plates",
+    "title": "Cast Iron vs Rubber-Coated vs Urethane Weight Plates",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cast-iron-weight-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cast-iron-weight-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "how-cast-iron-weight-plates-are-made",
+      "cast-iron-weight-plate-finish-coating-guide",
+      "weight-plates-vs-bumper-plates-b2b-guide",
+      "change-plates-vs-fractional-plates-buying-guide",
+      "how-are-bumper-plates-made",
+      "weight-plate-tolerance-bulk-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "commercial-free-weight-rfq-checklist",
+    "en_path": "/resources/commercial-free-weight-rfq-checklist",
+    "title": "Commercial Free Weight RFQ: Specifications Buyers Should Send",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "commercial-free-weight-area-design",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "exw-fob-cif-ddp-free-weight-import-guide",
+      "free-weight-aql-inspection-defect-classification-guide",
+      "evaluate-oem-gym-equipment-factory-china"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "custom-logo-options-dumbbells-weight-plates",
+    "en_path": "/resources/custom-logo-options-dumbbells-weight-plates",
+    "title": "Custom Logo Options for Dumbbells and Weight Plates",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-color-dumbbells-weight-plates-guide",
+      "export-packaging-dumbbells-weight-plates",
+      "kg-vs-lb-dumbbells-weight-plates-ordering",
+      "pre-shipment-inspection-dumbbells-weight-plates",
+      "custom-free-weight-production-lead-time-guide",
+      "tt-vs-letter-of-credit-free-weight-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "export-packaging-dumbbells-weight-plates",
+    "en_path": "/resources/export-packaging-dumbbells-weight-plates",
+    "title": "Export Packaging for Dumbbells and Weight Plates",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-color-dumbbells-weight-plates-guide",
+      "custom-logo-options-dumbbells-weight-plates",
+      "kg-vs-lb-dumbbells-weight-plates-ordering",
+      "pre-shipment-inspection-dumbbells-weight-plates",
+      "commercial-free-weight-area-design",
+      "how-many-dumbbells-fit-container-loading-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "free-weight-reorder-batch-consistency",
+    "en_path": "/resources/free-weight-reorder-batch-consistency",
+    "title": "How to Control Free Weight Reorder Batch Consistency",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "free-weight-lot-batch-traceability-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "free-weight-failed-inspection-corrective-action-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "plan-commercial-dumbbell-set",
+    "en_path": "/resources/plan-commercial-dumbbell-set",
+    "title": "How to Plan a Commercial Dumbbell Set for a Gym",
+    "cluster": "dumbbells",
+    "related_product_slugs": [
+      "cpu-dumbbell-kg",
+      "hex-dumbbell-kg"
+    ],
+    "related_product_paths": [
+      "/products/dumbbells/cpu-dumbbell-kg",
+      "/products/dumbbells/hex-dumbbell-kg"
+    ],
+    "category_fallback_paths": [
+      "/products/dumbbells"
+    ],
+    "related_guide_slugs": [
+      "commercial-dumbbell-maintenance-cleaning-replacement",
+      "commercial-dumbbell-rack-compatibility-guide",
+      "custom-dumbbell-end-cap-logo-insert-guide",
+      "dumbbell-handle-diameter-knurling-specification",
+      "dumbbell-head-handle-construction-guide"
+    ],
+    "n_related_guides": 5
+  },
+  {
+    "en_slug": "landed-cost-wholesale-free-weights",
+    "en_path": "/resources/landed-cost-wholesale-free-weights",
+    "title": "Landed Cost of Wholesale Dumbbells and Weight Plates",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "wholesale-free-weight-warranty-claims-guide",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "custom-free-weight-tooling-mold-ownership-guide",
+      "free-weight-moq-mixed-sku-order-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "oem-free-weight-sample-approval-process",
+    "en_path": "/resources/oem-free-weight-sample-approval-process",
+    "title": "OEM Free Weight Sample Approval: A Buyer Process",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "oem-free-weight-supplier-quality-agreement-guide",
+      "verify-oem-free-weight-test-reports-certificates",
+      "commercial-free-weight-area-design",
+      "commercial-free-weight-rfq-checklist",
+      "custom-free-weight-production-lead-time-guide",
+      "private-label-free-weight-gtin-barcode-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "pre-shipment-inspection-dumbbells-weight-plates",
+    "en_path": "/resources/pre-shipment-inspection-dumbbells-weight-plates",
+    "title": "Pre-Shipment Inspection Checklist for Dumbbells and Weight Plates",
+    "cluster": "sourcing-trade",
+    "related_product_slugs": [],
+    "related_product_paths": [],
+    "category_fallback_paths": [
+      "/products/dumbbells",
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "custom-color-dumbbells-weight-plates-guide",
+      "custom-logo-options-dumbbells-weight-plates",
+      "export-packaging-dumbbells-weight-plates",
+      "kg-vs-lb-dumbbells-weight-plates-ordering",
+      "commercial-free-weight-area-design",
+      "private-label-free-weight-gtin-barcode-guide"
+    ],
+    "n_related_guides": 6
+  },
+  {
+    "en_slug": "training-vs-competition-bumper-plates",
+    "en_path": "/resources/training-vs-competition-bumper-plates",
+    "title": "Training vs Competition Bumper Plates for Commercial Buyers",
+    "cluster": "weight-plates",
+    "related_product_slugs": [
+      "cpu-bumper-plate",
+      "rubber-olympic-plate"
+    ],
+    "related_product_paths": [
+      "/products/weight-plates/cpu-bumper-plate",
+      "/products/weight-plates/rubber-olympic-plate"
+    ],
+    "category_fallback_paths": [
+      "/products/weight-plates"
+    ],
+    "related_guide_slugs": [
+      "how-are-bumper-plates-made",
+      "weight-plates-vs-bumper-plates-b2b-guide",
+      "bumper-plate-bounce-shore-hardness-drop-test",
+      "bumper-plate-cracks-edge-splits-inspection-guide",
+      "bumper-plate-hub-rust-corrosion-inspection-guide"
+    ],
+    "n_related_guides": 5
+  }
+]

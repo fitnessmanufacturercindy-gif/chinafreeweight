@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { nextSiblingProducts } from "../../../../../lib/content/internal-links";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, Factory, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../../components/MegaMenu";
@@ -48,7 +49,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
     notFound();
   }
 
-  const related = dumbbellProducts.filter((item) => item.slug !== product.slug).slice(0, 4);
+  const related = nextSiblingProducts(dumbbellProducts, product.slug, (item) => item.slug);
   const faqs = product.faqs ?? [
     {
       question: "Can this product support OEM customization?",
