@@ -23,11 +23,22 @@ if (!shouldRun) {
 }
 
 const productionOrigin = (process.env.SITEMAP_GUARD_BASE_URL || "https://www.chinafreeweight.com").replace(/\/$/u, "");
+const intentionalLbDumbbellRemovals = [
+  "/products/dumbbells/cpu-dumbbell-lb",
+  "/products/dumbbells/cpu-square-dumbbell-lb",
+  "/products/dumbbells/neoprene-dumbbell-lb",
+  "/products/dumbbells/hex-dumbbell-lb",
+  "/products/dumbbells/pu-dumbbell-lb",
+  "/products/dumbbells/tpu-dumbbell-lb",
+  "/products/dumbbells/sus304-dumbbell-lb",
+  "/products/dumbbells/adjustable-dumbbell-lb",
+  "/products/dumbbells/tpu-adjustable-dumbbell-lb"
+];
 const allowlist = new Set(
-  (process.env.SITEMAP_REMOVAL_ALLOWLIST || "")
+  intentionalLbDumbbellRemovals.concat((process.env.SITEMAP_REMOVAL_ALLOWLIST || "")
     .split(",")
     .map((value) => value.trim())
-    .filter(Boolean)
+    .filter(Boolean))
 );
 
 function comparableUrl(value: string) {
