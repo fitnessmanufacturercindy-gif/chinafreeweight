@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import nextConfig from "../../next.config.mjs";
+import nextConfigExport from "../../next.config.mjs";
+import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants.js";
 import { dynamicParams, generateStaticParams } from "../../app/(en)/products/dumbbells/[slug]/page";
 import { generateStaticParams as weightPlateParams } from "../../app/(en)/products/weight-plates/[slug]/page";
 import { generateStaticParams as gymAccessoryParams } from "../../app/(en)/products/gym-accessories/[slug]/page";
@@ -10,6 +12,8 @@ import { siteUrl } from "../../app/site";
 import sitemap from "../../app/sitemap";
 import { GET as productsSitemap } from "../../app/sitemaps/products.xml/route";
 
+// next.config.mjs exports a phase function (build-time publication cutoff); any non-build phase returns the shared config.
+const nextConfig: NextConfig = typeof nextConfigExport === "function" ? nextConfigExport(PHASE_DEVELOPMENT_SERVER) : nextConfigExport;
 const category = "/products/dumbbells";
 const pairs = [
   ["cpu-dumbbell-lb", "cpu-dumbbell-kg"],
