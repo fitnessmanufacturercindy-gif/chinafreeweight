@@ -1,4 +1,6 @@
-export type DumbbellProduct = {
+import type { ProductExtras } from "../types";
+
+export type DumbbellProduct = ProductExtras & {
   slug: string;
   name: string;
   range: string;
@@ -9,14 +11,9 @@ export type DumbbellProduct = {
   applications: string[];
   details: string[];
   buyerNotes: string;
-  gallery?: string[];
-  video?: string;
-  videoPoster?: string;
   metaTitle?: string;
   metaDescription?: string;
   seoKeywords?: string[];
-  quickAnswer?: string;
-  faqs?: Array<{ question: string; answer: string }>;
 };
 
 export const dumbbellProducts: DumbbellProduct[] = [

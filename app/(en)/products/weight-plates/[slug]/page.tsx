@@ -2,6 +2,7 @@
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, Factory, Globe2, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../../components/MegaMenu";
+import { ProductComparison, ProductFaqJsonLd, ProductGallery, ProductQuickAnswer, ProductSpecifications } from "../../../../components/ProductDetailExtras";
 import { siteUrl, sourcingFacts } from "../../../../site";
 import { getWeightPlateProduct, weightPlateProducts } from "../../../../products/weight-plates/productData";
 import { getEnglishPageMetadata } from "../../../../../lib/seo/english-alternates";
@@ -42,6 +43,12 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
 
   const related = weightPlateProducts.filter((item) => item.slug !== product.slug).slice(0, 4);
   const productUrl = `${siteUrl}/products/weight-plates/${product.slug}`;
+  const faqs = product.faqs?.length ? product.faqs : [
+    { question: "What is the MOQ for this weight plate?", answer: sourcingFacts.moq },
+    { question: "How do you control plate quality?", answer: sourcingFacts.quality },
+    { question: "How are weight plates packed?", answer: sourcingFacts.packaging },
+    { question: "What is the production lead time?", answer: sourcingFacts.leadTime }
+  ];
   const jsonLd = buildProductPageJsonLd({
     url: productUrl,
     name: product.name,
@@ -53,6 +60,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
   return (
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {product.faqs?.length ? <ProductFaqJsonLd faqs={faqs} /> : null}
       <header className="products-header">
         <a className="products-brand" href="/">
           <img src="/assets/logo-readable.webp" alt="PowerBaseFit" />
@@ -103,6 +111,10 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
           </div>
         </div>
       </section>
+
+      <ProductSpecifications specs={product.specs} />
+      <ProductGallery product={product} />
+      <ProductQuickAnswer product={product} />
 
       <section className="products-section detail-seo-grid">
         <article>
@@ -158,10 +170,12 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
             <span>Features & Advantages</span>
             <h2>Why buyers choose this plate style</h2>
           </div>
-          <p>
-            Each weight plate style should be evaluated by material, handling,
-            finish quality, weight marking, packaging, and target application.
-          </p>
+          <ProductComparison product={product} siblings={weightPlateProducts} categoryPath="/products/weight-plates">
+            <p>
+              Each weight plate style should be evaluated by material, handling,
+              finish quality, weight marking, packaging, and target application.
+            </p>
+          </ProductComparison>
         </div>
         <div className="detail-list-grid">
           {product.features.map((item) => (
@@ -236,22 +250,12 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
           </p>
         </div>
         <div className="faq-list">
-          <article>
-            <h3>What is the MOQ for this weight plate?</h3>
-            <p>{sourcingFacts.moq}</p>
-          </article>
-          <article>
-            <h3>How do you control plate quality?</h3>
-            <p>{sourcingFacts.quality}</p>
-          </article>
-          <article>
-            <h3>How are weight plates packed?</h3>
-            <p>{sourcingFacts.packaging}</p>
-          </article>
-          <article>
-            <h3>What is the production lead time?</h3>
-            <p>{sourcingFacts.leadTime}</p>
-          </article>
+          {faqs.map((faq) => (
+            <article key={faq.question}>
+              <h3>{faq.question}</h3>
+              <p>{faq.answer}</p>
+            </article>
+          ))}
         </div>
       </section>
 

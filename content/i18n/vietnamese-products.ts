@@ -1,10 +1,11 @@
+import { productGallerySrc, type ProductGalleryImage } from "../../app/products/types";
 import { dumbbellProducts } from "../../app/products/dumbbells/productData";
 import { weightPlateProducts } from "../../app/products/weight-plates/productData";
 import { gymAccessoryProducts } from "../../app/products/gym-accessories/productData";
 import type { LocalizedContentVersion, LocalizedImage } from "../../lib/content/types";
 import { viAnswer, viChecklist, viDefinition, vietnameseEditorialAuthor, vietnameseImagePath, vietnameseTechnicalReviewer, viTable, viText } from "./vi-content-helpers";
 
-type ProductSource = { slug: string; name: string; range: string; type: string; image: string; gallery?: string[] };
+type ProductSource = { slug: string; name: string; range: string; type: string; image: string; gallery?: ProductGalleryImage[] };
 type CategoryKey = "dumbbells" | "plates" | "racks" | "accessories";
 export type VietnameseProductProfile = { source: ProductSource; category: CategoryKey; viSlug: string; name: string; keyword: string; index: number };
 type Entry = [string, string, string, string];
@@ -278,7 +279,8 @@ function processText(profile: VietnameseProductProfile) {
 }
 
 function productImages(profile: VietnameseProductProfile): LocalizedImage[] {
-  const sources = [profile.source.gallery?.[0] || profile.source.image, "/assets/dumbbell-production.avif", "/assets/resource-plate-finishing.webp"];
+  const image = profile.category === "dumbbells" ? profile.source.gallery?.[0] : undefined;
+  const sources = [image ? productGallerySrc(image) : profile.source.image, "/assets/dumbbell-production.avif", "/assets/resource-plate-finishing.webp"];
   return sources.map((source, index) => ({ id: `hinh-${index + 1}`, src: vietnameseImagePath(source, profile.viSlug, index), alt: index === 0 ? `${profile.name} cho phòng gym chuyên nghiệp` : index === 1 ? `Quy trình sản xuất thực tế của ${profile.name.toLowerCase()}` : `Kiểm tra bề mặt thực tế cho ${profile.name.toLowerCase()}`, caption: index === 0 ? `Hình ảnh sản phẩm ${profile.name.toLowerCase()} hiện có; cấu hình cuối cùng theo báo giá.` : index === 1 ? "Công đoạn sản xuất thực tế tại PowerBaseFit." : "Kiểm tra thực tế về bề mặt và độ hoàn thiện." }));
 }
 

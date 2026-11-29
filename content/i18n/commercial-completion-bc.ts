@@ -1,3 +1,4 @@
+import { productGallerySrc, type ProductGalleryImage } from "../../app/products/types";
 import type { ContentEntity, ContentManifest, LocalizedContentVersion, LocalizedImage } from "../../lib/content/types";
 import { dumbbellProducts } from "../../app/products/dumbbells/productData";
 import { weightPlateProducts } from "../../app/products/weight-plates/productData";
@@ -12,7 +13,7 @@ const releaseDate = "2026-07-22T02:00:00.000Z";
 type Family = "dumbbells" | "plates" | "accessories";
 type RetiredFamily = "racks";
 type Grade = "B" | "C";
-type ProductSource = { slug: string; name: string; range: string; type: string; image: string; gallery?: string[] };
+type ProductSource = { slug: string; name: string; range: string; type: string; image: string; gallery?: ProductGalleryImage[] };
 type Selection = { grade: Grade; family: Family | RetiredFamily; slug: string; pt: string; es: string; ko: string };
 type ActiveSelection = Selection & { family: Family };
 
@@ -135,7 +136,8 @@ function profileFocus(family: Family, locale: "pt-BR"|"es"|"ko") {
 }
 
 function imageSet(source: ProductSource, name: string, locale: "pt-BR"|"es"|"ko", family: Family): LocalizedImage[] {
-  const gallery = [source.image,...(source.gallery ?? [])].filter((item,index,array)=>array.indexOf(item)===index);
+  const details = family === "dumbbells" ? source.gallery?.map(productGallerySrc) : undefined;
+  const gallery = [source.image,...(details ?? [])].filter((item,index,array)=>array.indexOf(item)===index);
   const process = family === "dumbbells" ? "/assets/dumbbell-production.avif" : family === "plates" ? "/assets/factory-process/plate-surface-treatment.webp" : "/assets/factory-cases/packaging-area-pbf.webp";
   const captions = locale === "pt-BR" ? [`Vista real do produto ${name}`,`Detalhes reais de ${name}`,`Produção, inspeção e embalagem relacionadas a ${name}`] : locale === "es" ? [`Vista real del producto ${name}`,`Detalles reales de ${name}`,`Producción, inspección y embalaje relacionados con ${name}`] : [`${name} 실제 제품 이미지`,`${name} 실제 제품 세부`,`${name} 생산·검사·포장 정보`];
   return [gallery[0],gallery[1] ?? process,process].filter((item,index,array)=>array.indexOf(item)===index).slice(0,3).map((src,index)=>({id:`image-${index+1}`,src,alt:captions[index] ?? captions.at(-1)!,caption:captions[index] ?? captions.at(-1)!}));
