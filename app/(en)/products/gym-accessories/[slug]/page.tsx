@@ -4,6 +4,7 @@ import { getEnglishPageMetadata } from "../../../../../lib/seo/english-alternate
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CheckCircle2, Factory, Globe2, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../../components/MegaMenu";
+import { ProductComparison, ProductFaqJsonLd, ProductGallery, ProductQuickAnswer, ProductSpecifications } from "../../../../components/ProductDetailExtras";
 import { sourcingFacts } from "../../../../site";
 import { getGymAccessoryProduct, gymAccessoryProducts } from "../../../../products/gym-accessories/productData";
 import { buildProductPageJsonLd } from "../../../../../lib/seo/schema";
@@ -50,7 +51,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
   const relatedProducts = nextSiblingProducts(gymAccessoryProducts, product.slug, (item) => item.slug);
   const siteUrl = "https://www.chinafreeweight.com";
   const productUrl = `${siteUrl}/products/gym-accessories/${product.slug}`;
-  const faqs = [
+  const faqs = product.faqs?.length ? product.faqs : [
     {
       question: "What is the MOQ for gym accessories?",
       answer: sourcingFacts.moq
@@ -111,24 +112,12 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
       }
     ]
   };
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer
-      }
-    }))
-  };
 
   return (
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      <ProductFaqJsonLd faqs={faqs} />
       <header className="products-header">
         <a className="products-brand" href="/">
           <img src="/assets/logo-readable.webp" alt="PowerBaseFit" />
@@ -179,6 +168,10 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
           />
         </div>
       </section>
+
+      <ProductSpecifications specs={product.specs} />
+      <ProductGallery product={product} />
+      <ProductQuickAnswer product={product} />
 
       <section className="product-trust-strip" aria-label={`${product.name} supply advantages`}>
         <article>
@@ -247,11 +240,13 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
             <span>Features & Applications</span>
             <h2>Why buyers choose this accessory</h2>
           </div>
-          <p>
-            These details help procurement teams compare accessory items,
-            confirm OEM needs, and prepare product lists before requesting a
-            quotation.
-          </p>
+          <ProductComparison product={product} siblings={gymAccessoryProducts} categoryPath="/products/gym-accessories">
+            <p>
+              These details help procurement teams compare accessory items,
+              confirm OEM needs, and prepare product lists before requesting a
+              quotation.
+            </p>
+          </ProductComparison>
         </div>
         <div className="detail-list-grid">
           {[...product.features, ...product.applications].map((item) => (

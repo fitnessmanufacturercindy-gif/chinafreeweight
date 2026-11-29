@@ -1,4 +1,6 @@
-export type DumbbellProduct = {
+import type { ProductExtras } from "../types";
+
+export type DumbbellProduct = ProductExtras & {
   slug: string;
   name: string;
   range: string;
@@ -9,14 +11,9 @@ export type DumbbellProduct = {
   applications: string[];
   details: string[];
   buyerNotes: string;
-  gallery?: string[];
-  video?: string;
-  videoPoster?: string;
   metaTitle?: string;
   metaDescription?: string;
   seoKeywords?: string[];
-  quickAnswer?: string;
-  faqs?: Array<{ question: string; answer: string }>;
 };
 
 export const dumbbellProducts: DumbbellProduct[] = [
@@ -311,114 +308,6 @@ export const dumbbellProducts: DumbbellProduct[] = [
     applications: ["Commercial dumbbell zones", "Functional training areas", "Distributor inventory"],
     details: ["Hexagonal shape supports stable placement", "Flexible small and full-range planning", "Can be quoted as a set or mixed order"],
     buyerNotes: "A flexible option when buyers need both lighter sizes and commercial gym ranges."
-  },
-  {
-    slug: "cpu-dumbbell-lb",
-    name: "CPU Dumbbell",
-    range: "5-120 lb, 5 lb increments",
-    type: "LB series",
-    image: "/assets/products/dumbbells/catalog-v2/cpu-dumbbell-lb.webp",
-    copy: "LB-system dumbbell series for North American gyms, dealers, and distributor stock programs.",
-    seoKeyword: "LB CPU dumbbell supplier",
-    applications: ["USA gym equipment projects", "North American distributors", "LB dumbbell replacement programs"],
-    details: ["LB range for markets using imperial weights", "Suitable for commercial gym procurement", "Can be planned with export packaging"],
-    buyerNotes: "Recommended for buyers targeting USA, Canada, and other LB-system fitness markets."
-  },
-  {
-    slug: "cpu-square-dumbbell-lb",
-    name: "CPU Square Dumbbell",
-    range: "5-70 lb, 5 lb increments",
-    type: "LB series",
-    image: "/assets/products/dumbbells/catalog-v2/cpu-square-dumbbell-lb.webp",
-    copy: "Square CPU dumbbell in LB range for buyers who need stable storage and export-ready packaging.",
-    seoKeyword: "LB square dumbbell manufacturer",
-    applications: ["Distributor programs", "Commercial free weight zones", "LB market gym projects"],
-    details: ["Square profile supports stable storage", "LB sizing for overseas markets", "Suitable for gym chain and dealer programs"],
-    buyerNotes: "A practical LB option for buyers who want the square-head look and reliable storage."
-  },
-  {
-    slug: "neoprene-dumbbell-lb",
-    name: "Neoprene Dumbbell",
-    range: "2-12 lb",
-    type: "LB series",
-    image: "/assets/products/dumbbells/catalog-v2/neoprene-dumbbell-lb.webp",
-    copy: "Light LB neoprene dumbbells for studio, retail, rehabilitation, and home fitness product lines.",
-    seoKeyword: "LB neoprene dumbbell supplier",
-    applications: ["Retail fitness packs", "Studio class equipment", "Rehabilitation and light training"],
-    details: ["LB size system for retail and light fitness buyers", "Colorful design for quick size recognition", "Can support mixed carton planning"],
-    buyerNotes: "Useful for buyers building light dumbbell programs for retail and home training markets."
-  },
-  {
-    slug: "hex-dumbbell-lb",
-    name: "Hex Dumbbell",
-    range: "2.5-50 kg, 2.5 kg increments",
-    type: "Hex head",
-    image: "/assets/products/dumbbells/catalog-v2/hex-dumbbell-lb.webp",
-    copy: "Commercial hex dumbbell style for free weight zones, strength training areas, and bulk orders.",
-    seoKeyword: "commercial hex dumbbell supplier",
-    applications: ["Commercial gym procurement", "Strength areas", "Wholesale free weight orders"],
-    details: ["Hex shape helps with safety and storage", "Common choice for gyms and dealers", "Can be planned with racks and mixed free weight orders"],
-    buyerNotes: "Best for buyers who want a familiar commercial dumbbell product with broad market acceptance."
-  },
-  {
-    slug: "pu-dumbbell-lb",
-    name: "PU Dumbbell",
-    range: "5 / 10 / 15 / 25 / 35 / 45 lb",
-    type: "PU coating",
-    image: "/assets/products/dumbbells/catalog-v2/pu-dumbbell-lb.webp",
-    copy: "PU dumbbell option for LB-market buyers who need premium finish and long-term gym use.",
-    seoKeyword: "LB PU dumbbell manufacturer",
-    applications: ["Premium club procurement", "Hotel gym projects", "Dealer showroom display"],
-    details: ["PU coating for a premium commercial appearance", "LB sizing for target markets", "Suitable for logo and packaging support"],
-    buyerNotes: "Good for buyers who need a premium LB product line for high-end commercial spaces."
-  },
-  {
-    slug: "tpu-dumbbell-lb",
-    name: "TPU Dumbbell",
-    range: "5-130 lb, 5 lb increments",
-    type: "LB series",
-    image: "/assets/products/dumbbells/catalog-v2/tpu-dumbbell-lb.webp",
-    copy: "TPU LB series for distributors and commercial gyms needing a complete, durable dumbbell line.",
-    seoKeyword: "LB TPU dumbbell supplier",
-    applications: ["USA gym projects", "Distributor stock programs", "Commercial gym chains"],
-    details: ["Wide LB range for serious gym procurement", "TPU finish supports commercial usage", "Can be paired with OEM logo planning"],
-    buyerNotes: "A strong fit for LB markets where buyers need both durability and a broad product range."
-  },
-  {
-    slug: "sus304-dumbbell-lb",
-    name: "SUS304 Dumbbell",
-    range: "2-200 lb, 5 lb increments",
-    type: "Stainless steel",
-    image: "/assets/products/dumbbells/catalog-v2/sus304-dumbbell-lb.webp",
-    copy: "Wide-range stainless steel dumbbell for premium projects, display zones, and high-end facilities.",
-    seoKeyword: "LB stainless steel dumbbell supplier",
-    applications: ["High-end club projects", "Premium residential gyms", "Showroom product lines"],
-    details: ["Stainless steel finish for premium visual value", "Wide LB range for professional buyers", "Suitable for display-focused projects"],
-    buyerNotes: "A premium option when the buyer needs strong visual impact and an extended LB range."
-  },
-  {
-    slug: "adjustable-dumbbell-lb",
-    name: "Adjustable Dumbbell",
-    range: "2-20 lb",
-    type: "Adjustable",
-    image: "/assets/products/dumbbells/catalog-v2/adjustable-dumbbell-lb.webp",
-    copy: "Compact adjustable LB dumbbell for starter fitness programs, retail channels, and home training.",
-    seoKeyword: "light adjustable dumbbell supplier",
-    applications: ["Home fitness retail", "Starter training kits", "Compact exercise products"],
-    details: ["Light LB range for entry-level users", "Space-saving adjustable structure", "Suitable for retail packaging and mixed orders"],
-    buyerNotes: "A good option for retail buyers targeting beginners and compact home training."
-  },
-  {
-    slug: "tpu-adjustable-dumbbell-lb",
-    name: "TPU Adjustable Dumbbell",
-    range: "50 lb / 80 lb",
-    type: "TPU coating",
-    image: "/assets/products/dumbbells/catalog-v2/tpu-adjustable-dumbbell-lb.webp",
-    copy: "TPU adjustable style for buyers planning heavier compact free weight solutions.",
-    seoKeyword: "TPU adjustable dumbbell supplier",
-    applications: ["Compact strength training", "Retail strength products", "Home gym upgrade kits"],
-    details: ["Heavier adjustable options for strength training", "TPU surface for a commercial look", "Suitable for private label product planning"],
-    buyerNotes: "Useful when buyers want adjustable dumbbells with heavier capacity and a more durable exterior."
   },
   {
     slug: "cpu-compact-dumbbell",

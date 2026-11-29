@@ -1,3 +1,5 @@
+import { contentRepository } from "../../lib/content/repository";
+import { isPublishedVersion } from "../../lib/content/types";
 import { kgLbFreeWeightEnglishPost } from "../../content/i18n/kg-lb-free-weight-units-guide";
 import { fixedVsAdjustableEnglishPost } from "../../content/i18n/fixed-vs-adjustable-dumbbells-guide";
 import { barbellFinishEnglishPost } from "../../content/i18n/barbell-finish-guide";
@@ -300,7 +302,14 @@ function getReadingTime(content: string) {
   return `${Math.max(1, Math.round(words / 220))} min read`;
 }
 
-export function getAllPosts(): ResourcePost[] {
+// These existing Markdown posts have always used the legacy display date.
+const legacyUndatedSlugs = new Set([
+  "evaluate-oem-gym-equipment-factory-china",
+  "how-to-choose-commercial-dumbbells",
+  "weight-plates-vs-bumper-plates-b2b-guide"
+]);
+
+function readPosts(): ResourcePost[] {
   const legacyPosts = fs.existsSync(postsDirectory) ? fs
     .readdirSync(postsDirectory)
     .filter((file) => file.endsWith(".md"))
@@ -321,7 +330,7 @@ export function getAllPosts(): ResourcePost[] {
         content: publicContent,
         excerpt: getExcerpt(publicContent),
         readingTime: getReadingTime(publicContent),
-        publishedAt: data.published_at || "2026-07-16",
+        publishedAt: data.published_at || (legacyUndatedSlugs.has(slug) ? "2026-07-16" : ""),
         updatedAt: data.updated_at || data.published_at || "2026-07-16",
         ...(postVisuals[slug] || fallbackVisuals)
       };
@@ -2115,6 +2124,26 @@ export function getAllPosts(): ResourcePost[] {
       if (bIndex === -1) return -1;
       return aIndex - bIndex;
     });
+}
+
+let posts: ResourcePost[] | undefined;
+
+function postCatalog() {
+  return posts ??= readPosts();
+}
+
+function isPublishedPost(post: ResourcePost) {
+  return isPublishedVersion({ publishStatus: "published", publishedAt: post.publishedAt })
+    && !contentRepository.isUnpublishedBlogPath("en", `/resources/${post.slug}`);
+}
+
+export function getAllPosts(): ResourcePost[] {
+  return postCatalog().filter(isPublishedPost);
+}
+
+export function isUnpublishedEnglishPost(slug: string): boolean {
+  const post = postCatalog().find((item) => item.slug === slug);
+  return Boolean(post && !isPublishedPost(post));
 }
 
 export function getPostBySlug(slug: string) {

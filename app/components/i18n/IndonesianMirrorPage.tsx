@@ -1,5 +1,6 @@
 import { groupedBlogPosts, relatedProductLinks } from "../../../lib/content/internal-links";
 import { BlogRelatedLinks, InternalLinkList, relatedProductHeading } from "./InternalLinkLists";
+import { canLinkToBlogPath } from "../../resources/blog-links";
 import {
   ArrowRight,
   CheckCircle2,
@@ -14,6 +15,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type { ContentBlock, PublishedContent } from "../../../lib/content/types";
 import { contentRepository } from "../../../lib/content/repository";
+import { productGallerySrc } from "../../products/types";
 import { getDumbbellProduct } from "../../products/dumbbells/productData";
 import { getWeightPlateProduct } from "../../products/weight-plates/productData";
 import { getGymAccessoryProduct } from "../../products/gym-accessories/productData";
@@ -74,10 +76,14 @@ function sourceSlug(content: PublishedContent) {
 function productData(content: PublishedContent): ProductData | undefined {
   const path = englishPath(content);
   const slug = sourceSlug(content);
-  if (path.includes("/products/dumbbells/")) return getDumbbellProduct(slug);
-  if (path.includes("/products/weight-plates/")) return getWeightPlateProduct(slug);
-  if (path.includes("/products/gym-accessories/")) return getGymAccessoryProduct(slug);
-  return undefined;
+  if (path.includes("/products/dumbbells/")) {
+    const product = getDumbbellProduct(slug);
+    return product && { ...product, gallery: product.gallery?.map(productGallerySrc) };
+  }
+  const product = path.includes("/products/weight-plates/")
+    ? getWeightPlateProduct(slug)
+    : path.includes("/products/gym-accessories/") ? getGymAccessoryProduct(slug) : undefined;
+  return product && { ...product, gallery: undefined };
 }
 
 function paragraphs(content?: string) {
@@ -94,7 +100,7 @@ function markdownContent(content: string) {
           {lines.map((line) => {
             const value = line.slice(2);
             const link = value.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/u);
-            return <li key={line}>{link ? <a href={link[2]}>{link[1]}</a> : value}</li>;
+            return <li key={line}>{link && canLinkToBlogPath(link[2]) ? <a href={link[2]}>{link[1]}</a> : link?.[1] ?? value}</li>;
           })}
         </ul>
       );
