@@ -1,10 +1,11 @@
+import { productGallerySrc, type ProductGalleryImage } from "../../app/products/types";
 import { dumbbellProducts } from "../../app/products/dumbbells/productData";
 import { weightPlateProducts } from "../../app/products/weight-plates/productData";
 import { gymAccessoryProducts } from "../../app/products/gym-accessories/productData";
 import type { ContentEntity, LocalizedContentVersion, LocalizedImage } from "../../lib/content/types";
 import { frAnswer, frChecklist, frDefinition, frenchEditorialAuthor, frenchImagePath, frenchTechnicalReviewer, frTable, frText } from "./fr-content-helpers";
 
-type ProductSource = { slug: string; name: string; range: string; type: string; image: string; gallery?: string[] };
+type ProductSource = { slug: string; name: string; range: string; type: string; image: string; gallery?: ProductGalleryImage[] };
 type CategoryKey = "dumbbells" | "plates" | "racks" | "accessories";
 type FrenchProductProfile = { source: ProductSource; category: CategoryKey; frSlug: string; name: string; keyword: string };
 
@@ -159,7 +160,8 @@ function processText(profile: FrenchProductProfile) {
 }
 
 function productImages(profile: FrenchProductProfile): LocalizedImage[] {
-  const product = profile.source.gallery?.[0] || profile.source.image;
+  const image = profile.category === "dumbbells" ? profile.source.gallery?.[0] : undefined;
+  const product = image ? productGallerySrc(image) : profile.source.image;
   const sources = [product, "/assets/dumbbell-production.avif", "/assets/resource-plate-finishing.webp"];
   return sources.map((src, index) => ({
     id: `image-${index + 1}`, src: frenchImagePath(src, profile.frSlug, index),
