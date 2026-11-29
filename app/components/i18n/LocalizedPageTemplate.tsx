@@ -1,3 +1,4 @@
+import { canLinkToBlogPath } from "../../resources/blog-links";
 import { contentRepository } from "../../../lib/content/repository";
 import type { PublishedContent } from "../../../lib/content/types";
 import { existsSync } from "node:fs";
@@ -119,10 +120,11 @@ function tableRows(value: unknown): string[][] {
     : [];
 }
 
-function inlineFormat(text: string): ReactNode {
+function inlineFormat(text: string, publicPath: string): ReactNode {
   const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
   return parts.map((part, index) => {
     const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link && !canLinkToBlogPath(link[2], publicPath)) return link[1];
     if (link) return <a key={`${index}-${link[2]}`} href={link[2]}>{link[1]}</a>;
     if (part.startsWith("**") && part.endsWith("**")) return <strong key={index}>{part.slice(2, -2)}</strong>;
     return part;
@@ -133,7 +135,8 @@ function parseTableRow(line: string) {
   return line.replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim());
 }
 
-function renderLocalizedMarkdown(markdown: string): ReactNode[] {
+function renderLocalizedMarkdown(markdown: string, publicPath: string): ReactNode[] {
+  const format = (text: string) => inlineFormat(text, publicPath);
   const lines = markdown.split("\n");
   const output: ReactNode[] = [];
   let index = 0;
@@ -141,7 +144,7 @@ function renderLocalizedMarkdown(markdown: string): ReactNode[] {
     const line = lines[index].trim();
     if (!line) { index += 1; continue; }
     if (line.startsWith("### ")) {
-      output.push(<h3 key={`h3-${index}`}>{inlineFormat(line.slice(4))}</h3>);
+      output.push(<h3 key={`h3-${index}`}>{format(line.slice(4))}</h3>);
       index += 1;
       continue;
     }
@@ -155,8 +158,8 @@ function renderLocalizedMarkdown(markdown: string): ReactNode[] {
       }
       output.push(
         <div className="localized-table-wrap" key={`table-${index}`}>
-          <table><thead><tr>{headers.map((header) => <th scope="col" key={header}>{inlineFormat(header)}</th>)}</tr></thead>
-            <tbody>{rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inlineFormat(cell)}</td>)}</tr>)}</tbody>
+          <table><thead><tr>{headers.map((header) => <th scope="col" key={header}>{format(header)}</th>)}</tr></thead>
+            <tbody>{rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{format(cell)}</td>)}</tr>)}</tbody>
           </table>
         </div>
       );
@@ -168,7 +171,7 @@ function renderLocalizedMarkdown(markdown: string): ReactNode[] {
         items.push(lines[index].trim().slice(2));
         index += 1;
       }
-      output.push(<ul className="localized-checklist" key={`ul-${index}`}>{items.map((item) => <li key={item}>{inlineFormat(item)}</li>)}</ul>);
+      output.push(<ul className="localized-checklist" key={`ul-${index}`}>{items.map((item) => <li key={item}>{format(item)}</li>)}</ul>);
       continue;
     }
     if (/^\d+\. /.test(line)) {
@@ -177,7 +180,7 @@ function renderLocalizedMarkdown(markdown: string): ReactNode[] {
         items.push(lines[index].trim().replace(/^\d+\. /, ""));
         index += 1;
       }
-      output.push(<ol key={`ol-${index}`}>{items.map((item) => <li key={item}>{inlineFormat(item)}</li>)}</ol>);
+      output.push(<ol key={`ol-${index}`}>{items.map((item) => <li key={item}>{format(item)}</li>)}</ol>);
       continue;
     }
     const paragraph = [line];
@@ -186,7 +189,7 @@ function renderLocalizedMarkdown(markdown: string): ReactNode[] {
       paragraph.push(lines[index].trim());
       index += 1;
     }
-    output.push(<p key={`p-${index}`}>{inlineFormat(paragraph.join(" "))}</p>);
+    output.push(<p key={`p-${index}`}>{format(paragraph.join(" "))}</p>);
   }
   return output;
 }
@@ -268,7 +271,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
               {block.heading ? <h2>{block.heading}</h2> : null}
               {block.data?.component === "definition" && typeof block.data.term === "string" ? <p className="localized-definition-term">{block.data.term}</p> : null}
               {block.content ? <div className={block.data?.component === "quick-answer" ? "localized-quick-answer" : block.data?.component === "definition" ? "localized-definition" : undefined}>{paragraphs(block.content)}</div> : null}
-              {typeof block.data?.markdown === "string" ? <div className={block.data?.component === "quick-answer" ? "localized-quick-answer" : block.data?.component === "definition" ? "localized-definition" : undefined}>{renderLocalizedMarkdown(block.data.markdown)}</div> : null}
+              {typeof block.data?.markdown === "string" ? <div className={block.data?.component === "quick-answer" ? "localized-quick-answer" : block.data?.component === "definition" ? "localized-definition" : undefined}>{renderLocalizedMarkdown(block.data.markdown, version.publicPath)}</div> : null}
               {block.type === "specifications" && stringArray(block.data?.columns).length && tableRows(block.data?.rows).length ? (
                 <div className="localized-table-wrap">
                   <table>

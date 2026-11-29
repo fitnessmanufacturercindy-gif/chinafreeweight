@@ -1,3 +1,4 @@
+import { canLinkToBlogPath } from "../../resources/blog-links";
 import {
   ArrowRight,
   CheckCircle2,
@@ -97,7 +98,7 @@ function markdownContent(content: string) {
           {lines.map((line) => {
             const value = line.slice(2);
             const link = value.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/u);
-            return <li key={line}>{link ? <a href={link[2]}>{link[1]}</a> : value}</li>;
+            return <li key={line}>{link && canLinkToBlogPath(link[2]) ? <a href={link[2]}>{link[1]}</a> : link?.[1] ?? value}</li>;
           })}
         </ul>
       );

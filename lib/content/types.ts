@@ -124,6 +124,15 @@ export type PublishedContent = {
   version: LocalizedContentVersion;
 };
 
-export function isPublishedVersion(version: LocalizedContentVersion | undefined): version is LocalizedContentVersion {
-  return Boolean(version && version.publishStatus === "published" && version.publishedAt);
+type Publication = Pick<LocalizedContentVersion, "publishStatus" | "publishedAt">;
+
+// Static routes and their consumers use the same cutoff for the lifetime of the build process.
+const buildTime = process.env.CFW_PUBLICATION_BUILD_TIME;
+export const publicationTime = buildTime ? Number(buildTime) : Date.now();
+
+export function isPublishedVersion<T extends Publication>(
+  version: T | undefined,
+  now = publicationTime
+): version is T {
+  return Boolean(version?.publishStatus === "published" && version.publishedAt && Date.parse(version.publishedAt) <= now);
 }
