@@ -1,3 +1,5 @@
+import { groupedBlogPosts, relatedProductLinks } from "../../../lib/content/internal-links";
+import { BlogRelatedLinks, InternalLinkList, relatedProductHeading } from "./InternalLinkLists";
 import { canLinkToBlogPath } from "../../resources/blog-links";
 import {
   ArrowRight,
@@ -254,6 +256,9 @@ function ProductMirror({ content }: { content: PublishedContent }) {
       <section className={styles.darkBand}><div><span>{tr(locale, "Fitur utama", "Najważniejsze punkty", "Belangrijkste punten")}</span><h2>{tr(locale, "Hal yang perlu dikonfirmasi sebelum sampel dan produksi", "Co potwierdzić przed próbką i produkcją", "Wat u vóór monster en productie bevestigt")}</h2></div><ul>{featureItems.map((item) => <li key={item}><CheckCircle2 />{item}</li>)}</ul></section>
       <section className={styles.twoColumn}><div><span>{tr(locale, "Aplikasi", "Zastosowanie", "Toepassing")}</span><h2>{tr(locale, "Penggunaan dan posisi produk", "Sposób użycia i pozycjonowanie produktu", "Gebruik en positionering van het product")}</h2><p>{textBlock(version.body[5], version.description)}</p><ul>{(locale === "nl" ? ["Commerciële sportscholen", "Distributeurs en importeurs", "Private-labelprojecten"] : locale === "pl" ? ["Siłownie komercyjne", "Dystrybutorzy i importerzy", "Projekty marki własnej"] : ["Gym komersial", "Distributor dan importir", "Proyek merek sendiri"]).map((item) => <li key={item}>{item}</li>)}</ul></div><div><span>{tr(locale, "OEM dan merek sendiri", "OEM i marka własna", "OEM en private label")}</span><h2>{tr(locale, "Opsi merek untuk pasar Indonesia", "Opcje marki dla rynku polskiego", "Merkopties voor de Nederlandse markt")}</h2><ul>{oemItems.map((item) => <li key={item}><ShieldCheck />{item}</li>)}</ul></div></section>
       <section className={styles.infoSection}><EditorialGrid version={version} start={5} end={12} /></section>
+      <div className={styles.infoSection}>
+        <InternalLinkList heading={relatedProductHeading(locale)} links={relatedProductLinks(content)} />
+      </div>
       <FinalCta locale={locale} />
     </main>
   );
@@ -269,6 +274,7 @@ function ArticleMirror({ content }: { content: PublishedContent }) {
     <main className={`${styles.page} ${styles.articlePage}`} data-page-family="article">
       <section className={styles.articleHero}><div><a href={tr(locale, "/id/blog", "/pl/blog", "/nl/blog")}>← {tr(locale, "Semua panduan", "Wszystkie poradniki", "Alle inkoopgidsen")}</a><span>{tr(locale, "Panduan teknis untuk pembeli Indonesia", "Poradnik techniczny dla polskich buyerów", "Technische gids voor Nederlandse B2B-inkopers")}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.articleMeta}>{tr(locale, "Ditulis oleh", "Autor", "Auteur")} {version.author?.name} · {tr(locale, "Ditinjau oleh", "Weryfikacja", "Technische controle")} {version.reviewedBy?.name}</div></div>{hero ? <picture>{avifSibling(hero) ? <source srcSet={avifSibling(hero)} type="image/avif" sizes="(max-width: 900px) 100vw, 52vw" /> : null}<img src={hero} alt={version.images[0]?.alt ?? version.h1} width={version.images[0]?.width} height={version.images[0]?.height} fetchPriority="high" decoding="async" sizes="(max-width: 900px) 100vw, 52vw" /></picture> : null}</section>
       <div className={styles.articleLayout}><aside><strong>{tr(locale, "Dalam panduan ini", "W tym poradniku", "In deze gids")}</strong>{version.body.slice(0, 12).map((block) => block.heading ? <a key={block.id} href={`#${block.id}`}>{block.heading}</a> : null)}</aside><article className={styles.articleBody}>{version.body.map((block, index) => { const image = version.images[inlineImagePositions.indexOf(index) + 1]; return <div id={block.id} key={block.id}><EditorialBlock block={block} />{inlineImagePositions.includes(index) && image ? <figure><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure> : null}</div>; })}</article></div>
+      <BlogRelatedLinks locale={locale} entity={content.entity} className={styles.infoSection} />
       <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{item.answer}</p></article>)}</div></section>
       <FinalCta locale={locale} />
     </main>
@@ -293,7 +299,8 @@ function CategoryMirror({ content }: { content: PublishedContent }) {
 
 function ResourceIndexMirror({ version }: { version: Version }) {
   const locale = mirrorLocale(version);
-  const posts = contentRepository.listPublished({ locale }).filter(({ entity }) => entity.type === "blog");
+  const postOrder = new Map(contentRepository.listPublished({ locale, type: "blog" })
+    .map(({ entity }, index) => [entity.id, index]));
   return (
     <main className={`${styles.page} ${styles.resourcesPage}`} data-page-family="resources">
       <section className={styles.resourceHero}>
@@ -304,20 +311,22 @@ function ResourceIndexMirror({ version }: { version: Version }) {
           <article><PackageCheck /><strong>{tr(locale, "Siap untuk RFQ", "Gotowe do RFQ", "Klaar voor uw RFQ")}</strong><p>{tr(locale, "Tabel dan checklist yang dapat diterapkan.", "Tabele i checklisty do praktycznego zastosowania.", "Praktische tabellen en checklists voor uw aanvraag.")}</p></article>
         </div>
       </section>
-      <section className={styles.postGrid}>
-        {posts.map((post, index) => (
-          <article key={post.entity.id}>
-            <a href={post.version.publicPath}>
-              <img
-                src={post.version.images[0]?.src}
-                alt={post.version.images[0]?.alt ?? post.version.h1}
-                loading={index ? "lazy" : "eager"}
-              />
-              <div><span>0{index + 1}</span><h2>{post.version.h1}</h2><p>{post.version.description}</p><strong>{tr(locale, "Baca panduan", "Czytaj poradnik", "Lees de gids")} <ArrowRight size={18} /></strong></div>
-            </a>
-          </article>
-        ))}
-      </section>
+      {[...groupedBlogPosts(locale)].map(([cluster, posts], groupIndex) => (
+        <section className={styles.postGrid} key={cluster} data-blog-cluster={cluster}>
+          {posts.map((post, index) => (
+            <article key={post.entity.id}>
+              <a href={post.version.publicPath}>
+                <img
+                  src={post.version.images[0]?.src}
+                  alt={post.version.images[0]?.alt ?? post.version.h1}
+                  loading={groupIndex || index ? "lazy" : "eager"}
+                />
+                <div><span>0{(postOrder.get(post.entity.id) ?? index) + 1}</span><h2>{post.version.h1}</h2><p>{post.version.description}</p><strong>{tr(locale, "Baca panduan", "Czytaj poradnik", "Lees de gids")} <ArrowRight size={18} /></strong></div>
+              </a>
+            </article>
+          ))}
+        </section>
+      ))}
       <FinalCta locale={locale} />
     </main>
   );

@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { nextSiblingProducts } from "../../../../../lib/content/internal-links";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, Factory, Globe2, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../../components/MegaMenu";
@@ -41,7 +42,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
     notFound();
   }
 
-  const related = weightPlateProducts.filter((item) => item.slug !== product.slug).slice(0, 4);
+  const related = nextSiblingProducts(weightPlateProducts, product.slug, (item) => item.slug);
   const productUrl = `${siteUrl}/products/weight-plates/${product.slug}`;
   const faqs = product.faqs?.length ? product.faqs : [
     { question: "What is the MOQ for this weight plate?", answer: sourcingFacts.moq },

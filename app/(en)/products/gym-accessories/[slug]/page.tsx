@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { nextSiblingProducts } from "../../../../../lib/content/internal-links";
 import { getEnglishPageMetadata } from "../../../../../lib/seo/english-alternates";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CheckCircle2, Factory, Globe2, PackageCheck, ShieldCheck } from "lucide-react";
@@ -47,9 +48,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
     notFound();
   }
 
-  const relatedProducts = gymAccessoryProducts
-    .filter((item) => item.slug !== product.slug)
-    .slice(0, 3);
+  const relatedProducts = nextSiblingProducts(gymAccessoryProducts, product.slug, (item) => item.slug);
   const siteUrl = "https://www.chinafreeweight.com";
   const productUrl = `${siteUrl}/products/gym-accessories/${product.slug}`;
   const faqs = product.faqs?.length ? product.faqs : [

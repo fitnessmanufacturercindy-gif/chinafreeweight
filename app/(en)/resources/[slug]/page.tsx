@@ -1,3 +1,4 @@
+import { BlogRelatedLinks } from "../../../components/i18n/InternalLinkLists";
 import { canLinkToBlogPath } from "../../../resources/blog-links";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -148,7 +149,7 @@ function renderArticleImage(image: ResourceImage, key: string) {
   );
 }
 
-function renderMarkdown(content: string, images: ResourceImage[], publicPath: string) {
+function renderMarkdown(content: string, images: ResourceImage[], publicPath: string, relatedLinks: ReactNode) {
   const format = (text: string) => inlineFormat(text, publicPath);
   const lines = content.split("\n");
   const blocks: ReactNode[] = [];
@@ -156,6 +157,7 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
   let h2Count = 0;
   let imageIndex = 0;
   let faqMode = false;
+  let insertedRelatedLinks = false;
 
   while (index < lines.length) {
     const line = lines[index].trim();
@@ -175,6 +177,10 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
       if ([4, 7].includes(h2Count) && images[imageIndex]) {
         blocks.push(renderArticleImage(images[imageIndex], `article-image-${imageIndex}`));
         imageIndex += 1;
+      }
+      if (faqMode && !insertedRelatedLinks) {
+        blocks.push(relatedLinks);
+        insertedRelatedLinks = true;
       }
       const heading = line.slice(3);
       blocks.push(
@@ -288,6 +294,7 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
     blocks.push(renderArticleImage(images[imageIndex], `article-image-tail-${imageIndex}`));
     imageIndex += 1;
   }
+  if (!insertedRelatedLinks) blocks.push(relatedLinks);
   return blocks;
 }
 
@@ -386,7 +393,9 @@ export default async function ResourceArticlePage({ params }: PageProps) {
       </section>
 
       <div className="article-layout">
-        <article className="article-content">{renderMarkdown(post.content, post.articleImages, `/resources/${post.slug}`)}</article>
+        <article className="article-content">{renderMarkdown(post.content, post.articleImages, `/resources/${post.slug}`,
+          <BlogRelatedLinks key="mapped-related-links" locale="en" englishPath={`/resources/${slug}`} />
+        )}</article>
 
         <aside className="article-sidebar" aria-label="Related products and enquiries">
           <div className="sidebar-card sidebar-products">

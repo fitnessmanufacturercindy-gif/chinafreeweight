@@ -36,7 +36,7 @@ function fingerprint(markup: string) {
   return createHash("sha256").update(markup).digest("hex");
 }
 
-test("English product pages match the PR #50 static markup snapshots", async () => {
+test("English product pages match the static markup snapshots (PR #50 baseline, re-baselined for the Task 2 related-product rotation)", async () => {
   const snapshots = new Map(Object.entries(baseline));
 
   for (const [page, params] of routes) {
@@ -129,7 +129,7 @@ test("English product routes render supplied extras and omit missing values", as
     }
     assert.doesNotMatch(markup, /<h3>What is the MOQ for|<h3>What is a textured rubber hex dumbbell\?/u);
     if (page === DumbbellPage) {
-      assert.equal(fingerprint(markup), "e117494110bdda1025d0d20d75b2ce690a04e67199499fccc0495255571e84f3");
+      assert.equal(fingerprint(markup), "e772598a960eae0aef5d82e9c391121d3fbb2298dd91db0f5cb2ca3392a9d767");
     }
   }
 });
