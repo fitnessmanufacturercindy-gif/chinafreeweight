@@ -1,5 +1,4 @@
 import { legacyAssetRedirects, legacyRedirects } from "./lib/seo/legacy-redirects.mjs";
-import { PHASE_PRODUCTION_BUILD } from "next/constants.js";
 import createNextIntlPlugin from "next-intl/plugin";
 
 const redirects = [...legacyRedirects, ...legacyAssetRedirects];
@@ -71,13 +70,15 @@ const nextConfig = {
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
-export default function config(phase) {
-  if (phase !== PHASE_PRODUCTION_BUILD) return withNextIntl(nextConfig);
+// Hostinger wraps this file in a generated config that merges `output: "standalone"`.
+// That merge only works when the default export is a config OBJECT; a phase function
+// makes Hostinger drop every setting and fail with "no standalone server or static output".
+// Keep `export default <object>` (see tests/seo/next-config-hostinger.test.ts).
+// One publication cutoff is inlined into all built routes, including XML handlers that may run at request time.
+process.env.CFW_PUBLICATION_BUILD_TIME ??= String(Date.now());
 
-  // Inline one cutoff in all built routes, including XML handlers that may run at request time.
-  process.env.CFW_PUBLICATION_BUILD_TIME ??= String(Date.now());
-  return withNextIntl({
-    ...nextConfig,
-    env: { CFW_PUBLICATION_BUILD_TIME: process.env.CFW_PUBLICATION_BUILD_TIME }
-  });
-}
+export default withNextIntl({
+  ...nextConfig,
+  output: "standalone",
+  env: { CFW_PUBLICATION_BUILD_TIME: process.env.CFW_PUBLICATION_BUILD_TIME }
+});
