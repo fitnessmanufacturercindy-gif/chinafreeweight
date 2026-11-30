@@ -1,5 +1,6 @@
 import { unstable_cache } from "next/cache";
 import sanitizeHtml from "sanitize-html";
+import { gonePaths } from "../seo/gone-paths";
 
 export const cmsCategories = ["dumbbells", "weight-plates", "gym-accessories"] as const;
 type Category = (typeof cmsCategories)[number];
@@ -25,6 +26,11 @@ type RestEntry = {
   };
 };
 
+// Test, sample and draft entries created while piloting the CMS must never be published,
+// listed, or included in sitemaps (e.g. "12-sided-steel-dumbbell-cms-sample", 2026-11-30).
+const nonPublicSlug = /(?:^|-)(?:cms-(?:sample|test|draft|demo)|test|draft)(?:-|$)/;
+export const isPublicCmsSlug = (slug: string) => !nonPublicSlug.test(slug);
+
 export const cmsTag = (kind: CmsKind) => `cfw-wordpress-${kind}`;
 export const cmsEnabled = () => Boolean(process.env.CMS_WORDPRESS_URL);
 
@@ -49,6 +55,8 @@ function mapEntry(entry: RestEntry, kind: CmsKind) {
     .map((term) => term.slug));
   const category = cmsCategories.find((item) => categories.has(item));
   if (kind === "products" && !category) return null;
+  const path = kind === "articles" ? `/resources/${entry.slug}` : `/products/${category}/${entry.slug}`;
+  if (!isPublicCmsSlug(entry.slug) || gonePaths.has(path)) return null;
 
   const media = entry._embedded?.["wp:featuredmedia"]?.[0];
   const modified = new Date(`${entry.modified_gmt}Z`);
@@ -56,7 +64,7 @@ function mapEntry(entry: RestEntry, kind: CmsKind) {
   return {
     slug: entry.slug,
     category,
-    path: kind === "articles" ? `/resources/${entry.slug}` : `/products/${category}/${entry.slug}`,
+    path,
     title: asText(entry.title.rendered),
     excerpt: asText(entry.excerpt.rendered),
     html: sanitizeHtml(entry.content.rendered, {

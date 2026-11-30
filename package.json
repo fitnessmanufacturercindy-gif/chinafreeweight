@@ -9,7 +9,7 @@
     "start": "next start --hostname 127.0.0.1",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test tests/i18n/infrastructure.test.ts tests/i18n/blog-publication.test.ts tests/seo/gsc-404-2026-11-27.test.ts tests/seo/next-config-hostinger.test.ts",
+    "test": "node --import tsx --test tests/i18n/infrastructure.test.ts tests/i18n/blog-publication.test.ts tests/seo/gsc-404-2026-11-27.test.ts tests/seo/next-config-hostinger.test.ts tests/seo/cms-public-entries.test.ts",
     "audit:multilingual-blogs": "tsx scripts/audit-multilingual-blog-expansion.ts",
     "audit:rendered-blogs": "tsx scripts/audit-rendered-multilingual-pages.ts",
     "site:health": "node scripts/site-health-check.js",
