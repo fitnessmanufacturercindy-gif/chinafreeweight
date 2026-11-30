@@ -1,0 +1,37 @@
+{
+  "import-guide": [
+    "exw-fob-cif-ddp-free-weight-import-guide",
+    "pre-shipment-inspection-dumbbells-weight-plates",
+    "tt-vs-letter-of-credit-free-weight-order-guide"
+  ],
+  "import-cost-guide": [
+    "landed-cost-wholesale-free-weights",
+    "how-many-dumbbells-fit-container-loading-guide",
+    "export-packaging-dumbbells-weight-plates"
+  ],
+  "moq-guide": [
+    "free-weight-moq-mixed-sku-order-guide",
+    "custom-free-weight-production-lead-time-guide",
+    "commercial-free-weight-rfq-checklist"
+  ],
+  "oem-vs-odm-guide": [
+    "evaluate-oem-gym-equipment-factory-china",
+    "custom-free-weight-tooling-mold-ownership-guide",
+    "oem-free-weight-sample-approval-process"
+  ],
+  "private-label-guide": [
+    "private-label-free-weight-gtin-barcode-guide",
+    "custom-logo-options-dumbbells-weight-plates",
+    "custom-logo-cable-attachments-private-label-guide"
+  ],
+  "olympic-vs-standard-guide": [
+    "olympic-plate-hole-barbell-sleeve-fit-guide",
+    "weight-plate-outside-diameter-profile-guide",
+    "bumper-plate-thickness-sleeve-capacity-guide"
+  ],
+  "professional-gym-list-guide": [
+    "fixed-vs-adjustable-dumbbells-commercial-gym",
+    "plan-commercial-dumbbell-set",
+    "weight-plate-storage-rack-buying-guide"
+  ]
+}

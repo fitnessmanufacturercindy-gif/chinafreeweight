@@ -1,3 +1,5 @@
+import unpairedLocalePosts from "../../content/seo/unpaired-locale-posts.json";
+import { isSitemapContentEligible } from "../seo/sitemap-eligibility";
 import blogLinkMap from "../../content/seo/blog-link-map.json";
 import { dumbbellProducts } from "../../app/products/dumbbells/productData";
 import { gymAccessoryProducts } from "../../app/products/gym-accessories/productData";
@@ -14,6 +16,17 @@ const productPaths = [
 ];
 const englishProducts = new Map<string, string>(productPaths);
 const productOrder = new Map<string, number>(productPaths.map(([path], index) => [path, index]));
+const unpairedGuides = new Map(Object.entries(unpairedLocalePosts));
+const unpairedPostsByGuide = new Map<string, string[]>();
+for (const [id, slugs] of unpairedGuides) {
+  for (const slug of slugs) {
+    const path = `/resources/${slug}`;
+    const ids = unpairedPostsByGuide.get(path) ?? [];
+    ids.push(id);
+    unpairedPostsByGuide.set(path, ids);
+  }
+}
+
 const blogMap = new Map(blogLinkMap.map((row) => [row.en_path, row]));
 
 // These existing English resource pages are file-backed and have no manifest entity.
@@ -27,6 +40,21 @@ export type InternalLink = { href: string; label: string };
 
 function asLink({ version }: PublishedContent): InternalLink {
   return { href: version.publicPath, label: version.h1 };
+}
+
+export function projectLinks(
+  { entity, version }: PublishedContent,
+  repository: ContentRepository = contentRepository
+): InternalLink[] {
+  let targets: PublishedContent[];
+  if (entity.type === "projects") {
+    targets = repository.listPublished({ locale: version.locale, type: "case" });
+  } else if (entity.type === "case" || entity.type === "factory" || entity.type === "oem") {
+    targets = repository.listPublished({ locale: version.locale, type: "projects" });
+  } else {
+    return [];
+  }
+  return targets.filter((target) => isSitemapContentEligible(target, repository)).map(asLink);
 }
 
 export function nextSiblingProducts<T>(
@@ -86,12 +114,15 @@ export function englishBlogPath(entity: ContentEntity): string | undefined {
 }
 
 export function resolveBlogLinks(
-  englishPath: string | undefined,
+  source: string | ContentEntity | undefined,
   locale: InternalLocale,
   repository: ContentRepository = contentRepository
 ): { guides: InternalLink[]; products: InternalLink[] } {
+  const englishPath = typeof source === "string" ? source : source && englishBlogPath(source);
   const row = englishPath ? blogMap.get(englishPath) : undefined;
-  if (!row) return { guides: [], products: [] };
+  const unpairedSlugs = !englishPath && source && typeof source !== "string"
+    ? unpairedGuides.get(source.id)
+    : undefined;
 
   function resolve(path: string, type: ContentType): InternalLink[] {
     if (locale === "en" && type === "product") {
@@ -102,17 +133,29 @@ export function resolveBlogLinks(
     if (english) {
       if (english.entity.type !== type) return [];
       const target = repository.getPublishedVersion(english.entity.id, locale);
-      return target ? [asLink(target)] : [];
+      return target && isSitemapContentEligible(target, repository) ? [asLink(target)] : [];
     }
     if (locale !== "en" || type !== "blog" || !standaloneEnglishGuides.has(path)) return [];
     const label = getPostBySlug(path.slice("/resources/".length))?.title;
     return label ? [{ href: path, label }] : [];
   }
 
-  const guides = row.related_guide_slugs.flatMap((slug) => {
+  const localizedPosts = (englishPath ? unpairedPostsByGuide.get(englishPath) ?? [] : []).flatMap((id) => {
+    const post = repository.getPublishedVersion(id, locale);
+    return post?.entity.type === "blog" && !englishBlogPath(post.entity) &&
+      isSitemapContentEligible(post, repository) ? [asLink(post)] : [];
+  });
+  const guideSlugs = unpairedSlugs ?? [
+    ...(row?.related_guide_slugs ?? []),
+    ...(locale === "ar" ? row?.arabic_related_guide_slugs ?? [] : [])
+  ];
+  const mappedGuides = guideSlugs.flatMap((slug) => {
     const path = `/resources/${slug}`;
     return path === englishPath ? [] : resolve(path, "blog");
   });
+  const guides = [...mappedGuides, ...localizedPosts].slice(0, 7);
+  if (!row) return { guides, products: [] };
+
   const products = row.related_product_paths.flatMap((path) => resolve(path, "product"));
   if (row.cluster === "olympic-barbell" || !row.related_product_paths.length ||
       products.length < row.related_product_paths.length) {

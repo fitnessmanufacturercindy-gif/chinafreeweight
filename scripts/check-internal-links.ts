@@ -120,4 +120,9 @@ console.log(`\nProducts below 4: ${lowProducts.length}. Posts below 3: ${lowBlog
 console.log(`Categories missing product links: ${incomplete.length}\n${incomplete.join("\n")}`);
 console.log(`Zero-inbound URLs: ${zero.length}\n${zero.map(([path]) => path).join("\n")}`);
 
-if (unreadable || (!reportOnly && zero.length)) process.exitCode = 1;
+console.log("\nPosts below 3 (URL and distinct inbound sources):");
+for (const page of lowBlogs) console.log(`${pagePath(page.url.pathname)} (${page.sources.size})`);
+
+if (unreadable || (!reportOnly && (zero.length || lowProducts.length || lowBlogs.length || incomplete.length))) {
+  process.exitCode = 1;
+}
