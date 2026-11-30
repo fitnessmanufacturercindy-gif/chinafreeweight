@@ -80,9 +80,7 @@ export default function InquiryForm() {
       nextErrors.email = "Please enter a valid business email address.";
     }
 
-    if (!values.phone.trim()) {
-      nextErrors.phone = "Please enter your phone or WhatsApp number.";
-    } else if (!phonePattern.test(values.phone.trim())) {
+    if (values.phone.trim() && !phonePattern.test(values.phone.trim())) {
       nextErrors.phone = "Use international format, e.g. +1 555 123 4567.";
     }
 
@@ -152,7 +150,7 @@ export default function InquiryForm() {
       </label>
 
       <label>
-        WhatsApp / Phone <span className="required-mark">*</span>
+        Phone / WhatsApp (optional)
         <input
           type="tel"
           name="phone"
@@ -160,7 +158,6 @@ export default function InquiryForm() {
           onChange={(event) => updateField("phone", event.target.value)}
           placeholder="+1 555 123 4567"
           aria-invalid={Boolean(errors.phone)}
-          required
         />
         {errors.phone && <small className="field-error">{errors.phone}</small>}
       </label>

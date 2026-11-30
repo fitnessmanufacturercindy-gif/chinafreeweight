@@ -1,8 +1,13 @@
-﻿import type { Metadata } from "next";
+﻿import { siteUrl } from "../../../site";
+import WhatsAppButton from "../../../components/WhatsAppButton";
+import { catalogWhatsAppMessage } from "../../../../lib/whatsapp";
+import type { Metadata } from "next";
 import { ArrowRight, CheckCircle2, Factory, Globe2, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../components/MegaMenu";
 import { weightPlateProducts } from "../../../products/weight-plates/productData";
 import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
+
+const categoryHeading = "Weight Plates Manufacturer for Global Gym Projects";
 
 export const metadata: Metadata = {
   title: "Weight Plates Manufacturer | Gym Weight Plates Supplier & Bumper Plates Factory China",
@@ -28,7 +33,8 @@ const capabilities = [
 ];
 
 export default function WeightPlatesPage() {
-  return (
+  return <>
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(categoryHeading, `${siteUrl}/products/weight-plates`)} />
     <main className="product-page">
       <header className="products-header">
         <a className="products-brand" href="/">
@@ -49,7 +55,7 @@ export default function WeightPlatesPage() {
       <section className="dumbbell-hero">
         <div className="dumbbell-hero-copy">
           <span>Weight Plates Hub</span>
-          <h1>Weight Plates Manufacturer for Global Gym Projects</h1>
+          <h1>{categoryHeading}</h1>
           <p>
             PBF supplies bumper plates, rubber plates, PU plates, TPU plates,
             Olympic grip plates, and OEM plate sets for commercial gyms,
@@ -192,6 +198,6 @@ export default function WeightPlatesPage() {
         </a>
       </section>
     </main>
-  );
+  </>;
 }
 // The (en) route group preserves the existing public URL while allowing locale-specific root documents.

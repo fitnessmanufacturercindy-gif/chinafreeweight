@@ -84,6 +84,10 @@ a {
     filter 180ms ease;
 }
 
+[data-whatsapp-catalog] ~ .whatsapp-button:not([data-whatsapp-catalog]) {
+  display: none;
+}
+
 .whatsapp-button:hover {
   transform: translateY(-2px) scale(1.07);
   filter: saturate(1.08);

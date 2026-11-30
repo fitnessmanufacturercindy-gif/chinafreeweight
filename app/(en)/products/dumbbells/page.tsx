@@ -1,8 +1,13 @@
-﻿import type { Metadata } from "next";
+﻿import { siteUrl } from "../../../site";
+import WhatsAppButton from "../../../components/WhatsAppButton";
+import { catalogWhatsAppMessage } from "../../../../lib/whatsapp";
+import type { Metadata } from "next";
 import { ArrowRight, CheckCircle2, Dumbbell, Factory, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../components/MegaMenu";
 import { dumbbellProducts } from "../../../products/dumbbells/productData";
 import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
+
+const categoryHeading = "Commercial Dumbbells for Gyms, Distributors, and OEM Brands";
 
 export const metadata: Metadata = {
   title: "Dumbbells | PBF Free Weight Manufacturer",
@@ -44,7 +49,8 @@ const faqs = [
 ];
 
 export default function DumbbellsPage() {
-  return (
+  return <>
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(categoryHeading, `${siteUrl}/products/dumbbells`)} />
     <main className="product-page">
       <header className="products-header">
         <a className="products-brand" href="/">
@@ -65,7 +71,7 @@ export default function DumbbellsPage() {
       <section className="dumbbell-hero">
         <div className="dumbbell-hero-copy">
           <span>PBF Dumbbells</span>
-          <h1>Commercial Dumbbells for Gyms, Distributors, and OEM Brands</h1>
+          <h1>{categoryHeading}</h1>
           <p>
             Browse the dumbbell products from the PBF catalog, including CPU,
             TPU, PU, hex, neoprene, stainless steel, and adjustable dumbbells.
@@ -200,6 +206,6 @@ export default function DumbbellsPage() {
         </a>
       </section>
     </main>
-  );
+  </>;
 }
 // The (en) route group preserves the existing public URL while allowing locale-specific root documents.

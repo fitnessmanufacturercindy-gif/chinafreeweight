@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { GA_PRODUCTION_HOST } from "../../lib/analytics/ga";
 
 declare global {
   interface Window {
@@ -14,7 +15,7 @@ declare global {
 }
 
 function trackEvent(eventName: string, parameters: Record<string, string | number | boolean> = {}) {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || window.location.hostname !== GA_PRODUCTION_HOST) return;
 
   window.dataLayer = window.dataLayer || [];
   window.gtag =
@@ -57,13 +58,16 @@ export default function AnalyticsEvents() {
       const link = findLink(event.target);
       const href = link?.getAttribute("href") || "";
       const label = findButtonText(event.target);
+      const productName = document.querySelector("[data-whatsapp-catalog]")?.getAttribute("data-product-name");
+      const productParameters: Record<string, string> = productName ? { product_name: productName } : {};
       const normalized = `${label} ${href}`.toLowerCase();
 
       if (href.startsWith("https://wa.me/") || href.includes("whatsapp")) {
         trackEvent("whatsapp_click", {
           event_category: "lead",
           event_label: label || "WhatsApp",
-          link_url: href
+          link_url: href,
+          ...productParameters
         });
         return;
       }
@@ -102,11 +106,12 @@ export default function AnalyticsEvents() {
         });
       }
 
-      if (window.location.pathname.startsWith("/products/") && href === "/contact") {
+      if ((window.location.pathname.startsWith("/products/") && href === "/contact") || link?.hasAttribute("data-product-inquiry")) {
         trackEvent("product_inquiry", {
           event_category: "lead",
           event_label: label || "Product Inquiry",
-          product_path: window.location.pathname
+          product_path: window.location.pathname,
+          ...productParameters
         });
       }
     }

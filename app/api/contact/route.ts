@@ -155,9 +155,9 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "Please try again." }, { status: 429 });
   }
 
-  if (!name || !email || !phone) {
+  if (!name || !email) {
     return NextResponse.json(
-      { message: "Name, email, and phone are required." },
+      { message: "Name and email are required." },
       { status: 400 }
     );
   }
@@ -166,7 +166,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "Invalid email address." }, { status: 400 });
   }
 
-  if (!phonePattern.test(phone)) {
+  if (phone && !phonePattern.test(phone)) {
     return NextResponse.json({ message: "Invalid phone number." }, { status: 400 });
   }
 
