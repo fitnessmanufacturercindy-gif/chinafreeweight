@@ -14,12 +14,35 @@ export const localizedWhatsAppMessages: Partial<Record<InternalLocale, string>> 
   "pt-BR": "Olá, tenho interesse nos equipamentos da PowerBaseFit. Gostaria de receber mais informações para uma cotação B2B."
 };
 
+const englishWhatsAppFieldPrompts = {
+  page: "Page",
+  quantity: "Target quantity",
+  country: "Destination country",
+  branding: "Logo or packaging requirements"
+};
+
+export const localizedWhatsAppFieldPrompts: Partial<Record<InternalLocale, { page: string; quantity: string; country: string; branding: string }>> = {
+  nl: { page: "Pagina", quantity: "Geschatte hoeveelheid", country: "Land van bestemming", branding: "Wensen voor logo of verpakking" },
+  pl: { page: "Strona", quantity: "Szacowana ilość", country: "Kraj dostawy", branding: "Wymagania dotyczące logo lub opakowania" },
+  id: { page: "Halaman", quantity: "Perkiraan jumlah", country: "Negara tujuan", branding: "Ketentuan logo atau kemasan" },
+  ko: { page: "페이지", quantity: "예상 수량", country: "배송 국가", branding: "로고 또는 포장 요구 사항" },
+  it: { page: "Pagina", quantity: "Quantità stimata", country: "Paese di destinazione", branding: "Requisiti per logo o imballaggio" },
+  sv: { page: "Sida", quantity: "Beräknad kvantitet", country: "Destinationsland", branding: "Krav på logotyp eller förpackning" },
+  vi: { page: "Trang", quantity: "Số lượng dự kiến", country: "Quốc gia nhận hàng", branding: "Yêu cầu về logo hoặc bao bì" },
+  fr: { page: "Page", quantity: "Quantité estimée", country: "Pays de destination", branding: "Exigences relatives au logo ou à l’emballage" },
+  de: { page: "Seite", quantity: "Voraussichtliche Menge", country: "Zielland", branding: "Anforderungen an Logo oder Verpackung" },
+  es: { page: "Página", quantity: "Cantidad estimada", country: "País de destino", branding: "Requisitos de logotipo o embalaje" },
+  "pt-BR": { page: "Página", quantity: "Quantidade estimada", country: "País de destino", branding: "Requisitos de logo ou embalagem" }
+};
+
 export function catalogWhatsAppMessage(name: string, canonical: string, locale: InternalLocale = "en") {
   const localizedMessage = localizedWhatsAppMessages[locale];
   const introduction = localizedMessage
     ? `${localizedMessage.slice(0, -1)}: ${name}.`
     : `Hello PowerBaseFit, I'm interested in ${name}.`;
-  return `${introduction} Page: ${canonical}. Target quantity: / Destination country: / Logo or packaging requirements:`;
+  const { page, quantity, country, branding } = localizedWhatsAppFieldPrompts[locale] ?? englishWhatsAppFieldPrompts;
+  const colon = locale === "fr" ? "\u00a0:" : ":";
+  return `${introduction} ${page}${colon} ${canonical}. ${quantity}${colon} / ${country}${colon} / ${branding}${colon}`;
 }
 
 export const localizedWhatsAppLabels: Partial<Record<InternalLocale, string>> = {
