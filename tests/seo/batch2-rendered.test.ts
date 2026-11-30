@@ -144,7 +144,10 @@ test("catalog WhatsApp links include the rendered heading and canonical URL", ()
     assert.ok(message?.includes(name), path);
     assert.ok(message?.includes(canonical), path);
     assert.ok(message?.startsWith(path.startsWith("/es/") ? "Hola, " : "Hello PowerBaseFit, I'm interested in "), path);
-    assert.ok(message?.endsWith("Target quantity: / Destination country: / Logo or packaging requirements:"), path);
+    const prompts = path.startsWith("/es/")
+      ? "Cantidad estimada: / País de destino: / Requisitos de logotipo o embalaje:"
+      : "Target quantity: / Destination country: / Logo or packaging requirements:";
+    assert.ok(message?.endsWith(prompts), path);
   }
 });
 
