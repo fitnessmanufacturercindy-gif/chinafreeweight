@@ -1,8 +1,12 @@
+import WhatsAppButton from "../../components/WhatsAppButton";
+import { catalogWhatsAppMessage } from "../../../lib/whatsapp";
 import type { Metadata } from "next";
 import { ArrowRight, Boxes, Dumbbell, Factory, Globe2, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../components/MegaMenu";
 import { getEnglishPageMetadata } from "../../../lib/seo/english-alternates";
 import { company, siteName, siteUrl } from "../../site";
+
+const categoryHeading = "Free Weight Equipment Products for Global B2B Buyers";
 
 export const metadata: Metadata = {
   title: "Products | Free Weight Equipment Manufacturer & OEM Supplier",
@@ -141,7 +145,8 @@ const jsonLd = [
 ];
 
 export default function ProductsPage() {
-  return (
+  return <>
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(categoryHeading, `${siteUrl}/products`)} />
     <main className="product-page">
       <script
         type="application/ld+json"
@@ -167,7 +172,7 @@ export default function ProductsPage() {
       <section className="dumbbell-hero">
         <div className="dumbbell-hero-copy">
           <span>Product System</span>
-          <h1>Free Weight Equipment Products for Global B2B Buyers</h1>
+          <h1>{categoryHeading}</h1>
           <p>
             Compare PowerBaseFit dumbbells, weight plates, and gym accessories
             by material, application, weight range, OEM requirements, packaging,
@@ -326,5 +331,5 @@ export default function ProductsPage() {
         </a>
       </section>
     </main>
-  );
+  </>;
 }

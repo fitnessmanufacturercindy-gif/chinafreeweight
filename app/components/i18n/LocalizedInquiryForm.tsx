@@ -6,7 +6,7 @@ const copy = {
     next: "https://www.chinafreeweight.com/pt/contato?inquiry=sent#consulta",
     source: "ChinaFreeWeight página em português",
     name: "Nome", namePlaceholder: "Seu nome completo",
-    email: "E-mail corporativo", phone: "WhatsApp / telefone", phonePlaceholder: "+55 11 99999 9999",
+    email: "E-mail corporativo", phone: "WhatsApp / telefone (opcional)", phonePlaceholder: "+55 11 99999 9999",
     company: "Empresa", companyPlaceholder: "Nome da empresa ou academia",
     country: "País / região", countryPlaceholder: "Brasil",
     demand: "Produtos de interesse", demandPlaceholder: "Halteres, anilhas, OEM, projeto de academia...",
@@ -22,7 +22,7 @@ const copy = {
     next: "https://www.chinafreeweight.com/es/contacto?inquiry=sent#consulta",
     source: "ChinaFreeWeight página en español",
     name: "Nombre", namePlaceholder: "Nombre y apellidos",
-    email: "Correo corporativo", phone: "WhatsApp / teléfono", phonePlaceholder: "+34 / +52 / código de país",
+    email: "Correo corporativo", phone: "WhatsApp / teléfono (opcional)", phonePlaceholder: "+34 / +52 / código de país",
     company: "Empresa", companyPlaceholder: "Empresa, distribuidor o gimnasio",
     country: "País / región", countryPlaceholder: "España, México, Colombia...",
     demand: "Productos de interés", demandPlaceholder: "Mancuernas, discos, OEM, proyecto de gimnasio...",
@@ -54,7 +54,7 @@ const copy = {
     next: "https://www.chinafreeweight.com/fr/contact?inquiry=sent#demande",
     source: "ChinaFreeWeight site français",
     name: "Nom", namePlaceholder: "Nom et prénom",
-    email: "E-mail professionnel", phone: "Téléphone / WhatsApp", phonePlaceholder: "+33 / +32 / +41 / +1",
+    email: "E-mail professionnel", phone: "Téléphone / WhatsApp (optionnel)", phonePlaceholder: "+33 / +32 / +41 / +1",
     company: "Entreprise", companyPlaceholder: "Importateur, distributeur, marque ou salle de sport",
     country: "Pays / région", countryPlaceholder: "France, Belgique, Suisse, Canada...",
     demand: "Produits recherchés", demandPlaceholder: "Haltères, disques, OEM, équipement de salle...",
@@ -70,7 +70,7 @@ const copy = {
     next: "https://www.chinafreeweight.com/vi/lien-he?inquiry=sent#yeu-cau",
     source: "ChinaFreeWeight trang tiếng Việt",
     name: "Họ và tên", namePlaceholder: "Tên người liên hệ",
-    email: "Email doanh nghiệp", phone: "Điện thoại / WhatsApp", phonePlaceholder: "+84 hoặc mã quốc gia",
+    email: "Email doanh nghiệp", phone: "Điện thoại / WhatsApp (không bắt buộc)", phonePlaceholder: "+84 hoặc mã quốc gia",
     company: "Doanh nghiệp", companyPlaceholder: "Nhà nhập khẩu, nhà phân phối, thương hiệu hoặc phòng gym",
     country: "Quốc gia / khu vực", countryPlaceholder: "Việt Nam",
     demand: "Sản phẩm quan tâm", demandPlaceholder: "Tạ tay, bánh tạ, OEM, dự án phòng gym...",
@@ -118,7 +118,7 @@ const copy = {
     next: "https://www.chinafreeweight.com/ko/contact?inquiry=sent#inquiry",
     source: "ChinaFreeWeight 한국어 웹사이트",
     name: "담당자 이름", namePlaceholder: "성함을 입력하세요",
-    email: "회사 이메일", phone: "전화 / WhatsApp", phonePlaceholder: "+82 또는 국가번호",
+    email: "회사 이메일", phone: "전화 / WhatsApp (선택사항)", phonePlaceholder: "+82 또는 국가번호",
     company: "회사명", companyPlaceholder: "수입업체, 유통사, 브랜드 또는 헬스장",
     country: "국가 / 지역", countryPlaceholder: "대한민국",
     demand: "관심 제품", demandPlaceholder: "덤벨, 원판, OEM, 헬스장 프로젝트...",
@@ -134,7 +134,7 @@ const copy = {
     next: "https://www.chinafreeweight.com/id/kontak?inquiry=sent#permintaan",
     source: "ChinaFreeWeight situs Bahasa Indonesia",
     name: "Nama", namePlaceholder: "Nama kontak",
-    email: "Email perusahaan", phone: "Telepon / WhatsApp", phonePlaceholder: "+62 atau kode negara",
+    email: "Email perusahaan", phone: "Telepon / WhatsApp (tidak wajib)", phonePlaceholder: "+62 atau kode negara",
     company: "Perusahaan", companyPlaceholder: "Importir, distributor, brand, atau gym",
     country: "Negara / wilayah", countryPlaceholder: "Indonesia",
     demand: "Produk yang dicari", demandPlaceholder: "Dumbbell, piring beban, OEM, proyek gym...",
@@ -208,7 +208,7 @@ export default function LocalizedInquiryForm({ locale }: { locale: "pt-BR" | "es
       <input type="text" name="_honey" className="spam-field" tabIndex={-1} autoComplete="off" />
       <label>{text.name} <span className="required-mark">*</span><input name="name" type="text" placeholder={text.namePlaceholder} required /></label>
       <label>{text.email} <span className="required-mark">*</span><input name="email" type="email" placeholder={locale === "nl" ? "naam@bedrijf.nl" : locale === "pl" ? "imie@firma.pl" : locale === "id" ? "nama@perusahaan.co.id" : locale === "ko" ? "name@company.co.kr" : locale === "de" ? "name@unternehmen.de" : locale === "fr" ? "nom@entreprise.fr" : locale === "vi" ? "ten@doanhnghiep.vn" : locale === "sv" ? "namn@foretag.se" : locale === "it" ? "nome@azienda.it" : locale === "ar" ? "name@company.com" : "nombre@empresa.com"} required /></label>
-      <label>{text.phone} <span className="required-mark">*</span><input name="phone" type="tel" placeholder={text.phonePlaceholder} required /></label>
+      <label>{text.phone}<input name="phone" type="tel" placeholder={text.phonePlaceholder} /></label>
       <label>{text.company}<input name="company" type="text" placeholder={text.companyPlaceholder} /></label>
       <label>{text.country}<input name="country" type="text" placeholder={text.countryPlaceholder} /></label>
       <label>{text.demand}<input name="productDemand" type="text" placeholder={text.demandPlaceholder} /></label>

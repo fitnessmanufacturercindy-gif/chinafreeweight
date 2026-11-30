@@ -3,7 +3,7 @@ import { decideLocaleRequest } from "./lib/i18n/request-policy";
 import { gonePaths } from "./lib/seo/gone-paths";
 
 export function middleware(request: NextRequest) {
-  if (gonePaths.has(request.nextUrl.pathname)) {
+  if (gonePaths.has(request.nextUrl.pathname.replace(/\/$/, ""))) {
     return new NextResponse("410 Gone", {
       status: 410,
       headers: {

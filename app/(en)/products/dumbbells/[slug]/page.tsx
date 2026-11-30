@@ -1,4 +1,6 @@
-﻿import type { Metadata } from "next";
+﻿import WhatsAppButton from "../../../../components/WhatsAppButton";
+import { catalogWhatsAppMessage } from "../../../../../lib/whatsapp";
+import type { Metadata } from "next";
 import { nextSiblingProducts } from "../../../../../lib/content/internal-links";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, Factory, PackageCheck, ShieldCheck } from "lucide-react";
@@ -93,7 +95,10 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
     inLanguage: "en"
   } : null;
 
-  return (
+  const productUrl = `${siteUrl}/products/dumbbells/${product.slug}`;
+
+  return <>
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(product.name, productUrl)} productName={product.name} />
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <ProductFaqJsonLd faqs={faqs} />
@@ -300,6 +305,6 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
         </a>
       </section>
     </main>
-  );
+  </>;
 }
 // The (en) route group preserves the existing public URL while allowing locale-specific root documents.

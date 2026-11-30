@@ -33,7 +33,10 @@ async function renderPage(page: typeof DumbbellPage, slug: string) {
 }
 
 function fingerprint(markup: string) {
-  return createHash("sha256").update(markup).digest("hex");
+  // The catalog WhatsApp link is checked against the rendered heading and canonical in batch2-rendered.test.ts.
+  const catalogLink = /<a class="whatsapp-button" data-whatsapp-catalog=""[^>]*>[\s\S]*?<\/a>/g;
+  assert.equal([...markup.matchAll(catalogLink)].length, 1);
+  return createHash("sha256").update(markup.replace(catalogLink, "")).digest("hex");
 }
 
 test("English product pages match the static markup snapshots (PR #50 baseline, re-baselined for the Task 2 related-product rotation)", async () => {
