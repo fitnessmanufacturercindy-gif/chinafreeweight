@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { statSync } from "node:fs";
 import test from "node:test";
+import { NextRequest } from "next/server";
+import { middleware } from "../../middleware";
 import { unstable_getResponseFromNextConfig } from "next/experimental/testing/server";
 import { siteUrl } from "../../app/site";
 import { getLocaleByInternalLocale } from "../../i18n/locale-registry";
@@ -163,4 +165,14 @@ test("GSC sources stay out of the sitemap except for the published Arabic homepa
 
   assertPublished("/ar");
   assert.ok(gonePaths.has("/manufacturer/weight-plate-manufacturer"));
+});
+
+test("the retired CMS samples return 410 in middleware", async () => {
+  const samples = ["/products/dumbbells/12-sided-steel-dumbbell-cms-sample", "/resources/free-weight-catalog-cms-sample"];
+  for (const path of samples.flatMap((sample) => [sample, `${sample}/`])) {
+    const response = middleware(new NextRequest(new URL(path, siteUrl)));
+    assert.equal(response.status, 410, path);
+    assert.equal(response.headers.get("x-robots-tag"), "noindex", path);
+    assert.equal(await response.text(), "410 Gone", path);
+  }
 });

@@ -1,3 +1,4 @@
+import { GA_PRODUCTION_HOST, getGaMeasurementId } from "../../lib/analytics/ga";
 import WhatsAppButton from "./WhatsAppButton";
 import { localBusinessJsonLd, organizationJsonLd, websiteJsonLd } from "../site";
 
@@ -24,10 +25,10 @@ export default function RootDocument({
   whatsAppMessage,
   schemaLocale
 }: RootDocumentProps) {
-  const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
   const analyticsScript = `
     (() => {
-      const measurementId = ${JSON.stringify(gaMeasurementId || "")};
+      const measurementId = ${JSON.stringify(getGaMeasurementId()).replace(/</g, "\\u003c")};
+      if (window.location.hostname !== ${JSON.stringify(GA_PRODUCTION_HOST)}) return;
       window.dataLayer = window.dataLayer || [];
       window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
       const clean = (value) => (value || "").replace(/\\s+/g, " ").trim().slice(0, 120);
@@ -58,8 +59,10 @@ export default function RootDocument({
             track("sample_email_click", { event_category: "lead", source_section: sourceSection });
           }
         }
+        const productName = document.querySelector("[data-whatsapp-catalog]")?.getAttribute("data-product-name");
+        const productParameters = productName ? { product_name: productName } : {};
         if (href.startsWith("https://wa.me/") || href.includes("whatsapp")) {
-          track("whatsapp_click", { event_category: "lead", event_label: label || "WhatsApp", link_url: href });
+          track("whatsapp_click", { event_category: "lead", event_label: label || "WhatsApp", link_url: href, ...productParameters });
         } else if (href.startsWith("mailto:")) {
           track("email_click", { event_category: "lead", event_label: label || href.replace("mailto:", ""), link_url: href });
         } else if (normalized.includes("get a quote") || normalized.includes("request quote") || normalized.includes("get factory price")) {
@@ -68,8 +71,8 @@ export default function RootDocument({
         if (normalized.includes("catalog") || normalized.includes("download") || href.toLowerCase().endsWith(".pdf")) {
           track("download_catalog", { event_category: "content", event_label: label || "Catalog", link_url: href });
         }
-        if (window.location.pathname.startsWith("/products/") && href === "/contact") {
-          track("product_inquiry", { event_category: "lead", event_label: label || "Product Inquiry", product_path: window.location.pathname });
+        if ((window.location.pathname.startsWith("/products/") && href === "/contact") || link?.hasAttribute("data-product-inquiry")) {
+          track("product_inquiry", { event_category: "lead", event_label: label || "Product Inquiry", product_path: window.location.pathname, ...productParameters });
         }
       }, { passive: true });
       document.addEventListener("submit", (event) => {

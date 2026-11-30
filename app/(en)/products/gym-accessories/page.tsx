@@ -1,9 +1,14 @@
-﻿import type { Metadata } from "next";
+﻿import { siteUrl as canonicalSiteUrl } from "../../../site";
+import WhatsAppButton from "../../../components/WhatsAppButton";
+import { catalogWhatsAppMessage } from "../../../../lib/whatsapp";
+import type { Metadata } from "next";
 import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
 import { ArrowRight, CheckCircle2, Factory, Globe2, PackageCheck, ShieldCheck } from "lucide-react";
 import MegaMenu from "../../../components/MegaMenu";
 import { CmsPilotList } from "../../../components/CmsPilot";
 import { gymAccessoryProducts } from "../../../products/gym-accessories/productData";
+
+const categoryHeading = "Gym Accessories Manufacturer for Global Fitness Projects";
 
 export const metadata: Metadata = {
   title: "Gym Accessories Manufacturer | Fitness Accessories Supplier China",
@@ -72,7 +77,8 @@ export default function GymAccessoriesPage() {
     ]
   };
 
-  return (
+  return <>
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(categoryHeading, `${canonicalSiteUrl}/products/gym-accessories`)} />
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
@@ -95,7 +101,7 @@ export default function GymAccessoriesPage() {
       <section className="dumbbell-hero">
         <div className="dumbbell-hero-copy">
           <span>Gym Accessories Hub</span>
-          <h1>Gym Accessories Manufacturer for Global Fitness Projects</h1>
+          <h1>{categoryHeading}</h1>
           <p>
             PBF supplies gym handles, cable attachments, kettlebells, yoga
             mats, balance trainers, step platforms, and OEM fitness accessories for
@@ -240,6 +246,6 @@ export default function GymAccessoriesPage() {
       </section>
       <CmsPilotList kind="products" category="gym-accessories" />
     </main>
-  );
+  </>;
 }
 // The (en) route group preserves the existing public URL while allowing locale-specific root documents.

@@ -1,4 +1,7 @@
-﻿import type { Metadata } from "next";
+﻿import { siteUrl as canonicalSiteUrl } from "../../../../site";
+import WhatsAppButton from "../../../../components/WhatsAppButton";
+import { catalogWhatsAppMessage } from "../../../../../lib/whatsapp";
+import type { Metadata } from "next";
 import { nextSiblingProducts } from "../../../../../lib/content/internal-links";
 import { getEnglishPageMetadata } from "../../../../../lib/seo/english-alternates";
 import { notFound } from "next/navigation";
@@ -120,7 +123,8 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
     ]
   };
 
-  return (
+  return <>
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(product.name, `${canonicalSiteUrl}/products/gym-accessories/${product.slug}`)} productName={product.name} />
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
@@ -354,6 +358,6 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
         </a>
       </section>
     </main>
-  );
+  </>;
 }
 // The (en) route group preserves the existing public URL while allowing locale-specific root documents.

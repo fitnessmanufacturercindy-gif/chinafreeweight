@@ -156,7 +156,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           <h1>{version.h1}</h1>
           <p>{version.description}</p>
           <div className="localized-hero-actions">
-            <a className="primary-cta" href={contactPath}>{text.quote}</a>
+            <a className="primary-cta" href={contactPath} data-product-inquiry={entity.type === "product" ? "" : undefined}>{text.quote}</a>
             <LanguageSwitcher contentId={entity.id} currentLocale={version.locale} />
           </div>
           <div className="localized-editorial-meta">
@@ -226,7 +226,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           <section className="localized-final-cta">
             <h2>{ctaTitle}</h2>
             <p>{ctaText}</p>
-            <a className="primary-cta" href={contactPath}>{ctaLabel}</a>
+            <a className="primary-cta" href={contactPath} data-product-inquiry={entity.type === "product" ? "" : undefined}>{ctaLabel}</a>
           </section>
         </div>
       </article>
