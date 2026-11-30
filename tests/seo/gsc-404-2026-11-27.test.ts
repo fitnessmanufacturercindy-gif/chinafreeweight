@@ -171,9 +171,9 @@ test("GSC sources stay out of the sitemap except for the published Arabic homepa
   assert.ok(gonePaths.has("/manufacturer/weight-plate-manufacturer"));
 });
 
-test("the retired CMS sample returns 410 in middleware", async () => {
-  const sample = "/products/dumbbells/12-sided-steel-dumbbell-cms-sample";
-  for (const path of [sample, `${sample}/`]) {
+test("the retired CMS samples return 410 in middleware", async () => {
+  const samples = ["/products/dumbbells/12-sided-steel-dumbbell-cms-sample", "/resources/free-weight-catalog-cms-sample"];
+  for (const path of samples.flatMap((sample) => [sample, `${sample}/`])) {
     const response = middleware(new NextRequest(new URL(path, siteUrl)));
     assert.equal(response.status, 410, path);
     assert.equal(response.headers.get("x-robots-tag"), "noindex", path);
