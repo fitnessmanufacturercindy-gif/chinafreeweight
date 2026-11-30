@@ -5577,6 +5577,26 @@ body {
   font-size: 0.9rem;
 }
 
+.trust-strip-count {
+  display: inline-block;
+  position: relative;
+  font-variant-numeric: tabular-nums;
+}
+
+.trust-strip-count > span {
+  display: inline-block;
+}
+
+.trust-strip-count-final {
+  clip-path: inset(50%);
+}
+
+.trust-strip-count-frame {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+}
+
 .product-quote-actions {
   margin-block: 20px;
 }

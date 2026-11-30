@@ -6,6 +6,7 @@ import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import ProductQuoteForm, { ProductQuoteLink } from "../../app/components/ProductQuoteForm";
 import TrustStrip from "../../app/components/TrustStrip";
+import { countUpValue, shouldAnimate } from "../../app/components/countUpLogic";
 import sitemap from "../../app/sitemap";
 import { contentRepository } from "../../lib/content/repository";
 import { localizedWhatsAppFieldPrompts, localizedWhatsAppLabels, localizedWhatsAppMessages } from "../../lib/whatsapp";
@@ -38,8 +39,11 @@ const locales = ["pt-BR", "es", "de", "fr", "vi", "sv", "it", "nl", "ko", "id", 
 function assertTrustStrip(html: string, path: string) {
   const strip = html.match(/<ul class="trust-strip">([\s\S]*?)<\/ul>/)?.[1];
   assert.ok(strip, path);
-  const visibleText = strip.replace(/<[^>]*>/g, "").replace(/&#\d+;/g, "'");
-  assert.deepEqual(visibleText.match(/\p{Nd}+/gu), ["2008"], path);
+  const visibleText = strip.replaceAll("</li>", " ").replace(/<[^>]*>/g, "").replace(/&#\d+;/g, "'");
+  assert.deepEqual(visibleText.match(/\p{Nd}+/gu), ["2008", "7829", "10"], path);
+  assert.match(visibleText, /PowerBaseFit/, path);
+  assert.match(visibleText, /7829\+/, path);
+  assert.doesNotMatch(visibleText, /Dezhou|德州|ديتشو|더저우|Đức Châu|15,000|\b(?:Europe|USA)\b/i, path);
   assert.doesNotMatch(visibleText, /\b(?:ISO|CE|REACH|price|USD)\b|Prop 65|m²|\$/i, path);
 }
 
@@ -149,7 +153,7 @@ test("every English product sitemap entry has a verifiable lastmod", () => {
   }
 });
 
-test("Arabic product components have localized quote and trust copy", () => {
+test("Arabic product quote components have localized copy", () => {
   const previousReact = Object.getOwnPropertyDescriptor(globalThis, "React");
   Object.assign(globalThis, { React });
   try {
@@ -158,9 +162,37 @@ test("Arabic product components have localized quote and trust copy", () => {
     const form = renderToStaticMarkup(ProductQuoteForm({ name: "دمبل", canonical: "https://example.test", locale: "ar" }));
     assert.match(form, /واتساب \/ الهاتف \(اختياري\)/);
     assert.match(form, /الكمية التقريبية \/ المتطلبات/);
-    assertTrustStrip(renderToStaticMarkup(TrustStrip({ locale: "ar" })), "Arabic trust strip");
   } finally {
     if (previousReact) Object.defineProperty(globalThis, "React", previousReact);
     else Reflect.deleteProperty(globalThis, "React");
   }
+});
+
+test("trust strip renders the final client count and current copy in every public locale", () => {
+  for (const locale of ["en", "ar", ...locales] as const) {
+    const markup = renderToStaticMarkup(React.createElement(TrustStrip, { locale }));
+    assertTrustStrip(markup, locale);
+    assert.equal((markup.match(/<li>/g) ?? []).length, 7, locale);
+  }
+  const markup = renderToStaticMarkup(React.createElement(TrustStrip));
+  assert.deepEqual(Array.from(markup.matchAll(/<li>(.*?)<\/li>/g), ([, item]) => item.replace(/<[^>]*>/g, "")), [
+    "PowerBaseFit · free-weight factory for commercial buyers in Shandong, China, manufacturing since 2008",
+    "7829+ cooperative clients",
+    "OEM and private label",
+    "Branding, agreed specifications and export packaging",
+    "Lead time: about 10 days after deposit",
+    "Free samples",
+    "MOQ confirmed per product and specification"
+  ]);
+  for (const locale of ["ru", "ja"] as const) {
+    assert.equal(renderToStaticMarkup(React.createElement(TrustStrip, { locale })), markup);
+  }
+});
+
+test("trust strip count-up respects reduced motion and starts and ends at the requested values", () => {
+  assert.equal(shouldAnimate(true, true), false);
+  assert.equal(shouldAnimate(false, false), false);
+  assert.equal(shouldAnimate(false, true), true);
+  assert.equal(countUpValue(0, 7829), 0);
+  assert.equal(countUpValue(1, 7829), 7829);
 });
