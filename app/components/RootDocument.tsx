@@ -75,19 +75,6 @@ export default function RootDocument({
           track("product_inquiry", { event_category: "lead", event_label: label || "Product Inquiry", product_path: window.location.pathname, ...productParameters });
         }
       }, { passive: true });
-      document.addEventListener("submit", (event) => {
-        if (!(event.target instanceof HTMLFormElement) || event.defaultPrevented) return;
-        const parameters = {
-          event_category: "lead",
-          event_label: event.target.getAttribute("aria-label") || event.target.id || "Contact Form",
-          transport_type: "beacon"
-        };
-        track("generate_lead", parameters);
-        track("contact_form_submit", parameters);
-        if (event.target.id === "oem-rfq-form") {
-          track("oem_rfq_submit", { ...parameters, source_section: "oem-rfq" });
-        }
-      });
       if (measurementId) {
         window.setTimeout(() => {
           window.gtag("js", new Date());

@@ -12,6 +12,7 @@ import {
   Upload
 } from "lucide-react";
 import { company, siteUrl, sourcingFacts } from "../../site";
+import { InquiryDirectContact } from "../../components/forms/InquiryContact";
 import InquiryForm from "../../contact/InquiryForm";
 import { getEnglishPageMetadata } from "../../../lib/seo/english-alternates";
 
@@ -135,9 +136,8 @@ export default function ContactPage() {
           </div>
           <div className="contact-direct">
             <strong>Kloe Du</strong>
-            <a href="mailto:Kloe@powerbasefit.com">Kloe@powerbasefit.com</a>
             <a href="tel:+8618963018533">+86 18963018533</a>
-            <a href={whatsappHref}>WhatsApp: +86 18963018533</a>
+            <InquiryDirectContact />
           </div>
         </div>
 

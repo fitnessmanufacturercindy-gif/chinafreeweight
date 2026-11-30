@@ -13,6 +13,19 @@ import { getLocaleByInternalLocale } from "../../i18n/locale-registry";
 const appDir = ".next/server/app";
 const readPage = (path: string) => readFileSync(join(appDir, path === "/" ? "index.html" : `${path.slice(1)}.html`), "utf8");
 
+function renderRootDocument() {
+  const previousReact = Object.getOwnPropertyDescriptor(globalThis, "React");
+  Object.assign(globalThis, { React });
+  try {
+    return renderToStaticMarkup(RootDocument({
+      lang: "en", direction: "ltr", children: null, header: null, footer: null
+    }));
+  } finally {
+    if (previousReact) Object.defineProperty(globalThis, "React", previousReact);
+    else Reflect.deleteProperty(globalThis, "React");
+  }
+}
+
 function analyticsScript(html: string) {
   const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)]
     .map(([, inline]) => inline)
@@ -26,10 +39,6 @@ function executeLoader(script: string, hostname: string) {
   const scripts: { src: string }[] = [];
   const delays: number[] = [];
   const listeners = new Map<string, (event: unknown) => void>();
-  class HTMLFormElement {
-    constructor(public id: string) {}
-    getAttribute() { return null; }
-  }
   class Element {
     constructor(private attributes: Record<string, string>) {}
     closest() { return this; }
@@ -52,14 +61,13 @@ function executeLoader(script: string, hostname: string) {
       createElement: () => ({}),
       head: { appendChild: (tag: { src: string }) => scripts.push(tag) }
     },
-    Element,
-    HTMLFormElement
+    Element
   });
-  return { calls, scripts, delays, listeners, Element, HTMLFormElement };
+  return { calls, scripts, delays, listeners, Element };
 }
 
-test("built GA loader configures GA after 3500 ms on www only and tracks submitted leads with beacon", () => {
-  const script = analyticsScript(readPage("/"));
+test("rendered GA loader configures GA after 3500 ms on www only without tracking native submissions", () => {
+  const script = analyticsScript(renderRootDocument());
   const measurementId = JSON.parse(script.match(/const measurementId = ("[^"]+");/)?.[1] ?? '""');
   assert.ok(measurementId);
   for (const hostname of ["127.0.0.1", "localhost", "chinafreeweight.com", "preview.example.com"]) {
@@ -67,24 +75,14 @@ test("built GA loader configures GA after 3500 ms on www only and tracks submitt
     assert.equal(calls.length + scripts.length + delays.length + listeners.size, 0, hostname);
   }
 
-  const { calls, scripts, delays, listeners, Element, HTMLFormElement } = executeLoader(script, GA_PRODUCTION_HOST);
+  const { calls, scripts, delays, listeners, Element } = executeLoader(script, GA_PRODUCTION_HOST);
   assert.deepEqual(delays, [3500]);
   assert.deepEqual(calls[1], ["config", measurementId]);
   assert.equal(scripts.length, 1);
   assert.equal(scripts[0].src, `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`);
 
-  const submit = listeners.get("submit");
-  assert.ok(submit);
-  submit({ target: new HTMLFormElement("contact-form"), defaultPrevented: true });
+  assert.equal(listeners.has("submit"), false);
   assert.equal(calls.length, 2);
-  submit({ target: new HTMLFormElement("oem-rfq-form"), defaultPrevented: false });
-  assert.deepEqual(calls.slice(2).map(([command, event, parameters]) => [
-    command, event, (parameters as Record<string, string>).transport_type
-  ]), [
-    ["event", "generate_lead", "beacon"],
-    ["event", "contact_form_submit", "beacon"],
-    ["event", "oem_rfq_submit", "beacon"]
-  ]);
 
   const click = listeners.get("click");
   assert.ok(click);
@@ -97,22 +95,15 @@ test("built GA loader configures GA after 3500 ms on www only and tracks submitt
 
 test("rendered GA loader uses the default for blank env and trims the override", () => {
   const previousId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
-  const previousReact = Object.getOwnPropertyDescriptor(globalThis, "React");
-  Object.assign(globalThis, { React });
   try {
     for (const [value, id] of [["  ", DEFAULT_GA_MEASUREMENT_ID], [" G-TESTOVERRIDE ", "G-TESTOVERRIDE"]]) {
       process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID = value;
-      const html = renderToStaticMarkup(RootDocument({
-        lang: "en", direction: "ltr", children: null, header: null, footer: null
-      }));
-      const { calls } = executeLoader(analyticsScript(html), GA_PRODUCTION_HOST);
+      const { calls } = executeLoader(analyticsScript(renderRootDocument()), GA_PRODUCTION_HOST);
       assert.deepEqual(calls[1], ["config", id]);
     }
   } finally {
     if (previousId === undefined) delete process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
     else process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID = previousId;
-    if (previousReact) Object.defineProperty(globalThis, "React", previousReact);
-    else Reflect.deleteProperty(globalThis, "React");
   }
 });
 
