@@ -2,6 +2,7 @@ import type { InternalLocale } from "../../i18n/locale-registry";
 import { localizedInquiryCopy } from "./i18n/LocalizedInquiryForm";
 import LeadAttributionFields from "./LeadAttributionFields";
 import ProductInquiryStatus from "./ProductInquiryStatus";
+import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../lib/forms/inquiry-endpoint";
 
 const englishCopy = {
   name: "Name",
@@ -77,10 +78,10 @@ export default function ProductQuoteForm({
     <section className="product-inquiry" id={inquiryId} tabIndex={-1} aria-labelledby="product-inquiry-title">
       <h2 id="product-inquiry-title">{copy.submit}</h2>
       <ProductInquiryStatus message={success} />
-      <form className="quote-form" id="product-inquiry-form" aria-labelledby="product-inquiry-title" action="https://formsubmit.co/kloe@powerbasefit.com" method="POST">
+      <form className="quote-form" id="product-inquiry-form" aria-labelledby="product-inquiry-title" action={INQUIRY_FORM_ACTION} method={INQUIRY_FORM_METHOD}>
         <input type="hidden" name="_subject" value={`Product inquiry: ${name}`} />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
+        <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
         <input type="hidden" name="_next" value={`${canonical}?inquiry=sent#${inquiryId}`} />
         <input type="hidden" name="product_name" value={name} />
         <input type="hidden" name="product_url" value={canonical} />

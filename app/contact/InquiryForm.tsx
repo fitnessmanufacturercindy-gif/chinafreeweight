@@ -3,6 +3,7 @@
 import { Send } from "lucide-react";
 import { FormEvent, useEffect, useState } from "react";
 import LeadAttributionFields from "../components/LeadAttributionFields";
+import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../lib/forms/inquiry-endpoint";
 
 type FormValues = {
   name: string;
@@ -109,14 +110,14 @@ export default function InquiryForm() {
   return (
     <form
       className="quote-form"
-      action="https://formsubmit.co/kloe@powerbasefit.com"
-      method="POST"
+      action={INQUIRY_FORM_ACTION}
+      method={INQUIRY_FORM_METHOD}
       onSubmit={handleSubmit}
       noValidate
     >
       <input type="hidden" name="_subject" value="New Inquiry from ChinaFreeWeight Website" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
+      <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
       <input type="hidden" name="_next" value="https://www.chinafreeweight.com/contact?inquiry=sent#inquiry" />
       <input type="hidden" name="source" value="ChinaFreeWeight contact page" />
       <LeadAttributionFields language="en" />

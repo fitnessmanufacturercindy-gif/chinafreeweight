@@ -1,4 +1,5 @@
 import LeadAttributionFields from "../LeadAttributionFields";
+import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../../lib/forms/inquiry-endpoint";
 
 export const localizedInquiryCopy = {
   "pt-BR": {
@@ -198,10 +199,10 @@ export const localizedInquiryCopy = {
 export default function LocalizedInquiryForm({ locale }: { locale: "pt-BR" | "es" | "de" | "fr" | "vi" | "sv" | "it" | "ko" | "id" | "pl" | "nl" | "ar" }) {
   const text = localizedInquiryCopy[locale];
   return (
-    <form className="quote-form" action="https://formsubmit.co/kloe@powerbasefit.com" method="POST">
+    <form className="quote-form" action={INQUIRY_FORM_ACTION} method={INQUIRY_FORM_METHOD}>
       <input type="hidden" name="_subject" value={text.subject} />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
+      <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
       <input type="hidden" name="_next" value={text.next} />
       <input type="hidden" name="source" value={text.source} />
       <LeadAttributionFields language={locale} />

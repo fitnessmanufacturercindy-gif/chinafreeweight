@@ -4,6 +4,7 @@ import { Send } from "lucide-react";
 import { FormEvent, useEffect, useState } from "react";
 import LeadAttributionFields from "../../components/LeadAttributionFields";
 import styles from "./OemPage.module.css";
+import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../../lib/forms/inquiry-endpoint";
 
 type FormValues = {
   name: string;
@@ -109,15 +110,15 @@ export default function OemInquiryForm() {
     <form
       id="oem-rfq-form"
       className={styles.form}
-      action="https://formsubmit.co/kloe@powerbasefit.com"
-      method="POST"
+      action={INQUIRY_FORM_ACTION}
+      method={INQUIRY_FORM_METHOD}
       onSubmit={handleSubmit}
       aria-label="OEM project inquiry form"
       noValidate
     >
       <input type="hidden" name="_subject" value="New OEM Project Inquiry from ChinaFreeWeight" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
+      <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
       <input type="hidden" name="_next" value="https://www.chinafreeweight.com/oem?inquiry=sent#oem-rfq" />
       <input type="hidden" name="source" value="ChinaFreeWeight OEM and Private Label page" />
       <input type="hidden" name="customization_needs" value={values.customization.join(", ")} />
