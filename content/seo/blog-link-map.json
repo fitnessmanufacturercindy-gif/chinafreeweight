@@ -245,7 +245,10 @@
       "free-weight-aql-inspection-defect-classification-guide",
       "how-many-dumbbells-fit-container-loading-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "tt-vs-letter-of-credit-free-weight-order-guide"
+    ]
   },
   {
     "en_slug": "bumper-plate-hub-rust-corrosion-inspection-guide",
@@ -296,7 +299,10 @@
       "commercial-dumbbell-rack-compatibility-guide",
       "custom-dumbbell-end-cap-logo-insert-guide"
     ],
-    "n_related_guides": 5
+    "n_related_guides": 5,
+    "arabic_related_guide_slugs": [
+      "hex-dumbbell-head-alignment-anti-roll-guide"
+    ]
   },
   {
     "en_slug": "custom-logo-cable-attachments-private-label-guide",
@@ -320,7 +326,10 @@
       "cable-attachment-swivel-rotation-inspection-guide",
       "triceps-rope-attachment-buying-inspection-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "private-label-free-weight-gtin-barcode-guide"
+    ]
   },
   {
     "en_slug": "bumper-plate-cracks-edge-splits-inspection-guide",
@@ -409,7 +418,10 @@
       "exw-fob-cif-ddp-free-weight-import-guide",
       "landed-cost-wholesale-free-weights"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "free-weight-lot-batch-traceability-guide"
+    ]
   },
   {
     "en_slug": "free-weight-failed-inspection-corrective-action-guide",
@@ -430,7 +442,10 @@
       "exw-fob-cif-ddp-free-weight-import-guide",
       "wholesale-free-weight-warranty-claims-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "oem-free-weight-supplier-quality-agreement-guide"
+    ]
   },
   {
     "en_slug": "custom-free-weight-tooling-mold-ownership-guide",
@@ -569,7 +584,10 @@
       "custom-logo-options-dumbbells-weight-plates",
       "free-weight-lot-batch-traceability-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "tt-vs-letter-of-credit-free-weight-order-guide"
+    ]
   },
   {
     "en_slug": "free-weight-moq-mixed-sku-order-guide",
@@ -611,7 +629,10 @@
       "exw-fob-cif-ddp-free-weight-import-guide",
       "how-many-dumbbells-fit-container-loading-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "verify-oem-free-weight-test-reports-certificates"
+    ]
   },
   {
     "en_slug": "private-label-free-weight-gtin-barcode-guide",
@@ -982,7 +1003,10 @@
       "weight-plate-grip-openings-handling-guide",
       "weight-plate-outside-diameter-profile-guide"
     ],
-    "n_related_guides": 5
+    "n_related_guides": 5,
+    "arabic_related_guide_slugs": [
+      "how-cast-iron-weight-plates-are-made"
+    ]
   },
   {
     "en_slug": "low-odor-rubber-dumbbells-weight-plates-guide",
@@ -1527,7 +1551,10 @@
       "fixed-dumbbell-impact-validation-guide",
       "neoprene-vs-vinyl-dumbbells-buyer-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "fixed-vs-rotating-dumbbell-handles"
+    ]
   },
   {
     "en_slug": "cable-attachment-load-rating-inspection-guide",
@@ -1675,7 +1702,10 @@
       "olympic-barbell-coating-finish-guide",
       "olympic-barbell-whip-stiffness-buyer-guide"
     ],
-    "n_related_guides": 6
+    "n_related_guides": 6,
+    "arabic_related_guide_slugs": [
+      "change-plates-vs-fractional-plates-buying-guide"
+    ]
   },
   {
     "en_slug": "olympic-barbell-coating-finish-guide",

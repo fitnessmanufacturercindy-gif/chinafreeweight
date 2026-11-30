@@ -6,6 +6,7 @@ import {
   englishBlogPath,
   groupedBlogPosts,
   nextSiblingProducts,
+  projectLinks,
   relatedProductLinks,
   resolveBlogLinks
 } from "../../lib/content/internal-links";
@@ -97,4 +98,66 @@ test("localized indexes group every published post and include unpaired posts", 
     }
   }
   assert.ok(groupedBlogPosts("es").get("")?.every(({ entity }) => !englishBlogPath(entity)));
+});
+
+test("every published unpaired post exchanges topical guides in its own locale", () => {
+  const posts = contentRepository.listPublished({ type: "blog" })
+    .filter(({ entity }) => !englishBlogPath(entity));
+  assert.ok(posts.length > 0);
+  for (const { entity, version } of posts) {
+    const { locale, publicPath, h1 } = version;
+    const guides = resolveBlogLinks(entity, locale).guides;
+    assert.ok(guides.length >= 3 && guides.length <= 7, publicPath);
+    assert.equal(new Set(guides.map(({ href }) => href)).size, guides.length, publicPath);
+    for (const { href, label } of guides) {
+      const target = contentRepository.resolvePublishedPath(locale, href);
+      assert.equal(target?.entity.type, "blog", href);
+      assert.equal(target?.version.h1, label);
+      assert.ok(resolveBlogLinks(target!.entity, locale).guides.some(
+        (link) => link.href === publicPath && link.label === h1
+      ), href);
+    }
+  }
+});
+
+test("reciprocal guide links respect the publication gate in both directions", () => {
+  const post = contentRepository.getPublishedVersion("moq-guide", "pt-BR")!;
+  const guidePath = "/resources/free-weight-moq-mixed-sku-order-guide";
+  const guide = contentRepository.resolvePublishedPath("en", guidePath)!;
+  const unpublished = createContentRepository({
+    schemaVersion: 1,
+    entities: [post.entity, guide.entity].map((entity) => ({
+      ...entity,
+      versions: {
+        ...entity.versions,
+        "pt-BR": { ...entity.versions["pt-BR"]!, publishedAt: "2099-01-01" }
+      }
+    }))
+  });
+  assert.deepEqual(resolveBlogLinks(post.entity, "pt-BR", unpublished).guides, []);
+  assert.deepEqual(resolveBlogLinks(guidePath, "pt-BR", unpublished).guides, []);
+});
+
+test("Arabic supplemental guide links resolve only on Arabic posts", () => {
+  const source = "/resources/exw-fob-cif-ddp-free-weight-import-guide";
+  const target = "/resources/tt-vs-letter-of-credit-free-weight-order-guide";
+  const englishTarget = contentRepository.resolvePublishedPath("en", target)!;
+  const arabicTarget = contentRepository.getPublishedVersion(englishTarget.entity.id, "ar")!;
+  assert.ok(resolveBlogLinks(source, "ar").guides.some(({ href, label }) =>
+    href === arabicTarget.version.publicPath && label === arabicTarget.version.h1
+  ));
+  assert.ok(resolveBlogLinks(source, "en").guides.every(({ href }) => href !== target));
+});
+
+test("localized project hubs and case studies link to each other", () => {
+  for (const hub of contentRepository.listPublished({ type: "projects" })) {
+    const { locale, publicPath, h1 } = hub.version;
+    const cases = contentRepository.listPublished({ locale, type: "case" });
+    assert.deepEqual(projectLinks(hub), cases.map(({ version }) => ({
+      href: version.publicPath, label: version.h1
+    })));
+    for (const project of cases) {
+      assert.deepEqual(projectLinks(project), [{ href: publicPath, label: h1 }]);
+    }
+  }
 });

@@ -1,7 +1,9 @@
 import {
-  englishBlogPath, groupedBlogPosts, resolveBlogLinks, type InternalLink
+  groupedBlogPosts, projectLinks, resolveBlogLinks, type InternalLink
 } from "../../../lib/content/internal-links";
-import type { ContentEntity, LocalizedContentVersion } from "../../../lib/content/types";
+import { contentRepository } from "../../../lib/content/repository";
+import { isSitemapContentEligible } from "../../../lib/seo/sitemap-eligibility";
+import type { ContentEntity, LocalizedContentVersion, PublishedContent } from "../../../lib/content/types";
 import type { InternalLocale } from "../../../i18n/locale-registry";
 import { dutchCatalogLabel, dutchGuidesLabel } from "./LocalizedSiteFooter";
 import { pageCopy } from "./localized-page-copy";
@@ -29,12 +31,39 @@ export function InternalLinkList({ heading, links }: { heading: string; links: I
   );
 }
 
+export function ProjectLinkList({ content }: { content: PublishedContent }) {
+  const links = projectLinks(content);
+  if (!links.length) return null;
+  const { locale } = content.version;
+  const heading = locale === "nl"
+    ? contentRepository.listPublished({ locale, type: "case" })[0]?.version.schemaData.breadcrumbs?.at(-2)?.name
+    : relatedHeading(locale);
+  return <InternalLinkList heading={heading ?? content.version.h1} links={links} />;
+}
+
+export function ProjectHomeBreadcrumb({ version }: { version: LocalizedContentVersion }) {
+  const home = contentRepository.getPublishedVersion("home", version.locale);
+  const firstCrumb = version.schemaData.breadcrumbs?.[0];
+  if (!home || firstCrumb?.path !== home.version.publicPath ||
+      !isSitemapContentEligible(home, contentRepository)) return null;
+  const label = version.locale === "id" || version.locale === "pl"
+    ? pageCopy[version.locale].breadcrumb
+    : version.h1;
+
+  return (
+    <nav className="localized-breadcrumbs" aria-label={label}>
+      <a href={home.version.publicPath}>{home.version.h1}</a>
+      <span aria-current="page"> / {version.h1}</span>
+    </nav>
+  );
+}
+
 export function BlogRelatedLinks(props: { locale: InternalLocale; className?: string } & (
   { entity: ContentEntity } | { englishPath: string }
 )) {
   const { locale } = props;
-  const path = "entity" in props ? englishBlogPath(props.entity) : props.englishPath;
-  const { guides, products } = resolveBlogLinks(path, locale);
+  const source = "entity" in props ? props.entity : props.englishPath;
+  const { guides, products } = resolveBlogLinks(source, locale);
   if (!guides.length && !products.length) return null;
   const lists = (
     <>
