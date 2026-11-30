@@ -1,3 +1,5 @@
+import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../../lib/forms/inquiry-endpoint";
+import LocalizedInquirySubmit from "../forms/LocalizedInquirySubmit";
 import LeadAttributionFields from "../LeadAttributionFields";
 
 const copy = {
@@ -195,13 +197,22 @@ const copy = {
   },
 } as const;
 
-export default function LocalizedInquiryForm({ locale }: { locale: "pt-BR" | "es" | "de" | "fr" | "vi" | "sv" | "it" | "ko" | "id" | "pl" | "nl" | "ar" }) {
+export default function LocalizedInquiryForm({ locale, directContact = false }: {
+  locale: keyof typeof copy;
+  directContact?: boolean;
+}) {
   const text = copy[locale];
   return (
-    <form className="quote-form" action="https://formsubmit.co/kloe@powerbasefit.com" method="POST">
+    <LocalizedInquirySubmit
+      action={INQUIRY_FORM_ACTION}
+      method={INQUIRY_FORM_METHOD}
+      locale={locale}
+      submitLabel={text.submit}
+      directContact={directContact}
+    >
       <input type="hidden" name="_subject" value={text.subject} />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
+      <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
       <input type="hidden" name="_next" value={text.next} />
       <input type="hidden" name="source" value={text.source} />
       <LeadAttributionFields language={locale} />
@@ -216,7 +227,6 @@ export default function LocalizedInquiryForm({ locale }: { locale: "pt-BR" | "es
       <label>{text.quantity}<input name="quantity" type="text" placeholder={text.quantityPlaceholder} /></label>
       <label>{text.project}<select name="projectType" defaultValue=""><option value="">{text.select}</option>{text.projects.map((item) => <option key={item}>{item}</option>)}</select></label>
       <label className="full">{text.message}<textarea name="message" placeholder={text.messagePlaceholder} /></label>
-      <button type="submit">{text.submit}</button>
-    </form>
+    </LocalizedInquirySubmit>
   );
 }

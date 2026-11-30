@@ -1,9 +1,13 @@
 "use client";
 
 import { Send } from "lucide-react";
-import { FormEvent, useEffect, useState } from "react";
+import { useState, type FormEvent } from "react";
 import LeadAttributionFields from "../../components/LeadAttributionFields";
 import styles from "./OemPage.module.css";
+import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../../lib/forms/inquiry-endpoint";
+import { useInquirySubmit } from "../../components/forms/useInquirySubmit";
+import InquiryStatus from "../../components/forms/InquiryStatus";
+import { inquiryCopy } from "../../components/forms/inquiry-copy";
 
 type FormValues = {
   name: string;
@@ -52,23 +56,14 @@ const phonePattern = /^\+?[0-9\s().-]{7,24}$/;
 export default function OemInquiryForm() {
   const [values, setValues] = useState<FormValues>(initialValues);
   const [errors, setErrors] = useState<FormErrors>({});
-  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
-  const [statusMessage, setStatusMessage] = useState("");
-
-  useEffect(() => {
-    if (window.location.search.includes("inquiry=sent")) {
-      setStatus("success");
-      setStatusMessage("Your OEM requirements were sent successfully. Our team will review the project details and contact you.");
-    }
-  }, []);
+  const { status, clearStatus, handleInquirySubmit } = useInquirySubmit();
+  const [showValidationError, setShowValidationError] = useState(false);
 
   function updateField(name: keyof FormValues, value: string | string[]) {
     setValues((current) => ({ ...current, [name]: value }));
     setErrors((current) => ({ ...current, [name]: undefined }));
-    if (status !== "idle") {
-      setStatus("idle");
-      setStatusMessage("");
-    }
+    clearStatus();
+    setShowValidationError(false);
   }
 
   function toggleCustomization(option: string) {
@@ -93,31 +88,34 @@ export default function OemInquiryForm() {
   }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (status === "submitting") return;
+
     const nextErrors = validate();
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) {
-      event.preventDefault();
-      setStatus("error");
-      setStatusMessage("Please complete the required project fields before submitting.");
+    const invalid = Object.keys(nextErrors).length > 0;
+    setShowValidationError(invalid);
+    if (invalid) {
+      clearStatus();
       return;
     }
-    setStatus("submitting");
-    setStatusMessage("Sending your OEM requirements...");
+
+    void handleInquirySubmit(event, () => setValues(initialValues));
   }
 
   return (
     <form
       id="oem-rfq-form"
       className={styles.form}
-      action="https://formsubmit.co/kloe@powerbasefit.com"
-      method="POST"
+      action={INQUIRY_FORM_ACTION}
+      method={INQUIRY_FORM_METHOD}
       onSubmit={handleSubmit}
       aria-label="OEM project inquiry form"
       noValidate
     >
       <input type="hidden" name="_subject" value="New OEM Project Inquiry from ChinaFreeWeight" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
+      <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
       <input type="hidden" name="_next" value="https://www.chinafreeweight.com/oem?inquiry=sent#oem-rfq" />
       <input type="hidden" name="source" value="ChinaFreeWeight OEM and Private Label page" />
       <input type="hidden" name="customization_needs" value={values.customization.join(", ")} />
@@ -144,9 +142,20 @@ export default function OemInquiryForm() {
       <label className={styles.messageField}>Project Details<textarea name="message" value={values.message} onChange={(e) => updateField("message", e.target.value)} placeholder="Tell us the products, weight range, branding, packaging, destination market and any reference files you have." rows={6} /></label>
       <label className={styles.honeypot} aria-hidden="true">Website<input name="website" value={values.website} onChange={(e) => updateField("website", e.target.value)} tabIndex={-1} autoComplete="off" /></label>
 
-      <button className={styles.submitButton} type="submit" disabled={status === "submitting"}>{status === "submitting" ? "Sending..." : "Send My OEM Requirements"}<Send size={18} /></button>
+      <button className={styles.submitButton} type="submit" disabled={status === "submitting"}>{status === "submitting" ? inquiryCopy.en.sending : "Send My OEM Requirements"}<Send size={18} /></button>
       <p className={styles.privacy}>Your project information is used only to review and respond to this inquiry.</p>
-      {statusMessage && <div className={`${styles.formStatus} ${status === "success" ? styles.success : styles.error}`} role="status">{statusMessage}</div>}
+      {showValidationError && (
+        <div className={`${styles.formStatus} ${styles.error}`} role="alert">
+          Please complete the required project fields before submitting.
+        </div>
+      )}
+      {(status === "success" || status === "error") && (
+        <InquiryStatus
+          status={status}
+          className={`${styles.formStatus} ${status === "success" ? styles.success : styles.error}`}
+          success="Your OEM requirements were sent successfully. Our team will review the project details and contact you."
+        />
+      )}
     </form>
   );
 }
