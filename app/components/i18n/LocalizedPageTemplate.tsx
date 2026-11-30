@@ -1,5 +1,5 @@
 import { categoryProductLinks, relatedProductLinks } from "../../../lib/content/internal-links";
-import { BlogIndexLinks, BlogRelatedLinks, InternalLinkList } from "./InternalLinkLists";
+import { BlogIndexLinks, BlogRelatedLinks, InternalLinkList, ProjectLinkList } from "./InternalLinkLists";
 import { pageCopy } from "./localized-page-copy";
 import { canLinkToBlogPath } from "../../resources/blog-links";
 import { contentRepository } from "../../../lib/content/repository";
@@ -200,6 +200,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           {entity.type === "product" ? (
             <InternalLinkList heading={text.related} links={relatedProductLinks(content)} />
           ) : null}
+          {entity.type === "projects" || entity.type === "case" ? <ProjectLinkList content={content} /> : null}
           {entity.type === "blog_index" ? <BlogIndexLinks version={version} /> : null}
           {entity.type === "blog" ? <BlogRelatedLinks locale={version.locale} entity={entity} /> : null}
 
