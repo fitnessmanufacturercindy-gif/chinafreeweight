@@ -244,3 +244,16 @@ test("product lead times use delivery terminology across public locales", () => 
     assert.doesNotMatch(sentence, /produção|producción|produktion|production|produzione|productie|produkcji|sản xuất|생산|produksi|الإنتاج|fertigungszeit/iu, locale);
   }
 });
+
+test("every prerendered HTML page has exactly one floating WhatsApp button", async () => {
+  const { readdirSync, readFileSync: read, statSync } = await import("node:fs");
+  const { join } = await import("node:path");
+  const walk = (dir: string): string[] => readdirSync(dir).flatMap((name) => {
+    const path = join(dir, name);
+    return statSync(path).isDirectory() ? walk(path) : name.endsWith(".html") ? [path] : [];
+  });
+  const offenders = walk(".next/server/app")
+    .map((file) => [file, (read(file, "utf8").match(/class="whatsapp-button/g) ?? []).length] as const)
+    .filter(([, count]) => count !== 1);
+  assert.deepEqual(offenders, []);
+});
