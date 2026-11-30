@@ -29,6 +29,7 @@ function executeLoader(script: string, hostname: string) {
   class HTMLFormElement {
     constructor(public id: string) {}
     getAttribute() { return null; }
+    elements = { namedItem: (name: string) => name === "product_name" ? { value: "Example Dumbbell" } : null };
   }
   class Element {
     constructor(private attributes: Record<string, string>) {}
@@ -89,10 +90,21 @@ test("built GA loader configures GA after 3500 ms on www only and tracks submitt
   const click = listeners.get("click");
   assert.ok(click);
   click({ target: new Element({ href: "https://wa.me/8618963018533" }) });
-  click({ target: new Element({ href: "/contact" }) });
+  click({ target: new Element({ href: "#product-inquiry", "data-product-quote": "Example Dumbbell" }) });
   assert.deepEqual(calls.slice(-2).map(([, event, parameters]) => [
     event, (parameters as Record<string, string>).product_name
-  ]), [["whatsapp_click", "Example Dumbbell"], ["product_inquiry", "Example Dumbbell"]]);
+  ]), [["whatsapp_click", "Example Dumbbell"], ["get_quote_click", "Example Dumbbell"]]);
+
+  submit({ target: new HTMLFormElement("product-inquiry-form"), defaultPrevented: false });
+  const productEvents = calls.slice(-3);
+  assert.deepEqual(productEvents.map(([, event]) => event), ["generate_lead", "contact_form_submit", "product_inquiry"]);
+  for (const [, , parameters] of productEvents) {
+    const lead = parameters as Record<string, string>;
+    assert.equal(lead.transport_type, "beacon");
+    assert.equal(lead.form_id, "product-inquiry-form");
+    assert.equal(lead.product_name, "Example Dumbbell");
+    assert.equal(lead.product_path, "/products/dumbbells/example");
+  }
 });
 
 test("rendered GA loader uses the default for blank env and trims the override", () => {

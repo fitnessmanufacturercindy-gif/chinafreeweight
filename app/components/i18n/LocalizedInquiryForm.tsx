@@ -1,6 +1,6 @@
 import LeadAttributionFields from "../LeadAttributionFields";
 
-const copy = {
+export const localizedInquiryCopy = {
   "pt-BR": {
     subject: "Nova solicitação em português — ChinaFreeWeight",
     next: "https://www.chinafreeweight.com/pt/contato?inquiry=sent#consulta",
@@ -196,7 +196,7 @@ const copy = {
 } as const;
 
 export default function LocalizedInquiryForm({ locale }: { locale: "pt-BR" | "es" | "de" | "fr" | "vi" | "sv" | "it" | "ko" | "id" | "pl" | "nl" | "ar" }) {
-  const text = copy[locale];
+  const text = localizedInquiryCopy[locale];
   return (
     <form className="quote-form" action="https://formsubmit.co/kloe@powerbasefit.com" method="POST">
       <input type="hidden" name="_subject" value={text.subject} />

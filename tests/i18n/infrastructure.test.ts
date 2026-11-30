@@ -200,12 +200,12 @@ test("production manifest: only reviewed content in the public languages is publ
   assert.equal(contentRepository.listPublished({ locale: "vi" }).length, 162);
   assert.equal(contentRepository.listPublished({ locale: "sv" }).length, 162);
   assert.equal(contentRepository.listPublished({ locale: "it" }).length, 162);
-  assert.equal(contentRepository.listPublished({ locale: "ar" }).length, 73);
+  assert.equal(contentRepository.listPublished({ locale: "ar" }).length, 74);
   assert.equal(contentRepository.listPublished({ locale: "ko" }).length, 155);
   assert.equal(contentRepository.listPublished({ locale: "id" }).length, 160);
   assert.equal(contentRepository.listPublished({ locale: "pl" }).length, 161);
   assert.equal(contentRepository.listPublished({ locale: "nl" }).length, 160);
-  assert.equal(contentRepository.listPublished().length, 2019);
+  assert.equal(contentRepository.listPublished().length, 2020);
   assert.equal(contentRepository.listPublished().some(({ version }) => !["en", "pt-BR", "es", "de", "fr", "vi", "sv", "it", "ar", "ko", "id", "pl", "nl"].includes(version.locale)), false);
 });
 
@@ -682,12 +682,12 @@ test("multilingual sitemap retains all English routes and adds every published l
   assert.equal(vietnameseUrls.length, 162);
   assert.equal(swedishUrls.length, 162);
   assert.equal(italianUrls.length, 162);
-  assert.equal(arabicUrls.length, 73);
+  assert.equal(arabicUrls.length, 74);
   assert.equal(koreanUrls.length, 155);
   assert.equal(indonesianUrls.length, 160);
   assert.equal(polishUrls.length, 161);
   assert.equal(dutchUrls.length, 160);
-  assert.equal(new Set(urls).size, 2023);
+  assert.equal(new Set(urls).size, 2024);
   assert.ok(urls.includes(configuredSiteUrl));
   assert.ok(urls.includes(`${configuredSiteUrl}/products/dumbbells`));
   assert.ok(urls.includes(`${configuredSiteUrl}/resources/how-to-choose-commercial-dumbbells`));
@@ -756,12 +756,12 @@ test("main sitemap contains all public URLs with the complete products hub clust
   assert.equal(vietnamese.length, 162);
   assert.equal(swedish.length, 162);
   assert.equal(italian.length, 162);
-  assert.equal(arabic.length, 73);
+  assert.equal(arabic.length, 74);
   assert.equal(korean.length, 155);
   assert.equal(indonesian.length, 160);
   assert.equal(polish.length, 161);
   assert.equal(dutch.length, 160);
-  assert.equal(new Set(entries.map((entry) => entry.url)).size, 2023);
+  assert.equal(new Set(entries.map((entry) => entry.url)).size, 2024);
   for (const path of ["/products", "/pt/produtos", "/es/productos", "/de/produkte", "/fr/produits", "/vi/san-pham", "/sv/produkter", "/it/prodotti", "/ko/products", "/id/produk", "/pl/produkty", "/nl/producten"]) {
     const entry = entries.find((item) => new URL(item.url).pathname === path);
     assert.deepEqual(entry?.alternates?.languages, {

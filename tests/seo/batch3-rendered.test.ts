@@ -1,0 +1,166 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import test from "node:test";
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import ProductQuoteForm, { ProductQuoteLink } from "../../app/components/ProductQuoteForm";
+import TrustStrip from "../../app/components/TrustStrip";
+import sitemap from "../../app/sitemap";
+import { contentRepository } from "../../lib/content/repository";
+import { localizedWhatsAppFieldPrompts, localizedWhatsAppLabels, localizedWhatsAppMessages } from "../../lib/whatsapp";
+
+function readPage(path: string) {
+  return readFileSync(join(".next/server/app", path === "/" ? "index.html" : `${path.slice(1)}.html`), "utf8");
+}
+
+function floatingLink(html: string, path: string) {
+  const links = html.match(/<a\b[^>]*class="whatsapp-button"[^>]*>/g) ?? [];
+  assert.equal(links.length, 1, path);
+  const href = links[0].match(/href="([^"]+)"/)?.[1];
+  assert.ok(href, path);
+  const url = new URL(href.replaceAll("&#x27;", "'"));
+  assert.equal(url.origin + url.pathname, "https://wa.me/8618963018533", path);
+  const message = url.searchParams.get("text");
+  assert.ok(message, path);
+  return { tag: links[0], message };
+}
+
+const englishProductPaths = [
+  "/products/dumbbells/textured-rubber-hex-dumbbell",
+  "/products/weight-plates/cast-iron-weight-plate",
+  "/products/gym-accessories/competition-kettlebell"
+];
+const localizedProducts = contentRepository.listPublished({ type: "product" });
+const localizedCategories = contentRepository.listPublished({ type: "product_category" });
+const locales = ["pt-BR", "es", "de", "fr", "vi", "sv", "it", "nl", "ko", "id", "pl"] as const;
+
+function assertTrustStrip(html: string, path: string) {
+  const strip = html.match(/<ul class="trust-strip">([\s\S]*?)<\/ul>/)?.[1];
+  assert.ok(strip, path);
+  const visibleText = strip.replace(/<[^>]*>/g, "").replace(/&#\d+;/g, "'");
+  assert.deepEqual(visibleText.match(/\p{Nd}+/gu), ["2008"], path);
+  assert.doesNotMatch(visibleText, /\b(?:ISO|CE|REACH|price|USD)\b|Prop 65|m²|\$/i, path);
+}
+
+test("product short forms and catalog links render with the current canonical and localized product name", () => {
+  const paths = [
+    ...englishProductPaths,
+    ...locales.map((locale) => {
+      const content = localizedProducts.find(({ version }) => version.locale === locale);
+      assert.ok(content, locale);
+      return content.version.publicPath;
+    })
+  ];
+  for (const path of paths) {
+    const html = readPage(path);
+    const name = html.match(/<h1[^>]*>([^<]+)<\/h1>/)?.[1];
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    const form = html.match(/<form\b[^>]*id="product-inquiry-form"[^>]*>[\s\S]*?<\/form>/)?.[0];
+    assert.ok(name && canonical && form, path);
+    const input = (field: string) => {
+      const tag = form.match(new RegExp(`<input\\b[^>]*name="${field}"[^>]*>`))?.[0];
+      assert.ok(tag, `${path} ${field}`);
+      return tag;
+    };
+    assert.ok(form.includes('action="https://formsubmit.co/kloe@powerbasefit.com"'));
+    assert.match(input("product_name"), /type="hidden"/);
+    assert.match(input("product_url"), /type="hidden"/);
+    assert.ok(input("product_name").includes(`value="${name}"`), path);
+    assert.ok(input("product_url").includes(`value="${canonical}"`), path);
+    assert.ok(input("_next").includes(`value="${canonical}?inquiry=sent#product-inquiry"`), path);
+    assert.match(input("name"), /\brequired\b/);
+    assert.match(input("email"), /\brequired\b/);
+    assert.doesNotMatch(input("phone"), /\brequired\b/);
+    assert.doesNotMatch(form, /<select\b/);
+    assert.ok((html.match(/<a\b[^>]*href="#product-inquiry"[^>]*>/g) ?? []).length >= 2, path);
+
+    const floating = floatingLink(html, path);
+    assert.ok(floating.tag.includes(`data-product-name="${name}"`), path);
+    assert.ok(floating.message.includes(canonical), path);
+    assertTrustStrip(html, path);
+  }
+});
+
+test("category pages retain their catalog prefill and ordinary pages use one generic floating link", () => {
+  const categories = [
+    "/products", "/products/dumbbells", "/products/weight-plates", "/products/gym-accessories",
+    ...locales.map((locale) => {
+      const content = localizedCategories.find(({ version }) => version.locale === locale);
+      assert.ok(content, locale);
+      return content.version.publicPath;
+    })
+  ];
+  for (const path of categories) {
+    const html = readPage(path);
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    const floating = floatingLink(html, path);
+    assert.ok(canonical && floating.message.includes(canonical), path);
+    assert.doesNotMatch(floating.tag, /data-product-name=/, path);
+    assertTrustStrip(html, path);
+  }
+  for (const path of ["/", "/contact", "/factory", "/resources/how-are-dumbbells-weighed"]) {
+    assert.equal(floatingLink(readPage(path), path).message,
+      "Hello, I am interested in your products. Please send me more details.", path);
+  }
+});
+
+test("Arabic blog index renders the published articles and uses Arabic WhatsApp copy", () => {
+  const path = "/ar/blog";
+  const html = readPage(path);
+  assert.match(html, /<html lang="ar" dir="rtl">/);
+  assert.match(html, /<h1>أدلة شراء الأوزان الحرة للمشترين التجاريين<\/h1>/);
+  const articles = contentRepository.listPublished({ locale: "ar", type: "blog" });
+  assert.ok(articles.length >= 70);
+  for (const { version } of articles) {
+    assert.ok(html.includes(`href="${version.publicPath}"`), version.publicPath);
+    const breadcrumbs = readPage(version.publicPath).match(/<nav class="localized-breadcrumbs"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+    assert.ok(breadcrumbs, version.publicPath);
+    assert.ok(!breadcrumbs.includes('href="/resources"'), version.publicPath);
+    if (version.schemaData.breadcrumbs?.some(({ path }) => path === "/ar/blog")) {
+      assert.ok(breadcrumbs.includes('href="/ar/blog"'), version.publicPath);
+    }
+  }
+  assert.ok(articles.some(({ version }) => version.schemaData.breadcrumbs?.some(({ path }) => path === "/ar/blog")));
+  const floating = floatingLink(html, path);
+  assert.equal(floating.message, localizedWhatsAppMessages.ar);
+  assert.match(floating.message, /\p{Script=Arabic}/u);
+  assert.ok(floating.tag.includes(`aria-label="${localizedWhatsAppLabels.ar}"`));
+  assert.match(localizedWhatsAppFieldPrompts.ar?.branding ?? "", /\p{Script=Arabic}/u);
+  const index = sitemap().find(({ url }) => new URL(url).pathname === path);
+  assert.ok(index);
+  assert.equal(index.alternates.languages.ar, index.url);
+  assert.ok(index.alternates.languages.en);
+  assert.equal(new URL(index.alternates.languages.en).pathname, "/resources");
+  assert.equal(index.alternates.languages["x-default"], index.alternates.languages.en);
+});
+
+test("every English product sitemap entry has a verifiable lastmod", () => {
+  const products = sitemap().filter(({ url }) => /^\/products\/[^/]+\/[^/]+$/.test(new URL(url).pathname));
+  assert.ok(products.length);
+  for (const { url, lastModified } of products) {
+    assert.ok(lastModified && Number.isFinite(new Date(lastModified).getTime()), url);
+    const path = new URL(url).pathname;
+    const expected = path.endsWith("/textured-rubber-hex-dumbbell")
+      ? "2026-10-25"
+      : contentRepository.resolvePublishedPath("en", path)?.version.updatedAt;
+    assert.ok(expected, path);
+    assert.equal(new Date(lastModified).toISOString(), new Date(expected).toISOString(), path);
+  }
+});
+
+test("Arabic product components have localized quote and trust copy", () => {
+  const previousReact = Object.getOwnPropertyDescriptor(globalThis, "React");
+  Object.assign(globalThis, { React });
+  try {
+    const quote = renderToStaticMarkup(ProductQuoteLink({ name: "دمبل", locale: "ar" }));
+    assert.match(quote, /href="#product-inquiry"[^>]*>طلب عرض سعر<\/a>/);
+    const form = renderToStaticMarkup(ProductQuoteForm({ name: "دمبل", canonical: "https://example.test", locale: "ar" }));
+    assert.match(form, /واتساب \/ الهاتف \(اختياري\)/);
+    assert.match(form, /الكمية التقريبية \/ المتطلبات/);
+    assertTrustStrip(renderToStaticMarkup(TrustStrip({ locale: "ar" })), "Arabic trust strip");
+  } finally {
+    if (previousReact) Object.defineProperty(globalThis, "React", previousReact);
+    else Reflect.deleteProperty(globalThis, "React");
+  }
+});

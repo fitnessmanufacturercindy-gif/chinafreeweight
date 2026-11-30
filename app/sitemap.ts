@@ -40,9 +40,9 @@ function entry(
 
 export default function sitemap() {
   const productRoutes = [
-    ...dumbbellProducts.map((product) => `/products/dumbbells/${product.slug}`),
-    ...weightPlateProducts.map((product) => `/products/weight-plates/${product.slug}`),
-    ...gymAccessoryProducts.map((product) => `/products/gym-accessories/${product.slug}`)
+    ...dumbbellProducts.map((product) => ({ path: `/products/dumbbells/${product.slug}`, updatedAt: product.updatedAt })),
+    ...weightPlateProducts.map((product) => ({ path: `/products/weight-plates/${product.slug}`, updatedAt: product.updatedAt })),
+    ...gymAccessoryProducts.map((product) => ({ path: `/products/gym-accessories/${product.slug}`, updatedAt: product.updatedAt }))
   ];
 
   const resourceRoutes = getAllPosts().map((post) => ({
@@ -55,7 +55,12 @@ export default function sitemap() {
 
   const englishSitemap = [
     ...staticRoutes.map((route) => entry(route.path, route.priority, "weekly")),
-    ...productRoutes.map((path) => entry(path, 0.72, "monthly")),
+    ...productRoutes.map(({ path, updatedAt }) => entry(
+      path,
+      0.72,
+      "monthly",
+      updatedAt ?? contentRepository.resolvePublishedPath("en", path)?.version.updatedAt
+    )),
     ...resourceRoutes.map(({ path, updatedAt }) => entry(path, 0.68, "monthly", updatedAt)),
     ...seoLandingRoutes.map((path) => entry(path, 0.74, "monthly"))
   ];

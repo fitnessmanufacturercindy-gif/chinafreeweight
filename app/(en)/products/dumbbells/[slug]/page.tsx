@@ -1,3 +1,5 @@
+import ProductQuoteForm, { ProductQuoteLink } from "../../../../components/ProductQuoteForm";
+import TrustStrip from "../../../../components/TrustStrip";
 ﻿import WhatsAppButton from "../../../../components/WhatsAppButton";
 import { catalogWhatsAppMessage } from "../../../../../lib/whatsapp";
 import type { Metadata } from "next";
@@ -144,17 +146,18 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
             </div>
           </div>
           <div className="hero-actions">
-            <a className="primary-button" href="/contact">
-              Request Product Quote <ArrowRight size={18} />
-            </a>
+            <ProductQuoteLink name={product.name} />
             <a className="secondary-button" href="/products/dumbbells">
               Back to Dumbbells
             </a>
           </div>
         </div>
       </section>
+      <TrustStrip />
 
       <ProductSpecifications specs={product.specs} />
+      <div className="products-section product-quote-actions"><ProductQuoteLink name={product.name} /></div>
+      <ProductQuoteForm name={product.name} canonical={productUrl} />
       <ProductGallery
         product={product}
         videoCaption={hasExistingVideo ? "Real product video showing the textured rubber head, hex profile, weight marking, and knurled handle." : undefined}
@@ -300,9 +303,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
           and packing requirements. PBF will prepare a practical quotation for
           your gym project, distributor order, or OEM product line.
         </p>
-        <a className="primary-button" href="/contact">
-          Get Product Quote <ArrowRight size={18} />
-        </a>
+        <ProductQuoteLink name={product.name} />
       </section>
     </main>
   </>;

@@ -1,3 +1,7 @@
+import ProductQuoteForm, { ProductQuoteLink } from "../ProductQuoteForm";
+import TrustStrip from "../TrustStrip";
+import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
+import { siteUrl } from "../../site";
 import { categoryProductLinks, relatedProductLinks } from "../../../lib/content/internal-links";
 import { BlogIndexLinks, BlogRelatedLinks, InternalLinkList, ProjectLinkList } from "./InternalLinkLists";
 import { pageCopy } from "./localized-page-copy";
@@ -141,6 +145,16 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
   const ctaText = typeof extra.ctaText === "string" ? extra.ctaText : text.finalText;
   const ctaLabel = typeof extra.ctaLabel === "string" ? extra.ctaLabel : text.finalLink;
   const formLocale = locale === "en" ? "es" : locale;
+  const isProduct = entity.type === "product";
+  const showTrustStrip = isProduct || entity.type === "product_category";
+  const specsIndex = version.body.findLastIndex((block) => block.type === "specifications");
+  const quoteLink = <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" />;
+  const quoteSection = (
+    <>
+      <div className="product-quote-actions">{quoteLink}</div>
+      <ProductQuoteForm name={version.h1} canonical={sitemapPageUrl(version.publicPath, siteUrl)} locale={version.locale} />
+    </>
+  );
   const inlineImagePositions = entity.type === "case" ? [2, 5, 8, 11] : [3, 7, 11, 12];
 
   return (
@@ -156,7 +170,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           <h1>{version.h1}</h1>
           <p>{version.description}</p>
           <div className="localized-hero-actions">
-            <a className="primary-cta" href={contactPath} data-product-inquiry={entity.type === "product" ? "" : undefined}>{text.quote}</a>
+            {isProduct ? quoteLink : <a className="primary-cta" href={contactPath}>{text.quote}</a>}
             <LanguageSwitcher contentId={entity.id} currentLocale={version.locale} />
           </div>
           <div className="localized-editorial-meta">
@@ -165,10 +179,12 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
             <time dateTime={version.updatedAt}>{text.updated} {new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" }).format(new Date(version.updatedAt))}</time>
           </div>
         </header>
+        {showTrustStrip ? <TrustStrip locale={version.locale} /> : null}
 
         {version.images[0] ? articleImage(version.images[0], "localized-feature-image", true) : null}
 
         <div className="localized-content">
+          {isProduct && specsIndex === -1 ? quoteSection : null}
           {version.body.map((block, blockIndex) => (
             <Fragment key={block.id}>
             <section data-content-block={block.type} id={block.id}>
@@ -188,6 +204,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
               {block.type === "features" && stringArray(block.data?.items).length ? <ul className="localized-checklist">{stringArray(block.data?.items).map((item) => <li key={item}>{item}</li>)}</ul> : null}
               {block.data?.component === "inquiry-form" ? <LocalizedInquiryForm locale={formLocale} /> : null}
             </section>
+            {isProduct && blockIndex === specsIndex ? quoteSection : null}
             {inlineImagePositions.includes(blockIndex) && version.images[inlineImagePositions.indexOf(blockIndex) + 1]
               ? articleImage(version.images[inlineImagePositions.indexOf(blockIndex) + 1], "localized-inline-image")
               : null}
@@ -226,7 +243,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           <section className="localized-final-cta">
             <h2>{ctaTitle}</h2>
             <p>{ctaText}</p>
-            <a className="primary-cta" href={contactPath} data-product-inquiry={entity.type === "product" ? "" : undefined}>{ctaLabel}</a>
+            {isProduct ? quoteLink : <a className="primary-cta" href={contactPath}>{ctaLabel}</a>}
           </section>
         </div>
       </article>

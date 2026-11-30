@@ -1,4 +1,3 @@
-import { localizedWhatsAppLabels, localizedWhatsAppMessages } from "../../lib/whatsapp";
 import { NextIntlClientProvider } from "next-intl";
 import type { Metadata } from "next";
 import "../globals.css";
@@ -40,8 +39,6 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       direction={definition.direction}
       header={<LocalizedSiteHeader locale={definition.internalLocale} />}
       footer={<LocalizedSiteFooter locale={definition.internalLocale} />}
-      whatsAppLabel={localizedWhatsAppLabels[definition.internalLocale] ?? localizedWhatsAppLabels["pt-BR"]}
-      whatsAppMessage={localizedWhatsAppMessages[definition.internalLocale] ?? localizedWhatsAppMessages["pt-BR"]}
       schemaLocale={definition.internalLocale === "pt-BR" ? "pt-BR" : spanish ? "es" : german ? "de" : french ? "fr" : vietnamese ? "vi" : swedish ? "sv" : italian ? "it" : korean ? "ko" : indonesian ? "id" : polish ? "pl" : dutch ? "nl" : undefined}
     >
       <NextIntlClientProvider locale={definition.internalLocale} messages={{}}>
