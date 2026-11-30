@@ -8,6 +8,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { Fragment, type ReactNode } from "react";
 import LanguageSwitcher from "./LanguageSwitcher";
+import { InquiryDirectContact } from "../forms/InquiryContact";
 import LocalizedInquiryForm from "./LocalizedInquiryForm";
 
 function paragraphs(content: string) {
@@ -186,7 +187,10 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
                 </div>
               ) : null}
               {block.type === "features" && stringArray(block.data?.items).length ? <ul className="localized-checklist">{stringArray(block.data?.items).map((item) => <li key={item}>{item}</li>)}</ul> : null}
-              {block.data?.component === "inquiry-form" ? <LocalizedInquiryForm locale={formLocale} /> : null}
+              {block.data?.component === "inquiry-form" ? <>
+                {entity.type === "contact" && <InquiryDirectContact locale={formLocale} />}
+                <LocalizedInquiryForm locale={formLocale} directContact={entity.type === "contact"} />
+              </> : null}
             </section>
             {inlineImagePositions.includes(blockIndex) && version.images[inlineImagePositions.indexOf(blockIndex) + 1]
               ? articleImage(version.images[inlineImagePositions.indexOf(blockIndex) + 1], "localized-inline-image")

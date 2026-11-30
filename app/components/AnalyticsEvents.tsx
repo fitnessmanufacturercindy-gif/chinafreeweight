@@ -116,29 +116,10 @@ export default function AnalyticsEvents() {
       }
     }
 
-    function onSubmit(event: SubmitEvent) {
-      const form = event.target;
-
-      if (!(form instanceof HTMLFormElement) || event.defaultPrevented) {
-        return;
-      }
-
-      const parameters = {
-        event_category: "lead",
-        event_label: form.getAttribute("aria-label") || form.getAttribute("id") || "Contact Form",
-        transport_type: "beacon"
-      };
-
-      trackEvent("generate_lead", parameters);
-      trackEvent("contact_form_submit", parameters);
-    }
-
     document.addEventListener("click", onClick);
-    document.addEventListener("submit", onSubmit);
 
     return () => {
       document.removeEventListener("click", onClick);
-      document.removeEventListener("submit", onSubmit);
     };
   }, []);
 
