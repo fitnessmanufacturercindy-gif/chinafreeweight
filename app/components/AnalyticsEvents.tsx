@@ -62,6 +62,12 @@ export default function AnalyticsEvents() {
       const productParameters: Record<string, string> = productName ? { product_name: productName } : {};
       const normalized = `${label} ${href}`.toLowerCase();
 
+      const quoteProduct = link?.getAttribute("data-product-quote");
+      if (quoteProduct) {
+        trackEvent("get_quote_click", { event_category: "lead", event_label: label, product_name: quoteProduct });
+        return;
+      }
+
       if (href.startsWith("https://wa.me/") || href.includes("whatsapp")) {
         trackEvent("whatsapp_click", {
           event_category: "lead",
@@ -105,40 +111,12 @@ export default function AnalyticsEvents() {
           link_url: href
         });
       }
-
-      if ((window.location.pathname.startsWith("/products/") && href === "/contact") || link?.hasAttribute("data-product-inquiry")) {
-        trackEvent("product_inquiry", {
-          event_category: "lead",
-          event_label: label || "Product Inquiry",
-          product_path: window.location.pathname,
-          ...productParameters
-        });
-      }
-    }
-
-    function onSubmit(event: SubmitEvent) {
-      const form = event.target;
-
-      if (!(form instanceof HTMLFormElement) || event.defaultPrevented) {
-        return;
-      }
-
-      const parameters = {
-        event_category: "lead",
-        event_label: form.getAttribute("aria-label") || form.getAttribute("id") || "Contact Form",
-        transport_type: "beacon"
-      };
-
-      trackEvent("generate_lead", parameters);
-      trackEvent("contact_form_submit", parameters);
     }
 
     document.addEventListener("click", onClick);
-    document.addEventListener("submit", onSubmit);
 
     return () => {
       document.removeEventListener("click", onClick);
-      document.removeEventListener("submit", onSubmit);
     };
   }, []);
 

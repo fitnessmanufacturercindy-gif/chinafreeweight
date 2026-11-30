@@ -70,27 +70,6 @@ export default function RootDocument({
           track("download_catalog", { event_category: "content", event_label: label || "Catalog", link_url: href });
         }
       }, { passive: true });
-      document.addEventListener("submit", (event) => {
-        if (!(event.target instanceof HTMLFormElement) || event.defaultPrevented) return;
-        const parameters = {
-          event_category: "lead",
-          event_label: event.target.getAttribute("aria-label") || event.target.id || "Contact Form",
-          transport_type: "beacon"
-        };
-        const isProductInquiry = event.target.id === "product-inquiry-form";
-        const lead = isProductInquiry ? {
-          ...parameters,
-          form_id: event.target.id,
-          product_name: event.target.elements.namedItem("product_name")?.value,
-          product_path: window.location.pathname
-        } : parameters;
-        track("generate_lead", lead);
-        track("contact_form_submit", lead);
-        if (isProductInquiry) track("product_inquiry", lead);
-        if (event.target.id === "oem-rfq-form") {
-          track("oem_rfq_submit", { ...parameters, source_section: "oem-rfq" });
-        }
-      });
       if (measurementId) {
         window.setTimeout(() => {
           window.gtag("js", new Date());

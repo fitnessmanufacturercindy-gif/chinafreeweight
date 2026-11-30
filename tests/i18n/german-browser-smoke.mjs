@@ -104,7 +104,7 @@ await page.setViewportSize({ width: 390, height: 844 });
 await page.goto(testUrl("/de/kontakt"), { waitUntil: "networkidle" });
 await page.locator(".mobile-nav-menu summary").click();
 assert.ok(await page.locator(".route-language-switcher--mobile").isVisible());
-assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
 assert.match(await page.locator(".whatsapp-button").getAttribute("href"), /^https:\/\/wa\.me\/8618963018533/);
 
 for (const path of ["/de/produkte/nicht-veroeffentlicht", "/de/blog/nicht-veroeffentlicht", "/it"]) {

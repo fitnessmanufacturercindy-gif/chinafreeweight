@@ -1,9 +1,13 @@
 "use client";
 
 import { Send } from "lucide-react";
-import { FormEvent, useEffect, useState } from "react";
+import { useState, type FormEvent } from "react";
 import LeadAttributionFields from "../components/LeadAttributionFields";
 import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIRY_FORM_CAPTCHA } from "../../lib/forms/inquiry-endpoint";
+import { useInquirySubmit } from "../components/forms/useInquirySubmit";
+import InquiryStatus from "../components/forms/InquiryStatus";
+import { inquiryCopy } from "../components/forms/inquiry-copy";
+import { InquiryContactLine } from "../components/forms/InquiryContact";
 
 type FormValues = {
   name: string;
@@ -49,23 +53,14 @@ const projectTypes = ["Gym Opening", "Distributor", "Retail", "OEM Brand"];
 export default function InquiryForm() {
   const [values, setValues] = useState<FormValues>(initialValues);
   const [errors, setErrors] = useState<FormErrors>({});
-  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
-  const [statusMessage, setStatusMessage] = useState("");
-
-  useEffect(() => {
-    if (window.location.search.includes("inquiry=sent")) {
-      setStatus("success");
-      setStatusMessage("Inquiry submitted successfully. We will reply within 12 hours.");
-    }
-  }, []);
+  const { status, clearStatus, handleInquirySubmit } = useInquirySubmit();
+  const [showValidationError, setShowValidationError] = useState(false);
 
   function updateField(name: keyof FormValues, value: string) {
     setValues((current) => ({ ...current, [name]: value }));
     setErrors((current) => ({ ...current, [name]: undefined }));
-    if (status !== "idle") {
-      setStatus("idle");
-      setStatusMessage("");
-    }
+    clearStatus();
+    setShowValidationError(false);
   }
 
   function validate() {
@@ -93,18 +88,19 @@ export default function InquiryForm() {
   }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (status === "submitting") return;
+
     const nextErrors = validate();
     setErrors(nextErrors);
-
-    if (Object.keys(nextErrors).length > 0) {
-      event.preventDefault();
-      setStatus("error");
-      setStatusMessage("Please complete the required fields before submitting.");
+    const invalid = Object.keys(nextErrors).length > 0;
+    setShowValidationError(invalid);
+    if (invalid) {
+      clearStatus();
       return;
     }
 
-    setStatus("submitting");
-    setStatusMessage("Sending your inquiry...");
+    void handleInquirySubmit(event, () => setValues(initialValues));
   }
 
   return (
@@ -262,13 +258,17 @@ export default function InquiryForm() {
       </label>
 
       <button type="submit" disabled={status === "submitting"}>
-        {status === "submitting" ? "Submitting..." : "Get My Quotation"} <Send size={20} />
+        {status === "submitting" ? inquiryCopy.en.sending : "Get My Quotation"} <Send size={20} />
       </button>
 
-      {statusMessage && (
-        <div className={`form-status ${status}`} role="status">
-          {statusMessage}
+      <InquiryContactLine locale="en" />
+      {showValidationError && (
+        <div className="form-status error" role="alert">
+          Please complete the required fields before submitting.
         </div>
+      )}
+      {(status === "success" || status === "error") && (
+        <InquiryStatus status={status} className={`form-status ${status}`} />
       )}
     </form>
   );

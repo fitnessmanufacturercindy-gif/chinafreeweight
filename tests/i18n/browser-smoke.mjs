@@ -358,7 +358,7 @@ await page.goto(testUrl("/pt/contato"), { waitUntil: "networkidle" });
 assert.ok(await page.locator(".mobile-nav-menu summary").isVisible());
 await page.locator(".mobile-nav-menu summary").click();
 assert.ok(await page.locator(".route-language-switcher--mobile").isVisible());
-assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
 assert.equal(await page.locator("form.quote-form").getAttribute("method"), "POST");
 assert.match(await page.locator(".whatsapp-button").getAttribute("href"), /^https:\/\/wa\.me\/8618963018533/);
 
@@ -366,7 +366,7 @@ await page.goto(testUrl("/es/contacto"), { waitUntil: "networkidle" });
 assert.ok(await page.locator(".mobile-nav-menu summary").isVisible());
 await page.locator(".mobile-nav-menu summary").click();
 assert.ok(await page.locator(".route-language-switcher--mobile").isVisible());
-assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
 assert.equal(await page.locator('form.quote-form input[name="_subject"]').getAttribute("value"), "Nueva solicitud en español — ChinaFreeWeight");
 assert.match(await page.locator(".whatsapp-button").getAttribute("href"), /^https:\/\/wa\.me\/8618963018533/);
 assert.deepEqual({ failedResponses, pageErrors }, { failedResponses: [], pageErrors: [] });

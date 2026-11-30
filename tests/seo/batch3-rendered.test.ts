@@ -1,10 +1,21 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { join } from "node:path";
-import test from "node:test";
+import test, { type TestContext } from "node:test";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import ProductQuoteForm, { ProductQuoteLink } from "../../app/components/ProductQuoteForm";
+import ProductsPage from "../../app/(en)/products/page";
+import DumbbellsPage from "../../app/(en)/products/dumbbells/page";
+import DumbbellsDetailPage from "../../app/(en)/products/dumbbells/[slug]/page";
+import WeightPlatesPage from "../../app/(en)/products/weight-plates/page";
+import WeightPlatesDetailPage from "../../app/(en)/products/weight-plates/[slug]/page";
+import AccessoriesPage from "../../app/(en)/products/gym-accessories/page";
+import AccessoriesDetailPage from "../../app/(en)/products/gym-accessories/[slug]/page";
+import { productLeadTime } from "../../app/components/ProductLeadTime";
+import { INQUIRY_FORM_ACTION } from "../../lib/forms/inquiry-endpoint";
+import { siteUrl } from "../../app/site";
 import TrustStrip from "../../app/components/TrustStrip";
 import { countUpValue, shouldAnimate } from "../../app/components/countUpLogic";
 import sitemap from "../../app/sitemap";
@@ -36,30 +47,52 @@ const localizedProducts = contentRepository.listPublished({ type: "product" });
 const localizedCategories = contentRepository.listPublished({ type: "product_category" });
 const locales = ["pt-BR", "es", "de", "fr", "vi", "sv", "it", "nl", "ko", "id", "pl"] as const;
 
+async function renderLocalizedPage(path: string) {
+  const require = createRequire(import.meta.url);
+  const previous = require.extensions[".css"];
+  require.extensions[".css"] = (module) => { module.exports = {}; };
+  try {
+    const { default: LocalizedPage } = await import("../../app/[locale]/[[...segments]]/page");
+    const [, locale, ...segments] = path.split("/");
+    return renderToStaticMarkup(await LocalizedPage({ params: Promise.resolve({ locale, segments }) }));
+  } finally {
+    if (previous) require.extensions[".css"] = previous;
+    else delete require.extensions[".css"];
+  }
+}
+
+function installReact(t: TestContext) {
+  Object.assign(globalThis, { React });
+  t.after(() => Reflect.deleteProperty(globalThis, "React"));
+}
+
 function assertTrustStrip(html: string, path: string) {
   const strip = html.match(/<ul class="trust-strip">([\s\S]*?)<\/ul>/)?.[1];
   assert.ok(strip, path);
   const visibleText = strip.replaceAll("</li>", " ").replace(/<[^>]*>/g, "").replace(/&#\d+;/g, "'");
-  assert.deepEqual(visibleText.match(/\p{Nd}+/gu), ["2008", "7829", "10"], path);
+  assert.deepEqual(visibleText.match(/\p{Nd}+/gu), ["2008", "7829"], path);
   assert.match(visibleText, /PowerBaseFit/, path);
   assert.match(visibleText, /7829\+/, path);
   assert.doesNotMatch(visibleText, /Dezhou|德州|ديتشو|더저우|Đức Châu|15,000|\b(?:Europe|USA)\b/i, path);
   assert.doesNotMatch(visibleText, /\b(?:ISO|CE|REACH|price|USD)\b|Prop 65|m²|\$/i, path);
 }
 
-test("product short forms and catalog links render with the current canonical and localized product name", () => {
-  const paths = [
-    ...englishProductPaths,
-    ...locales.map((locale) => {
-      const content = localizedProducts.find(({ version }) => version.locale === locale);
-      assert.ok(content, locale);
-      return content.version.publicPath;
-    })
-  ];
-  for (const path of paths) {
-    const html = readPage(path);
+test("product short forms and catalog links render with the current canonical and localized product name", async (t) => {
+  installReact(t);
+  const detailPages = [DumbbellsDetailPage, WeightPlatesDetailPage, AccessoriesDetailPage];
+  const pages: { path: string; locale: keyof typeof productLeadTime; html: string }[] = await Promise.all(englishProductPaths.map(async (path, index) => ({
+    path,
+    locale: "en" as const,
+    html: renderToStaticMarkup(await detailPages[index]({ params: Promise.resolve({ slug: path.split("/").at(-1)! }) }))
+  })));
+  for (const locale of locales) {
+    const content = localizedProducts.find(({ version }) => version.locale === locale);
+    assert.ok(content, locale);
+    pages.push({ path: content.version.publicPath, locale, html: await renderLocalizedPage(content.version.publicPath) });
+  }
+  for (const { path, locale, html } of pages) {
     const name = html.match(/<h1[^>]*>([^<]+)<\/h1>/)?.[1];
-    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    const canonical = new URL(path, siteUrl).href;
     const form = html.match(/<form\b[^>]*id="product-inquiry-form"[^>]*>[\s\S]*?<\/form>/)?.[0];
     assert.ok(name && canonical && form, path);
     const input = (field: string) => {
@@ -67,7 +100,7 @@ test("product short forms and catalog links render with the current canonical an
       assert.ok(tag, `${path} ${field}`);
       return tag;
     };
-    assert.ok(form.includes('action="https://formsubmit.co/kloe@powerbasefit.com"'));
+    assert.ok(form.includes(`action="${INQUIRY_FORM_ACTION}"`));
     assert.match(input("product_name"), /type="hidden"/);
     assert.match(input("product_url"), /type="hidden"/);
     assert.ok(input("product_name").includes(`value="${name}"`), path);
@@ -79,6 +112,10 @@ test("product short forms and catalog links render with the current canonical an
     assert.doesNotMatch(form, /<select\b/);
     assert.ok((html.match(/<a\b[^>]*href="#product-inquiry"[^>]*>/g) ?? []).length >= 2, path);
 
+    const note = renderToStaticMarkup(React.createElement("small", { className: "product-lead-time" }, productLeadTime[locale]));
+    assert.ok(html.includes(`</a>${note}`), path);
+    assert.ok(form.includes(`</button>${note}`), path);
+
     const floating = floatingLink(html, path);
     assert.ok(floating.tag.includes(`data-product-name="${name}"`), path);
     assert.ok(floating.message.includes(canonical), path);
@@ -86,18 +123,21 @@ test("product short forms and catalog links render with the current canonical an
   }
 });
 
-test("category pages retain their catalog prefill and ordinary pages use one generic floating link", () => {
-  const categories = [
-    "/products", "/products/dumbbells", "/products/weight-plates", "/products/gym-accessories",
-    ...locales.map((locale) => {
-      const content = localizedCategories.find(({ version }) => version.locale === locale);
-      assert.ok(content, locale);
-      return content.version.publicPath;
-    })
-  ];
-  for (const path of categories) {
-    const html = readPage(path);
-    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+test("category pages retain their catalog prefill and ordinary pages use one generic floating link", async (t) => {
+  installReact(t);
+  const categories = [ProductsPage, DumbbellsPage, WeightPlatesPage, AccessoriesPage].map((Page, index) => ({
+    path: ["/products", "/products/dumbbells", "/products/weight-plates", "/products/gym-accessories"][index],
+    html: renderToStaticMarkup(React.createElement(Page))
+  }));
+  for (const locale of locales) {
+    const content = localizedCategories.find(({ version }) => version.locale === locale);
+    assert.ok(content, locale);
+    categories.push({ path: content.version.publicPath, html: await renderLocalizedPage(content.version.publicPath) });
+  }
+  for (const { path, html } of categories) {
+    const canonical = new URL(path, siteUrl).href;
+    assert.doesNotMatch(html, /class="product-lead-time"/, path);
+    for (const sentence of Object.values(productLeadTime)) assert.ok(!html.includes(sentence), path);
     const floating = floatingLink(html, path);
     assert.ok(canonical && floating.message.includes(canonical), path);
     assert.doesNotMatch(floating.tag, /data-product-name=/, path);
@@ -157,9 +197,10 @@ test("Arabic product quote components have localized copy", () => {
   const previousReact = Object.getOwnPropertyDescriptor(globalThis, "React");
   Object.assign(globalThis, { React });
   try {
-    const quote = renderToStaticMarkup(ProductQuoteLink({ name: "دمبل", locale: "ar" }));
+    const quote = renderToStaticMarkup(React.createElement(ProductQuoteLink, { name: "دمبل", locale: "ar", showLeadTime: true }));
     assert.match(quote, /href="#product-inquiry"[^>]*>طلب عرض سعر<\/a>/);
-    const form = renderToStaticMarkup(ProductQuoteForm({ name: "دمبل", canonical: "https://example.test", locale: "ar" }));
+    const form = renderToStaticMarkup(React.createElement(ProductQuoteForm, { name: "دمبل", canonical: "https://example.test", locale: "ar" }));
+    assert.ok(quote.includes(`</a><small class="product-lead-time">${productLeadTime.ar}</small>`));
     assert.match(form, /واتساب \/ الهاتف \(اختياري\)/);
     assert.match(form, /الكمية التقريبية \/ المتطلبات/);
   } finally {
@@ -172,7 +213,7 @@ test("trust strip renders the final client count and current copy in every publi
   for (const locale of ["en", "ar", ...locales] as const) {
     const markup = renderToStaticMarkup(React.createElement(TrustStrip, { locale }));
     assertTrustStrip(markup, locale);
-    assert.equal((markup.match(/<li>/g) ?? []).length, 7, locale);
+    assert.equal((markup.match(/<li>/g) ?? []).length, 6, locale);
   }
   const markup = renderToStaticMarkup(React.createElement(TrustStrip));
   assert.deepEqual(Array.from(markup.matchAll(/<li>(.*?)<\/li>/g), ([, item]) => item.replace(/<[^>]*>/g, "")), [
@@ -180,7 +221,6 @@ test("trust strip renders the final client count and current copy in every publi
     "7829+ cooperative clients",
     "OEM and private label",
     "Branding, agreed specifications and export packaging",
-    "Lead time: about 10 days after deposit",
     "Free samples",
     "MOQ confirmed per product and specification"
   ]);
@@ -195,4 +235,12 @@ test("trust strip count-up respects reduced motion and starts and ends at the re
   assert.equal(shouldAnimate(false, true), true);
   assert.equal(countUpValue(0, 7829), 0);
   assert.equal(countUpValue(1, 7829), 7829);
+});
+
+
+test("product lead times use delivery terminology across public locales", () => {
+  assert.deepEqual(Object.keys(productLeadTime).sort(), ["en", "ar", ...locales].sort());
+  for (const [locale, sentence] of Object.entries(productLeadTime)) {
+    assert.doesNotMatch(sentence, /produção|producción|produktion|production|produzione|productie|produkcji|sản xuất|생산|produksi|الإنتاج|fertigungszeit/iu, locale);
+  }
 });

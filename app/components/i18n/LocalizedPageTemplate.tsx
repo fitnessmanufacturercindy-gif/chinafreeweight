@@ -12,6 +12,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { Fragment, type ReactNode } from "react";
 import LanguageSwitcher from "./LanguageSwitcher";
+import { InquiryDirectContact } from "../forms/InquiryContact";
 import LocalizedInquiryForm from "./LocalizedInquiryForm";
 
 function paragraphs(content: string) {
@@ -170,7 +171,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           <h1>{version.h1}</h1>
           <p>{version.description}</p>
           <div className="localized-hero-actions">
-            {isProduct ? quoteLink : <a className="primary-cta" href={contactPath}>{text.quote}</a>}
+            {isProduct ? <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" showLeadTime /> : <a className="primary-cta" href={contactPath}>{text.quote}</a>}
             <LanguageSwitcher contentId={entity.id} currentLocale={version.locale} />
           </div>
           <div className="localized-editorial-meta">
@@ -202,7 +203,10 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
                 </div>
               ) : null}
               {block.type === "features" && stringArray(block.data?.items).length ? <ul className="localized-checklist">{stringArray(block.data?.items).map((item) => <li key={item}>{item}</li>)}</ul> : null}
-              {block.data?.component === "inquiry-form" ? <LocalizedInquiryForm locale={formLocale} /> : null}
+              {block.data?.component === "inquiry-form" ? <>
+                {entity.type === "contact" && <InquiryDirectContact locale={formLocale} />}
+                <LocalizedInquiryForm locale={formLocale} directContact={entity.type === "contact"} />
+              </> : null}
             </section>
             {isProduct && blockIndex === specsIndex ? quoteSection : null}
             {inlineImagePositions.includes(blockIndex) && version.images[inlineImagePositions.indexOf(blockIndex) + 1]
@@ -243,7 +247,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           <section className="localized-final-cta">
             <h2>{ctaTitle}</h2>
             <p>{ctaText}</p>
-            {isProduct ? quoteLink : <a className="primary-cta" href={contactPath}>{ctaLabel}</a>}
+            {isProduct ? <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" showLeadTime /> : <a className="primary-cta" href={contactPath}>{ctaLabel}</a>}
           </section>
         </div>
       </article>

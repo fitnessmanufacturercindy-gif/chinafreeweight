@@ -154,7 +154,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
             <strong>Global B2B Supply</strong>
           </div>
           <div className="hero-actions">
-            <ProductQuoteLink name={product.name} />
+            <ProductQuoteLink name={product.name} showLeadTime />
             <a className="secondary-button" href="/products/gym-accessories">
               View Accessories Hub
             </a>

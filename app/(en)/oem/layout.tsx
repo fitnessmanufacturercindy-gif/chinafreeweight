@@ -1,3 +1,5 @@
 import "../../globals.css";
 
-export { default } from "../../components/GenericWhatsAppLayout";
+export default function OemLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return children;
+}

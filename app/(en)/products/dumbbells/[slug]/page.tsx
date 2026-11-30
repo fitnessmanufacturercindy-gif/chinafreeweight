@@ -146,7 +146,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
             </div>
           </div>
           <div className="hero-actions">
-            <ProductQuoteLink name={product.name} />
+            <ProductQuoteLink name={product.name} showLeadTime />
             <a className="secondary-button" href="/products/dumbbells">
               Back to Dumbbells
             </a>
