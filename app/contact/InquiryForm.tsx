@@ -53,7 +53,7 @@ const projectTypes = ["Gym Opening", "Distributor", "Retail", "OEM Brand"];
 export default function InquiryForm() {
   const [values, setValues] = useState<FormValues>(initialValues);
   const [errors, setErrors] = useState<FormErrors>({});
-  const { status, clearStatus, handleInquirySubmit } = useInquirySubmit();
+  const { status, activationReason, clearStatus, handleInquirySubmit } = useInquirySubmit();
   const [showValidationError, setShowValidationError] = useState(false);
 
   function updateField(name: keyof FormValues, value: string) {
@@ -117,7 +117,7 @@ export default function InquiryForm() {
       <input type="hidden" name="_next" value="https://www.chinafreeweight.com/contact?inquiry=sent#inquiry" />
       <input type="hidden" name="source" value="ChinaFreeWeight contact page" />
       <LeadAttributionFields language="en" />
-      <input type="text" name="_honey" className="spam-field" tabIndex={-1} autoComplete="off" />
+      <input type="text" name="_honey" aria-hidden="true" className="spam-field" tabIndex={-1} autoComplete="off" />
       <label>
         Name <span className="required-mark">*</span>
         <input
@@ -245,11 +245,11 @@ export default function InquiryForm() {
         />
       </label>
 
-      <label className="spam-field" aria-hidden="true">
+      <label className="spam-field" aria-hidden="true" tabIndex={-1}>
         Website
         <input
           type="text"
-          name="website"
+          name="website" aria-hidden="true"
           tabIndex={-1}
           value={values.website}
           onChange={(event) => updateField("website", event.target.value)}
@@ -267,9 +267,7 @@ export default function InquiryForm() {
           Please complete the required fields before submitting.
         </div>
       )}
-      {(status === "success" || status === "error") && (
-        <InquiryStatus status={status} className={`form-status ${status}`} />
-      )}
+      <InquiryStatus status={status} activationReason={activationReason} className={`form-status ${status}`} />
     </form>
   );
 }

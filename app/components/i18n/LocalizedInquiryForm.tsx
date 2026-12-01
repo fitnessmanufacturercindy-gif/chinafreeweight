@@ -181,7 +181,7 @@ export const localizedInquiryCopy = {
   },
   ar: {
     subject: "طلب عرض سعر جديد بالعربية — ChinaFreeWeight",
-    next: "https://www.chinafreeweight.com/contact?inquiry=sent#inquiry",
+    next: "https://www.chinafreeweight.com/ar?inquiry=sent#talab",
     source: "الصفحة الرئيسية العربية لـ ChinaFreeWeight",
     name: "الاسم", namePlaceholder: "الاسم الكامل",
     email: "البريد الإلكتروني للعمل", phone: "واتساب / الهاتف (اختياري)", phonePlaceholder: "+966 / +971 / رمز الدولة",
@@ -216,7 +216,7 @@ export default function LocalizedInquiryForm({ locale, directContact = false }: 
       <input type="hidden" name="_next" value={text.next} />
       <input type="hidden" name="source" value={text.source} />
       <LeadAttributionFields language={locale} />
-      <input type="text" name="_honey" className="spam-field" tabIndex={-1} autoComplete="off" />
+      <input type="text" name="_honey" aria-hidden="true" className="spam-field" tabIndex={-1} autoComplete="off" />
       <label>{text.name} <span className="required-mark">*</span><input name="name" type="text" placeholder={text.namePlaceholder} required /></label>
       <label>{text.email} <span className="required-mark">*</span><input name="email" type="email" placeholder={locale === "nl" ? "naam@bedrijf.nl" : locale === "pl" ? "imie@firma.pl" : locale === "id" ? "nama@perusahaan.co.id" : locale === "ko" ? "name@company.co.kr" : locale === "de" ? "name@unternehmen.de" : locale === "fr" ? "nom@entreprise.fr" : locale === "vi" ? "ten@doanhnghiep.vn" : locale === "sv" ? "namn@foretag.se" : locale === "it" ? "nome@azienda.it" : locale === "ar" ? "name@company.com" : "nombre@empresa.com"} required /></label>
       <label>{text.phone}<input name="phone" type="tel" placeholder={text.phonePlaceholder} /></label>

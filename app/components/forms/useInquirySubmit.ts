@@ -32,6 +32,7 @@ export function trackInquiryDelivery(form: HTMLFormElement, status: "success" | 
 
 export function useInquirySubmit() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [activationReason, setActivationReason] = useState<string>();
   const pending = useRef(false);
 
   useEffect(() => {
@@ -61,6 +62,7 @@ export function useInquirySubmit() {
         onSuccess?.();
         setStatus("success");
       } else {
+        setActivationReason(result.kind === "activation" ? result.reason : undefined);
         setStatus("error");
       }
       trackInquiryDelivery(form, result.ok ? "success" : "failed");
@@ -69,5 +71,5 @@ export function useInquirySubmit() {
     }
   }
 
-  return { status, clearStatus, handleInquirySubmit };
+  return { status, activationReason, clearStatus, handleInquirySubmit };
 }
