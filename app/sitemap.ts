@@ -62,6 +62,9 @@ export default function sitemap() {
       updatedAt ?? contentRepository.resolvePublishedPath("en", path)?.version.updatedAt
     )),
     ...resourceRoutes.map(({ path, updatedAt }) => entry(path, 0.68, "monthly", updatedAt)),
+    ...["custom-bumper-plates", "custom-kettlebells", "custom-weight-plates"].map((slug) =>
+      entry(`/oem/${slug}`, 0.74, "monthly", "2026-12-01")
+    ),
     ...seoLandingRoutes.map((path) => entry(path, 0.74, "monthly"))
   ];
 

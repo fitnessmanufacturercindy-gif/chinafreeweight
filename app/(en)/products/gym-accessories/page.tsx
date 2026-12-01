@@ -181,7 +181,7 @@ export default function GymAccessoriesPage() {
             mats, balance trainers, and step platforms with dumbbells, plates,
             racks, and benches. PBF supports gym accessories supplier programs
             for mixed containers, private label packaging, and commercial gym
-            projects. Review the <a href="/resources/commercial-kettlebell-buying-guide">commercial kettlebell buying guide</a> before defining the weight range and quantities.
+            projects. Review the <a href="/resources/commercial-kettlebell-buying-guide">commercial kettlebell buying guide</a> before defining the weight range and quantities. See <a href="/oem/custom-kettlebells">custom kettlebells</a> for OEM options.
           </p>
           <a className="primary-button" href="/oem">
             Plan a Private Label Range <ArrowRight size={18} />

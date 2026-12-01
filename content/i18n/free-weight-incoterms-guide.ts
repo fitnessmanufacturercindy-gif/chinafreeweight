@@ -7,17 +7,20 @@ import { freeWeightIncotermsApacCopies } from "./free-weight-incoterms-copy-apac
 export type FreeWeightIncotermsCopy = {
   locale: InternalLocale; path: string; title: string; description: string; h1: string; keyword: string;
   home: string; library: string; eyebrow: string;
+  intro?: string;
   sections: Array<{ heading: string; text: string }>;
-  table: { heading: string; columns: string[]; rows: string[][] };
+  table: { heading: string; columns: string[]; rows: string[][]; followup?: string };
   checklist: { heading: string; items: string[] };
   faqHeading: string; faq: string[][]; linkHeading: string; linkLabels: string[];
-  imageAlt: string; imageCaption: string; cta: string[];
+  imageAlt: string; imageCaption: string; cta: string[]; ctaMarkdown?: string;
 };
 
 export const freeWeightIncotermsCopies = [...freeWeightIncotermsPrimaryCopies, ...freeWeightIncotermsEuCopies, ...freeWeightIncotermsApacCopies] as FreeWeightIncotermsCopy[];
 const english = freeWeightIncotermsCopies.find((copy) => copy.locale === "en")!;
 const entityId = "wholesale-free-weight-incoterms-import-guide";
 const publishedAt = "2026-11-21T04:00:00.000Z";
+const englishUpdatedAt = "2026-12-01";
+const englishRelatedPaths = ["/resources/how-to-import-dumbbells-weight-plates-from-china", "/resources/landed-cost-wholesale-free-weights", "/contact"];
 const targets = ["dumbbells-category", "weight-plates-category", "landed-cost-free-weights", "wholesale-free-weight-container-loading-guide", "export-packaging-free-weights", "contact"];
 const englishPaths = ["/products/dumbbells", "/products/weight-plates", "/resources/landed-cost-wholesale-free-weights", "/resources/how-many-dumbbells-fit-container-loading-guide", "/resources/export-packaging-dumbbells-weight-plates", "/contact"];
 
@@ -30,9 +33,11 @@ function localizedPath(manifest: ContentManifest | undefined, id: string, locale
 function linkMarkdown(copy: FreeWeightIncotermsCopy, manifest?: ContentManifest) { return targets.map((id, index) => `- [${copy.linkLabels[index]}](${localizedPath(manifest, id, copy.locale, englishPaths[index])})`).join("\n"); }
 function bodyFor(copy: FreeWeightIncotermsCopy, manifest?: ContentManifest): ContentBlock[] {
   const sections: ContentBlock[] = copy.sections.map((section, index) => ({ id: `free-weight-incoterms-section-${index + 1}`, type: index < 2 ? "rich_text" : "custom", heading: section.heading, content: index === 0 ? section.text : undefined, data: index < 2 ? index === 0 ? { component: "quick-answer" } : { component: "definition", markdown: section.text } : { component: "markdown-section", markdown: section.text } }));
-  sections.splice(4, 0, { id: "free-weight-incoterms-comparison", type: "specifications", heading: copy.table.heading, data: { columns: copy.table.columns, rows: copy.table.rows } });
+  sections.splice(copy.intro ? 0 : 4, 0, { id: "free-weight-incoterms-comparison", type: "specifications", heading: copy.table.heading, data: { columns: copy.table.columns, rows: copy.table.rows } });
+  if (copy.table.followup) sections.splice(1, 0, { id: "free-weight-incoterms-table-notes", type: "custom", data: { component: "markdown-section", markdown: copy.table.followup } });
+  if (copy.intro) sections.unshift({ id: "free-weight-incoterms-intro", type: "custom", data: { component: "markdown-section", markdown: copy.intro } });
   sections.push({ id: "free-weight-incoterms-checklist", type: "features", heading: copy.checklist.heading, data: { items: copy.checklist.items } });
-  sections.push({ id: "free-weight-incoterms-links", type: "custom", heading: copy.linkHeading, data: { component: "markdown-section", markdown: linkMarkdown(copy, manifest) } });
+  if (copy.locale !== "en") sections.push({ id: "free-weight-incoterms-links", type: "custom", heading: copy.linkHeading, data: { component: "markdown-section", markdown: linkMarkdown(copy, manifest) } });
   return sections;
 }
 function versionFor(copy: FreeWeightIncotermsCopy, manifest: ContentManifest): LocalizedContentVersion {
@@ -40,7 +45,12 @@ function versionFor(copy: FreeWeightIncotermsCopy, manifest: ContentManifest): L
   const homePath = localizedPath(manifest, "home", copy.locale, copy.locale === "en" || copy.locale === "ar" ? "/" : `/${parts[0]}`);
   const libraryFallback = copy.locale === "en" || copy.locale === "ar" ? "/resources" : copy.locale === "sv" ? "/sv/blogg" : `/${parts.slice(0, 2).join("/")}`;
   const libraryPath = localizedPath(manifest, "blog-index", copy.locale, libraryFallback);
-  const internalLinks = targets.filter((id) => manifest.entities.find((entry) => entry.id === id)?.versions[copy.locale]?.publishStatus === "published").map((id) => ({ targetContentId: id, label: copy.linkLabels[targets.indexOf(id)] }));
+  const linkTargets = copy.locale === "en" ? [undefined, "landed-cost-free-weights", "contact"] : targets;
+  const internalLinks = linkTargets.flatMap((id, index) =>
+    id && manifest.entities.find((entry) => entry.id === id)?.versions[copy.locale]?.publishStatus === "published"
+      ? [{ targetContentId: id, label: copy.linkLabels[index] }]
+      : []
+  );
   return {
     locale: copy.locale, translationStatus: copy.locale === "en" ? "published" : "localized", reviewStatus: "approved", publishStatus: "published",
     slug: parts.at(-1)!, publicPath: copy.path, title: copy.title, description: copy.description, h1: copy.h1,
@@ -48,7 +58,7 @@ function versionFor(copy: FreeWeightIncotermsCopy, manifest: ContentManifest): L
     author: { id: `chinafreeweight-trade-terms-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
     reviewedBy: { id: `chinafreeweight-trade-terms-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
     schemaData: { category: copy.keyword, breadcrumbs: [{ name: copy.home, path: homePath }, { name: copy.library, path: libraryPath }, { name: copy.h1, path: copy.path }], extra: { primaryKeyword: copy.keyword, useLocalizedHero: true, eyebrow: copy.eyebrow, contactPath: localizedPath(manifest, "contact", copy.locale, "/contact"), ctaTitle: copy.cta[0], ctaText: copy.cta[1], ctaLabel: copy.cta[2] } },
-    images: [imageFor(copy)], internalLinks, canonicalData: { mode: "self" }, hreflangData: { include: true }, publishedAt, updatedAt: publishedAt, version: 1
+    images: [imageFor(copy)], internalLinks, canonicalData: { mode: "self" }, hreflangData: { include: true }, publishedAt, updatedAt: copy.locale === "en" ? englishUpdatedAt : publishedAt, version: 1
   };
 }
 function englishMarkdown() {
@@ -58,9 +68,16 @@ function englishMarkdown() {
     if (block.type === "features") content = english.checklist.items.map((item) => `- ${item}`).join("\n");
     return block.heading ? `## ${block.heading}\n\n${content}` : content;
   });
-  return [...blocks, `## ${english.faqHeading}\n\n${english.faq.map(([question, answer]) => `### ${question}\n\n${answer}`).join("\n\n")}`, `## ${english.cta[0]}\n\n${english.cta[1]} [${english.cta[2]}](/contact).`].join("\n\n");
+  const faq = english.faq.map(([question, answer]) => `### ${question}\n\n${answer}`).join("\n\n");
+  const relatedLinks = englishRelatedPaths.map((path, index) => `[${english.linkLabels[index]}](${path})`).join(" · ");
+  return [
+    ...blocks,
+    `## ${english.faqHeading}\n\n${faq}`,
+    `## ${english.cta[0]}\n\n${english.cta[1]}\n\n${english.ctaMarkdown}`,
+    `${english.linkHeading}: ${relatedLinks}`
+  ].join("\n\n");
 }
-export const freeWeightIncotermsEnglishPost = { entityId, publicPath: english.path, title: english.title, h1: english.h1, description: english.description, primaryKeyword: english.keyword, secondaryKeywords: ["FCA vs FOB gym equipment", "DDP dumbbell import", "CIF weight plates", "free weight landed cost quote", "Incoterms 2020 fitness equipment"], searchIntent: "compare wholesale free-weight quotations by named place, cost scope, risk handoff, insurance, export and import responsibility", content: englishMarkdown(), images: [imageFor(english)], publishedAt, updatedAt: publishedAt };
+export const freeWeightIncotermsEnglishPost = { entityId, publicPath: english.path, title: english.title, h1: english.h1, description: english.description, primaryKeyword: english.keyword, secondaryKeywords: ["FCA vs FOB gym equipment", "DDP dumbbell import", "CIF weight plates", "Incoterms 2020 fitness equipment"], searchIntent: "Compare wholesale free-weight quotations by named place, cost scope and risk handoff under Incoterms 2020", content: englishMarkdown(), images: [imageFor(english)], publishedAt, updatedAt: englishUpdatedAt };
 export function withFreeWeightIncotermsGuide(manifest: ContentManifest): ContentManifest {
   if (manifest.entities.some((entity) => entity.id === entityId)) throw new Error(`Duplicate content entity: ${entityId}`);
   const entity: ContentEntity = { id: entityId, type: "blog", defaultLocale: "en", versions: Object.fromEntries(freeWeightIncotermsCopies.map((copy) => [copy.locale, versionFor(copy, manifest)])) as ContentEntity["versions"] };

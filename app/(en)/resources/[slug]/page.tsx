@@ -1,5 +1,4 @@
 import { BlogRelatedLinks } from "../../../components/i18n/InternalLinkLists";
-import { canLinkToBlogPath } from "../../../resources/blog-links";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { existsSync } from "node:fs";
@@ -16,6 +15,7 @@ import {
   Mail
 } from "lucide-react";
 import type { ResourceImage, ResourcePost } from "../../../resources/blogData";
+import { inlineFormat } from "../../../resources/inline-markdown";
 import { getAllPosts, getPostBySlug } from "../../../resources/blogData";
 import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
 import { siteName, siteUrl } from "../../../site";
@@ -92,27 +92,6 @@ function slugify(value: string) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-}
-
-function inlineFormat(text: string, publicPath: string) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
-
-  return parts.map((part, index) => {
-    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-    if (link && !canLinkToBlogPath(link[2], publicPath)) return link[1];
-    if (link) {
-      const external = /^https?:\/\//.test(link[2]);
-      return (
-        <a key={`${index}-${link[2]}`} href={link[2]} rel={external ? "noreferrer" : undefined}>
-          {link[1]}
-        </a>
-      );
-    }
-    if (part.startsWith("**") && part.endsWith("**")) {
-      return <strong key={index}>{part.slice(2, -2)}</strong>;
-    }
-    return part;
-  });
 }
 
 function parseTableRow(line: string) {

@@ -155,9 +155,9 @@ export default function DumbbellsPage() {
             A good dumbbell program is not only about shape. Overseas buyers
             need to confirm coating material, handle style, KG or LB ranges,
             rack matching, packaging method, and logo requirements before bulk
-            production. Use the <a href="/resources/rubber-vs-urethane-dumbbells-commercial-gyms">material comparison</a>,
+            production. Use the <a href="/resources/cpu-vs-tpu-vs-rubber-dumbbells">material comparison</a>,
             the <a href="/resources/hex-vs-round-dumbbells-commercial-gyms">shape comparison</a>, and the
-            <a href="/resources/commercial-dumbbell-maintenance-cleaning-replacement"> maintenance guide</a> to prepare the product brief.
+            <a href="/resources/commercial-dumbbell-maintenance-cleaning-replacement"> maintenance guide</a> to prepare the product brief. See the <a href="/resources/how-to-import-dumbbells-weight-plates-from-china">import guide</a> for shipping and customs planning.
           </p>
           <a className="primary-button" href="/oem">
             Plan Custom Dumbbells <ArrowRight size={18} />

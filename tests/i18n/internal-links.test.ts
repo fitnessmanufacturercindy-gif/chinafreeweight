@@ -97,7 +97,12 @@ test("localized indexes group every published post and include unpaired posts", 
       assert.deepEqual(dates, [...dates].sort((a, b) => b - a));
     }
   }
-  assert.ok(groupedBlogPosts("es").get("")?.every(({ entity }) => !englishBlogPath(entity)));
+  const uncategorizedSpanish = groupedBlogPosts("es").get("");
+  assert.ok(uncategorizedSpanish?.some(({ entity }) => !englishBlogPath(entity)));
+  const olympic = uncategorizedSpanish?.find(({ entity }) => entity.id === "olympic-vs-standard-guide");
+  assert.ok(olympic);
+  assert.equal(englishBlogPath(olympic.entity), "/resources/olympic-vs-standard-weight-plates");
+  assert.ok(resolveBlogLinks(olympic.entity, "es").guides.length > 0);
 });
 
 test("every published unpaired post exchanges topical guides in its own locale", () => {

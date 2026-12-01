@@ -120,7 +120,8 @@ export function resolveBlogLinks(
 ): { guides: InternalLink[]; products: InternalLink[] } {
   const englishPath = typeof source === "string" ? source : source && englishBlogPath(source);
   const row = englishPath ? blogMap.get(englishPath) : undefined;
-  const unpairedSlugs = !englishPath && source && typeof source !== "string"
+  // Keep curated locale links when a translation gains an English page without its own map entry.
+  const supplementalGuideSlugs = !row && locale !== "en" && source && typeof source !== "string"
     ? unpairedGuides.get(source.id)
     : undefined;
 
@@ -142,10 +143,10 @@ export function resolveBlogLinks(
 
   const localizedPosts = (englishPath ? unpairedPostsByGuide.get(englishPath) ?? [] : []).flatMap((id) => {
     const post = repository.getPublishedVersion(id, locale);
-    return post?.entity.type === "blog" && !englishBlogPath(post.entity) &&
+    return post?.entity.type === "blog" && !blogMap.has(englishBlogPath(post.entity) ?? "") &&
       isSitemapContentEligible(post, repository) ? [asLink(post)] : [];
   });
-  const guideSlugs = unpairedSlugs ?? [
+  const guideSlugs = supplementalGuideSlugs ?? [
     ...(row?.related_guide_slugs ?? []),
     ...(locale === "ar" ? row?.arabic_related_guide_slugs ?? [] : [])
   ];

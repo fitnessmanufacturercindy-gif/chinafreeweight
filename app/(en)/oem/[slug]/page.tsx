@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
+import { inlineFormat } from "../../../resources/inline-markdown";
 import { siteUrl } from "../../../site";
 
 type PageProps = { params: Promise<{ slug: string }> };
@@ -74,7 +75,7 @@ function stripBackendSections(body: string) {
 }
 
 function splitRelatedPages(body: string) {
-  const match = body.match(/^##\s+Related Pages\s*$\n([\s\S]*?)$/im);
+  const match = body.match(/^##[ \t]+Related Pages[ \t]*\n([\s\S]*)/im);
   const links = match?.[1]
     ?.split(/\r?\n/)
     .map((line) => line.trim().replace(/^-\s+/, ""))
@@ -139,7 +140,8 @@ function parseTable(lines: string[], start: number) {
   };
 }
 
-function renderMarkdown(body: string) {
+function renderMarkdown(body: string, publicPath: string) {
+  const format = (text: string) => inlineFormat(text, publicPath);
   const { body: contentBody, links } = splitRelatedPages(stripBackendSections(body));
   const lines = contentBody.split("\n");
   const elements: ReactNode[] = [];
@@ -150,12 +152,12 @@ function renderMarkdown(body: string) {
         <div className="article-table-wrap" key={`table-${index}`}>
           <table>
             <thead>
-              <tr>{table.headers.map((header) => <th key={header}>{header}</th>)}</tr>
+              <tr>{table.headers.map((header) => <th key={header}>{format(header)}</th>)}</tr>
             </thead>
             <tbody>
               {table.bodyRows.map((row, rowIndex) => (
                 <tr key={`${index}-${rowIndex}`}>
-                  {row.map((cell, cellIndex) => <td key={`${index}-${rowIndex}-${cellIndex}`}>{cell}</td>)}
+                  {row.map((cell, cellIndex) => <td key={`${index}-${rowIndex}-${cellIndex}`}>{format(cell)}</td>)}
                 </tr>
               ))}
             </tbody>
@@ -167,7 +169,7 @@ function renderMarkdown(body: string) {
     }
     const line = lines[index];
     const text = line.trim();
-    if (!text) continue;
+    if (!text || text === "---") continue;
     if (text.startsWith("## ") && hiddenHeadingLabels.has(text.slice(3))) continue;
     const image = text.match(/^!\[(.*?)\]\((.*?)\)$/);
     if (image) {
@@ -179,22 +181,32 @@ function renderMarkdown(body: string) {
       continue;
     }
     if (text.startsWith("*") && text.endsWith("*") && !text.startsWith("**")) {
-      elements.push(<figcaption key={index}>{text.slice(1, -1)}</figcaption>);
+      elements.push(lines[index - 1]?.trim().startsWith("![")
+        ? <figcaption key={index}>{text.slice(1, -1)}</figcaption>
+        : <p key={index}>{format(text)}</p>);
       continue;
     }
-    if (text.startsWith("# ")) elements.push(<h1 key={index}>{text.slice(2)}</h1>);
-    else if (text.startsWith("## ")) elements.push(<h2 key={index}>{text.slice(3)}</h2>);
-    else if (text.startsWith("### ")) elements.push(<h3 key={index}>{text.slice(4)}</h3>);
-    else if (text.startsWith("- ")) elements.push(<li key={index}>{text.slice(2)}</li>);
-    else elements.push(<p key={index}>{text}</p>);
+    if (text.startsWith("# ")) elements.push(<h1 key={index}>{format(text.slice(2))}</h1>);
+    else if (text.startsWith("## ")) elements.push(<h2 key={index}>{format(text.slice(3))}</h2>);
+    else if (text.startsWith("### ")) elements.push(<h3 key={index}>{format(text.slice(4))}</h3>);
+    else if (text.startsWith("- ")) {
+      const start = index;
+      const items = [text.slice(2)];
+      while (lines[index + 1]?.trim().startsWith("- ")) {
+        index += 1;
+        items.push(lines[index].trim().slice(2));
+      }
+      elements.push(<ul key={start}>{items.map((item) => <li key={item}>{format(item)}</li>)}</ul>);
+    } else elements.push(<p key={index}>{format(text)}</p>);
   }
   if (links.length) {
+    const labels = new Map(Array.from(contentBody.matchAll(/\[([^\]]+)\]\((\/[^)]+)\)/g), ([, label, href]) => [href, label]));
     elements.push(
       <section className="article-related-links" key="related-pages">
         <h2>Related Pages</h2>
         <ul>
           {links.map((link) => (
-            <li key={link}><a href={link}>{link}</a></li>
+            <li key={link}><a href={link}>{labels.get(link) ?? link.split("/").at(-1)?.replaceAll("-", " ")}</a></li>
           ))}
         </ul>
       </section>
@@ -224,7 +236,7 @@ function faqItems(body: string) {
   let currentQuestion = "";
   let currentAnswer: string[] = [];
   const flush = () => {
-    const answer = currentAnswer.join(" ").replace(/\s+/g, " ").trim();
+    const answer = currentAnswer.join(" ").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
     if (currentQuestion && answer) items.push({ question: currentQuestion, answer });
     currentQuestion = "";
     currentAnswer = [];
@@ -292,7 +304,7 @@ export default async function LandingPage({ params }: PageProps) {
       <article className="article-shell">
         <a className="back-link" href="/factory">Back to factory</a>
         <div className="article-kicker">{page.data.primary_keyword || "oem"}</div>
-        <div className="article-content">{renderMarkdown(page.body)}</div>
+        <div className="article-content">{renderMarkdown(page.body, `/oem/${slug}`)}</div>
         <a className="article-inline-cta" href="/contact">Request OEM quotation</a>
       </article>
     </main>

@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { readFrontmatter } from "../../lib/content/read-frontmatter";
 import { isRetiredRacksBenchesEntity, isRetiredRacksBenchesId } from "../../lib/content/retired-racks-benches";
 import type { ContentEntity, ContentManifest } from "../../lib/content/types";
 import { ptBrPilotManifest } from "./pt-br-pilot";
@@ -246,6 +249,45 @@ const freeWeightIncotermsManifest = withFreeWeightIncotermsGuide(bumperPlateHubC
 const freeWeightPaymentTermsManifest = withFreeWeightPaymentTermsGuide(freeWeightIncotermsManifest);
 const freeWeightLotTraceabilityManifest = withFreeWeightLotTraceabilityGuide(freeWeightPaymentTermsManifest);
 
+function withEnglishOlympicGuide(manifest: ContentManifest): ContentManifest {
+  const slug = "olympic-vs-standard-weight-plates";
+  const { data, content } = readFrontmatter(
+    readFileSync(join(process.cwd(), "content", "resources", `${slug}.md`), "utf8")
+  );
+  return {
+    ...manifest,
+    entities: manifest.entities.map((entity) => entity.id === "olympic-vs-standard-guide" ? {
+      ...entity,
+      defaultLocale: "en",
+      versions: {
+        ...entity.versions,
+        en: {
+          locale: "en",
+          slug,
+          publicPath: `/resources/${slug}`,
+          title: data.seo_title,
+          description: data.meta_description,
+          h1: content.match(/^# (.+)$/m)![1],
+          translationStatus: "published",
+          reviewStatus: "approved",
+          publishStatus: "published",
+          // The English resource route reads the markdown directly.
+          body: [],
+          faq: [],
+          images: [],
+          internalLinks: [],
+          schemaData: {},
+          canonicalData: { mode: "self" },
+          hreflangData: { include: true },
+          publishedAt: data.published_at,
+          updatedAt: data.updated_at,
+          version: 1
+        }
+      }
+    } : entity)
+  };
+}
+
 export const multilingualManifest: ContentManifest = withArabicBlogIndex(
-  withArabicHomepage(withoutRetiredRacksBenches(freeWeightLotTraceabilityManifest))
+  withArabicHomepage(withoutRetiredRacksBenches(withEnglishOlympicGuide(freeWeightLotTraceabilityManifest)))
 );
