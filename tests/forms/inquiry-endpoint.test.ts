@@ -40,7 +40,15 @@ for (const success of [true, "true"]) {
 
 test("rejects a FormSubmit failure message", async () => {
   const result = await submitInquiry(new FormData(), async () => Response.json({ success: "false", message: "Rejected" }));
-  assert.deepEqual(result, { ok: false, reason: "Rejected" });
+  assert.deepEqual(result, { ok: false, reason: "Rejected", kind: "error" });
+});
+
+test("reports the activation reason for boolean and string failure responses", async () => {
+  const message = "This form needs Activation. We've sent you an email containing an 'Activate Form' link.";
+  for (const success of [false, "false"]) {
+    const result = await submitInquiry(new FormData(), async () => Response.json({ success, message }));
+    assert.deepEqual(result, { ok: false, reason: message, kind: "activation" });
+  }
 });
 
 test("rejects HTTP 500 and invalid JSON", async () => {
@@ -52,7 +60,7 @@ test("rejects HTTP 500 and invalid JSON", async () => {
 
 test("reports a thrown fetch error", async () => {
   const result = await submitInquiry(new FormData(), async () => { throw new Error("Offline"); });
-  assert.deepEqual(result, { ok: false, reason: "Offline" });
+  assert.deepEqual(result, { ok: false, reason: "Offline", kind: "error" });
 });
 
 test("silently accepts honeypot submissions without calling fetch", async (t) => {

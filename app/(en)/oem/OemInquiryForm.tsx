@@ -56,7 +56,7 @@ const phonePattern = /^\+?[0-9\s().-]{7,24}$/;
 export default function OemInquiryForm() {
   const [values, setValues] = useState<FormValues>(initialValues);
   const [errors, setErrors] = useState<FormErrors>({});
-  const { status, clearStatus, handleInquirySubmit } = useInquirySubmit();
+  const { status, activationReason, clearStatus, handleInquirySubmit } = useInquirySubmit();
   const [showValidationError, setShowValidationError] = useState(false);
 
   function updateField(name: keyof FormValues, value: string | string[]) {
@@ -120,7 +120,7 @@ export default function OemInquiryForm() {
       <input type="hidden" name="source" value="ChinaFreeWeight OEM and Private Label page" />
       <input type="hidden" name="customization_needs" value={values.customization.join(", ")} />
       <LeadAttributionFields language="en" />
-      <input type="text" name="_honey" className={styles.honeypot} tabIndex={-1} autoComplete="off" />
+      <input type="text" name="_honey" aria-hidden="true" className={styles.honeypot} tabIndex={-1} autoComplete="off" />
 
       <div className={styles.formGrid}>
         <label>Name <span>*</span><input name="name" value={values.name} onChange={(e) => updateField("name", e.target.value)} aria-invalid={Boolean(errors.name)} autoComplete="name" required />{errors.name && <small>{errors.name}</small>}</label>
@@ -140,7 +140,7 @@ export default function OemInquiryForm() {
       </fieldset>
 
       <label className={styles.messageField}>Project Details<textarea name="message" value={values.message} onChange={(e) => updateField("message", e.target.value)} placeholder="Tell us the products, weight range, branding, packaging, destination market and any reference files you have." rows={6} /></label>
-      <label className={styles.honeypot} aria-hidden="true">Website<input name="website" value={values.website} onChange={(e) => updateField("website", e.target.value)} tabIndex={-1} autoComplete="off" /></label>
+      <label className={styles.honeypot} aria-hidden="true" tabIndex={-1}>Website<input name="website" aria-hidden="true" value={values.website} onChange={(e) => updateField("website", e.target.value)} tabIndex={-1} autoComplete="off" /></label>
 
       <button className={styles.submitButton} type="submit" disabled={status === "submitting"}>{status === "submitting" ? inquiryCopy.en.sending : "Send My OEM Requirements"}<Send size={18} /></button>
       <p className={styles.privacy}>Your project information is used only to review and respond to this inquiry.</p>
@@ -149,13 +149,12 @@ export default function OemInquiryForm() {
           Please complete the required project fields before submitting.
         </div>
       )}
-      {(status === "success" || status === "error") && (
-        <InquiryStatus
-          status={status}
-          className={`${styles.formStatus} ${status === "success" ? styles.success : styles.error}`}
-          success="Your OEM requirements were sent successfully. Our team will review the project details and contact you."
-        />
-      )}
+      <InquiryStatus
+        status={status}
+        activationReason={activationReason}
+        className={`${styles.formStatus} ${status === "success" ? styles.success : styles.error}`}
+        success="Your OEM requirements were sent successfully. Our team will review the project details and contact you."
+      />
     </form>
   );
 }
