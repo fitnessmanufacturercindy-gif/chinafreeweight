@@ -53,7 +53,17 @@ const customizationOptions = [
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const phonePattern = /^\+?[0-9\s().-]{7,24}$/;
 
-export default function OemInquiryForm() {
+type OemInquiryFormProps = {
+  productInterest?: string;
+  source?: string;
+  nextUrl?: string;
+};
+
+export default function OemInquiryForm({
+  productInterest,
+  source = "ChinaFreeWeight OEM and Private Label page",
+  nextUrl = "https://www.chinafreeweight.com/oem?inquiry=sent#oem-rfq"
+}: OemInquiryFormProps) {
   const [values, setValues] = useState<FormValues>(initialValues);
   const [errors, setErrors] = useState<FormErrors>({});
   const { status, activationReason, clearStatus, handleInquirySubmit } = useInquirySubmit();
@@ -113,11 +123,12 @@ export default function OemInquiryForm() {
       aria-label="OEM project inquiry form"
       noValidate
     >
-      <input type="hidden" name="_subject" value="New OEM Project Inquiry from ChinaFreeWeight" />
+      <input type="hidden" name="_subject" value={`New OEM Project Inquiry${productInterest ? ` (${productInterest})` : ""} from ChinaFreeWeight`} />
       <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
       <input type="hidden" name="_captcha" value={INQUIRY_FORM_CAPTCHA} />
-      <input type="hidden" name="_next" value="https://www.chinafreeweight.com/oem?inquiry=sent#oem-rfq" />
-      <input type="hidden" name="source" value="ChinaFreeWeight OEM and Private Label page" />
+      <input type="hidden" name="_next" value={nextUrl} />
+      <input type="hidden" name="source" value={source} />
+      {productInterest && <input type="hidden" name="product_interest" value={productInterest} />}
       <input type="hidden" name="customization_needs" value={values.customization.join(", ")} />
       <LeadAttributionFields language="en" />
       <input type="text" name="_honey" aria-hidden="true" className={styles.honeypot} tabIndex={-1} autoComplete="off" />

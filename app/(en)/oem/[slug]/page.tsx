@@ -6,9 +6,16 @@ import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { inlineFormat } from "../../../resources/inline-markdown";
 import { siteUrl } from "../../../site";
+import OemInquiryForm from "../OemInquiryForm";
+import styles from "../OemPage.module.css";
 
 type PageProps = { params: Promise<{ slug: string }> };
 const contentDir = path.join(process.cwd(), "content", "oem");
+const productInterests = new Map([
+  ["custom-bumper-plates", "Bumper plates"],
+  ["custom-weight-plates", "Weight plates"],
+  ["custom-kettlebells", "Kettlebells"]
+]);
 const removeSectionHeadings = [
   "Image Plan",
   "Missing Evidence",
@@ -305,6 +312,17 @@ export default async function LandingPage({ params }: PageProps) {
         <a className="back-link" href="/factory">Back to factory</a>
         <div className="article-kicker">{page.data.primary_keyword || "oem"}</div>
         <div className="article-content">{renderMarkdown(page.body, `/oem/${slug}`)}</div>
+        <section className={`${styles.page} ${styles.section} ${styles.formSection}`} id="oem-rfq" aria-labelledby="rfq-title">
+          <div className={styles.formIntro}>
+            <h2 id="rfq-title">Start Your OEM Project</h2>
+            <p>Send the core purchasing information first. Our team will review the product, customization and order plan before discussing the next step.</p>
+          </div>
+          <OemInquiryForm
+            productInterest={productInterests.get(slug)}
+            source={`ChinaFreeWeight OEM landing page: /oem/${slug}`}
+            nextUrl={`https://www.chinafreeweight.com/oem/${slug}?inquiry=sent#oem-rfq`}
+          />
+        </section>
         <a className="article-inline-cta" href="/contact">Request OEM quotation</a>
       </article>
     </main>
