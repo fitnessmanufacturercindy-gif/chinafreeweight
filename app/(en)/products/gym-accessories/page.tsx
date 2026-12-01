@@ -1,3 +1,4 @@
+import TrustStrip from "../../../components/TrustStrip";
 ﻿import { siteUrl as canonicalSiteUrl } from "../../../site";
 import WhatsAppButton from "../../../components/WhatsAppButton";
 import { catalogWhatsAppMessage } from "../../../../lib/whatsapp";
@@ -122,6 +123,7 @@ export default function GymAccessoriesPage() {
           <img src="/assets/products/gym-accessories/handles/aluminum-gym-handles.webp" alt="Aluminum gym handles for fitness accessories supply" loading="lazy" decoding="async" />
         </div>
       </section>
+      <TrustStrip />
 
       <section className="product-trust-strip" aria-label="Gym accessories supply advantages">
         <article>

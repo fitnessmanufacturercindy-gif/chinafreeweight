@@ -1,8 +1,10 @@
+import WhatsAppButton from "./WhatsAppButton";
 import Link from "next/link";
 
 export default function NotFound() {
   return (
     <main className="section" lang="en" dir="ltr">
+      <WhatsAppButton />
       <div className="section-heading">
         <p>PowerBaseFit</p>
         <h1>Page not found</h1>

@@ -1,5 +1,4 @@
 import { GA_PRODUCTION_HOST, getGaMeasurementId } from "../../lib/analytics/ga";
-import WhatsAppButton from "./WhatsAppButton";
 import { localBusinessJsonLd, organizationJsonLd, websiteJsonLd } from "../site";
 
 type RootDocumentProps = {
@@ -9,8 +8,6 @@ type RootDocumentProps = {
   lang: string;
   direction: "ltr" | "rtl";
   preloadEnglishHero?: boolean;
-  whatsAppLabel?: string;
-  whatsAppMessage?: string;
   schemaLocale?: "pt" | "pt-BR" | "es" | "de" | "fr" | "vi" | "sv" | "it" | "ko" | "id" | "pl" | "nl";
 };
 
@@ -21,8 +18,6 @@ export default function RootDocument({
   lang,
   direction,
   preloadEnglishHero = false,
-  whatsAppLabel,
-  whatsAppMessage,
   schemaLocale
 }: RootDocumentProps) {
   const analyticsScript = `
@@ -61,7 +56,10 @@ export default function RootDocument({
         }
         const productName = document.querySelector("[data-whatsapp-catalog]")?.getAttribute("data-product-name");
         const productParameters = productName ? { product_name: productName } : {};
-        if (href.startsWith("https://wa.me/") || href.includes("whatsapp")) {
+        const quoteProduct = link?.getAttribute("data-product-quote");
+        if (quoteProduct) {
+          track("get_quote_click", { event_category: "lead", event_label: label, product_name: quoteProduct });
+        } else if (href.startsWith("https://wa.me/") || href.includes("whatsapp")) {
           track("whatsapp_click", { event_category: "lead", event_label: label || "WhatsApp", link_url: href, ...productParameters });
         } else if (href.startsWith("mailto:")) {
           track("email_click", { event_category: "lead", event_label: label || href.replace("mailto:", ""), link_url: href });
@@ -70,9 +68,6 @@ export default function RootDocument({
         }
         if (normalized.includes("catalog") || normalized.includes("download") || href.toLowerCase().endsWith(".pdf")) {
           track("download_catalog", { event_category: "content", event_label: label || "Catalog", link_url: href });
-        }
-        if ((window.location.pathname.startsWith("/products/") && href === "/contact") || link?.hasAttribute("data-product-inquiry")) {
-          track("product_inquiry", { event_category: "lead", event_label: label || "Product Inquiry", product_path: window.location.pathname, ...productParameters });
         }
       }, { passive: true });
       if (measurementId) {
@@ -196,7 +191,6 @@ export default function RootDocument({
         {header}
         {children}
         {footer}
-        <WhatsAppButton label={whatsAppLabel} message={whatsAppMessage} />
         <script dangerouslySetInnerHTML={{ __html: analyticsScript }} />
       </body>
     </html>

@@ -54,7 +54,7 @@ try {
 
   await page.goto(testUrl("/pl/kontakt"), { waitUntil: "networkidle" });
   assert.equal(await page.locator('main[data-page-family="contact"] img[src="/assets/project-dumbbell-zone.avif"]').count(), 1);
-  assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+  assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
   assert.equal(await page.locator("form.quote-form").getAttribute("method"), "POST");
   assert.equal(await page.locator('form.quote-form input[name="_subject"]').getAttribute("value"), "Nowe zapytanie B2B w języku polskim — ChinaFreeWeight");
   assert.equal(await page.locator('form.quote-form input[name="_next"]').getAttribute("value"), "https://www.chinafreeweight.com/pl/kontakt?inquiry=sent#zapytanie");

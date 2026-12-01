@@ -62,6 +62,12 @@ export default function AnalyticsEvents() {
       const productParameters: Record<string, string> = productName ? { product_name: productName } : {};
       const normalized = `${label} ${href}`.toLowerCase();
 
+      const quoteProduct = link?.getAttribute("data-product-quote");
+      if (quoteProduct) {
+        trackEvent("get_quote_click", { event_category: "lead", event_label: label, product_name: quoteProduct });
+        return;
+      }
+
       if (href.startsWith("https://wa.me/") || href.includes("whatsapp")) {
         trackEvent("whatsapp_click", {
           event_category: "lead",
@@ -103,15 +109,6 @@ export default function AnalyticsEvents() {
           event_category: "content",
           event_label: label || "Catalog",
           link_url: href
-        });
-      }
-
-      if ((window.location.pathname.startsWith("/products/") && href === "/contact") || link?.hasAttribute("data-product-inquiry")) {
-        trackEvent("product_inquiry", {
-          event_category: "lead",
-          event_label: label || "Product Inquiry",
-          product_path: window.location.pathname,
-          ...productParameters
         });
       }
     }

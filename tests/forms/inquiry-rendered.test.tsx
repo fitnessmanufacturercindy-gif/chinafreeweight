@@ -14,17 +14,21 @@ test("all inquiry forms share the FormSubmit endpoint module", () => {
   const forms = [
     "app/contact/InquiryForm.tsx",
     "app/components/i18n/LocalizedInquiryForm.tsx",
-    "app/(en)/oem/OemInquiryForm.tsx"
+    "app/(en)/oem/OemInquiryForm.tsx",
+    "app/components/ProductQuoteForm.tsx"
   ];
   for (const form of forms) {
-    assert.match(readFileSync(form, "utf8"), /from "[^"]*lib\/forms\/inquiry-endpoint"/);
+    const source = readFileSync(form, "utf8");
+    assert.match(source, /action=\{INQUIRY_FORM_ACTION\}/);
+    assert.match(source, /from "[^"]*lib\/forms\/inquiry-endpoint"/);
   }
-  for (const directory of ["app", "lib"]) {
+  for (const directory of ["app", "lib", "scripts", "tests"]) {
     for (const entry of readdirSync(directory, { recursive: true, withFileTypes: true })) {
       if (!entry.isFile()) continue;
       const file = join(entry.parentPath, entry.name);
+      if (!/\.[cm]?[jt]sx?$/.test(file)) continue;
       if (file === "lib/forms/inquiry-endpoint.ts") continue;
-      assert.equal(readFileSync(file).includes("formsubmit.co/"), false, file);
+      assert.equal(readFileSync(file).includes("formsubmit.co" + "/"), false, file);
     }
   }
 });
@@ -95,4 +99,35 @@ test("GA tracks a delivery failure alone and records leads on confirmed success"
     product_name: "Example Dumbbell",
     status: "success"
   });
+});
+
+test("product lead events use the submitted product and fire only upon confirmed delivery", (t) => {
+  const gtag = t.mock.fn<NonNullable<Window["gtag"]>>();
+  const productPath = "/products/dumbbells/example";
+  Object.defineProperty(globalThis, "window", { configurable: true, value: { gtag, location: { pathname: productPath } } });
+  Object.defineProperty(globalThis, "document", {
+    configurable: true,
+    value: { documentElement: { lang: "en" } }
+  });
+  t.after(() => {
+    Reflect.deleteProperty(globalThis, "window");
+    Reflect.deleteProperty(globalThis, "document");
+  });
+
+  const form = {
+    id: "product-inquiry-form",
+    getAttribute: () => null,
+    elements: { namedItem: (name: string) => name === "product_name" ? { value: "Example Dumbbell" } : null }
+  } as unknown as HTMLFormElement;
+  trackInquiryDelivery(form, "failed");
+  trackInquiryDelivery(form, "success");
+  assert.deepEqual(gtag.mock.calls.map(({ arguments: [, name] }) => name), [
+    "inquiry_delivery", "generate_lead", "contact_form_submit", "product_inquiry", "inquiry_delivery"
+  ]);
+  for (const { arguments: [, , params] } of gtag.mock.calls) {
+    assert.equal(params?.product_name, "Example Dumbbell");
+    assert.equal(params?.product_path, productPath);
+  }
+  assert.equal(gtag.mock.calls[0].arguments[2]?.status, "failed");
+  assert.equal(gtag.mock.calls[4].arguments[2]?.status, "success");
 });

@@ -139,6 +139,7 @@ export const dumbbellProducts: DumbbellProduct[] = [
   },
   {
     slug: "textured-rubber-hex-dumbbell",
+    updatedAt: "2026-10-25",
     name: "Textured Rubber Hex Dumbbell",
     range: "7.5 kg sample shown; custom KG/LB range by quotation",
     type: "Rubber-coated hex head",

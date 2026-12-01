@@ -1,3 +1,4 @@
+import WhatsAppButton from "../components/WhatsAppButton";
 import Image from "next/image";
 import type { Metadata } from "next";
 import "../homepage.css";
@@ -183,6 +184,7 @@ const homepageJsonLd = {
 export default function Home() {
   return (
     <main className="home-v3">
+      <WhatsAppButton />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageJsonLd) }} />
       <section className="home-v3-hero" aria-labelledby="home-v3-title">
         <div className="home-v3-hero-copy">

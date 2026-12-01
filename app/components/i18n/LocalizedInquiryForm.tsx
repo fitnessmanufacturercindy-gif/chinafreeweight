@@ -2,7 +2,7 @@ import { INQUIRY_FORM_ACTION, INQUIRY_FORM_METHOD, INQUIRY_FORM_TEMPLATE, INQUIR
 import LocalizedInquirySubmit from "../forms/LocalizedInquirySubmit";
 import LeadAttributionFields from "../LeadAttributionFields";
 
-const copy = {
+export const localizedInquiryCopy = {
   "pt-BR": {
     subject: "Nova solicitação em português — ChinaFreeWeight",
     next: "https://www.chinafreeweight.com/pt/contato?inquiry=sent#consulta",
@@ -198,10 +198,10 @@ const copy = {
 } as const;
 
 export default function LocalizedInquiryForm({ locale, directContact = false }: {
-  locale: keyof typeof copy;
+  locale: keyof typeof localizedInquiryCopy;
   directContact?: boolean;
 }) {
-  const text = copy[locale];
+  const text = localizedInquiryCopy[locale];
   return (
     <LocalizedInquirySubmit
       action={INQUIRY_FORM_ACTION}

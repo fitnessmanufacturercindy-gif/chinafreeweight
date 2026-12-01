@@ -1,4 +1,6 @@
-﻿import { siteUrl as canonicalSiteUrl } from "../../../../site";
+import ProductQuoteForm, { ProductQuoteLink } from "../../../../components/ProductQuoteForm";
+import TrustStrip from "../../../../components/TrustStrip";
+import { siteUrl as canonicalSiteUrl } from "../../../../site";
 import WhatsAppButton from "../../../../components/WhatsAppButton";
 import { catalogWhatsAppMessage } from "../../../../../lib/whatsapp";
 import type { Metadata } from "next";
@@ -59,7 +61,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
   }
 
   const relatedProducts = nextSiblingProducts(gymAccessoryProducts, product.slug, (item) => item.slug);
-  const siteUrl = "https://www.chinafreeweight.com";
+  const siteUrl = canonicalSiteUrl;
   const productUrl = `${siteUrl}/products/gym-accessories/${product.slug}`;
   const faqs = product.faqs?.length ? product.faqs : [
     {
@@ -124,7 +126,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
   };
 
   return <>
-    <WhatsAppButton catalog message={catalogWhatsAppMessage(product.name, `${canonicalSiteUrl}/products/gym-accessories/${product.slug}`)} productName={product.name} />
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(product.name, productUrl)} productName={product.name} />
     <main className="product-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
@@ -159,9 +161,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
             <strong>Global B2B Supply</strong>
           </div>
           <div className="hero-actions">
-            <a className="primary-button" href="/contact">
-              Request Quote <ArrowRight size={19} />
-            </a>
+            <ProductQuoteLink name={product.name} showLeadTime />
             <a className="secondary-button" href="/products/gym-accessories">
               View Accessories Hub
             </a>
@@ -179,8 +179,11 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
           />
         </div>
       </section>
+      <TrustStrip />
 
       <ProductSpecifications specs={product.specs} />
+      <div className="products-section product-quote-actions"><ProductQuoteLink name={product.name} /></div>
+      <ProductQuoteForm name={product.name} canonical={productUrl} />
       <ProductGallery product={product} />
       <ProductQuickAnswer product={product} />
 
@@ -353,9 +356,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
           destination market. Our team will reply with factory pricing and OEM
           options.
         </p>
-        <a className="primary-button" href="/contact">
-          Contact PBF <ArrowRight size={18} />
-        </a>
+        <ProductQuoteLink name={product.name} />
       </section>
     </main>
   </>;

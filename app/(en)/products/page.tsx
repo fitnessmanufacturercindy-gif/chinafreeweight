@@ -1,3 +1,4 @@
+import TrustStrip from "../../components/TrustStrip";
 import WhatsAppButton from "../../components/WhatsAppButton";
 import { catalogWhatsAppMessage } from "../../../lib/whatsapp";
 import type { Metadata } from "next";
@@ -211,6 +212,7 @@ export default function ProductsPage() {
           </article>
         </div>
       </section>
+      <TrustStrip />
 
       <section className="product-trust-strip" aria-label="Product sourcing advantages">
         <article>

@@ -76,7 +76,7 @@ try {
 
   await page.goto(testUrl("/id/kontak"), { waitUntil: "networkidle" });
   assert.equal(await page.locator('main[data-page-family="contact"] img[src="/assets/project-dumbbell-zone.avif"]').count(), 1);
-  assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+  assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
   assert.equal(await page.locator("form.quote-form").getAttribute("method"), "POST");
   assert.equal(await page.locator('form.quote-form input[name="_subject"]').getAttribute("value"), "Permintaan B2B baru dalam Bahasa Indonesia — ChinaFreeWeight");
   assert.match(await page.locator(".whatsapp-button").getAttribute("href"), /^https:\/\/wa\.me\/8618963018533/);

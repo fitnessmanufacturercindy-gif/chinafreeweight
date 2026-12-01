@@ -1,5 +1,3 @@
 import "../../globals.css";
 
-export default function ProjectsLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return children;
-}
+export { default } from "../../components/GenericWhatsAppLayout";

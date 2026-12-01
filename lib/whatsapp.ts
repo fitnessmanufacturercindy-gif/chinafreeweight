@@ -1,7 +1,7 @@
 import type { InternalLocale } from "../i18n/locale-registry";
 
 export const localizedWhatsAppMessages: Partial<Record<InternalLocale, string>> = {
-  "ar": "مرحباً، أود الحصول على معلومات المنتجات وعرض سعر للشركات من PowerBaseFit.",
+  ar: "مرحبًا، أود الحصول على معلومات عن معدات PowerBaseFit وعرض سعر للشراء التجاري.",
   "nl": "Goedendag, ik ontvang graag productinformatie en een B2B-offerte van PowerBaseFit voor de Nederlandse markt.",
   "pl": "Dzień dobry, proszę o informacje produktowe i ofertę B2B na sprzęt fitness PowerBaseFit dla rynku polskiego.",
   "id": "Halo, saya ingin meminta informasi produk dan penawaran B2B peralatan gym PowerBaseFit untuk pasar Indonesia.",
@@ -23,7 +23,7 @@ const englishWhatsAppFieldPrompts = {
 };
 
 export const localizedWhatsAppFieldPrompts: Partial<Record<InternalLocale, { page: string; quantity: string; country: string; branding: string }>> = {
-  ar: { page: "الصفحة", quantity: "الكمية المطلوبة", country: "بلد الوجهة", branding: "متطلبات الشعار أو التعبئة" },
+  ar: { page: "الصفحة", quantity: "الكمية التقريبية", country: "بلد الوجهة", branding: "متطلبات الشعار أو التغليف" },
   nl: { page: "Pagina", quantity: "Geschatte hoeveelheid", country: "Land van bestemming", branding: "Wensen voor logo of verpakking" },
   pl: { page: "Strona", quantity: "Szacowana ilość", country: "Kraj dostawy", branding: "Wymagania dotyczące logo lub opakowania" },
   id: { page: "Halaman", quantity: "Perkiraan jumlah", country: "Negara tujuan", branding: "Ketentuan logo atau kemasan" },
@@ -48,6 +48,7 @@ export function catalogWhatsAppMessage(name: string, canonical: string, locale: 
 }
 
 export const localizedWhatsAppLabels: Partial<Record<InternalLocale, string>> = {
+  ar: "تواصل مع PowerBaseFit عبر واتساب",
   "nl": "Neem via WhatsApp contact op met PowerBaseFit",
   "pl": "Skontaktuj się z PowerBaseFit przez WhatsApp",
   "id": "Hubungi PowerBaseFit melalui WhatsApp",

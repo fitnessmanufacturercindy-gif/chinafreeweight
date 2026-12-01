@@ -1,5 +1,5 @@
 import WhatsAppButton from "../../components/WhatsAppButton";
-import { catalogWhatsAppMessage, localizedWhatsAppLabels } from "../../../lib/whatsapp";
+import { catalogWhatsAppMessage, localizedWhatsAppLabels, localizedWhatsAppMessages } from "../../../lib/whatsapp";
 import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -59,14 +59,14 @@ export default async function LocalizedPage({ params }: LocalizedPageProps) {
 
   return (
     <>
-      {isCatalog ? (
-        <WhatsAppButton
-          catalog
-          label={localizedWhatsAppLabels[version.locale]}
-          message={catalogWhatsAppMessage(version.h1, sitemapPageUrl(version.publicPath, siteUrl), version.locale)}
-          productName={isProduct ? version.h1 : undefined}
-        />
-      ) : null}
+      <WhatsAppButton
+        catalog={isCatalog}
+        label={localizedWhatsAppLabels[version.locale]}
+        message={isCatalog
+          ? catalogWhatsAppMessage(version.h1, sitemapPageUrl(version.publicPath, siteUrl), version.locale)
+          : localizedWhatsAppMessages[version.locale]}
+        productName={isProduct ? version.h1 : undefined}
+      />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {content.version.locale === "id" || content.version.locale === "pl" || content.version.locale === "nl" ? <IndonesianMirrorPage content={content} /> : <LocalizedPageTemplate content={content} />}
     </>

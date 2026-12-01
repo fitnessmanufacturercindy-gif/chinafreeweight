@@ -10,6 +10,7 @@ export type ProductSpecs = {
 export type ProductGalleryImage = string | { src: string; caption?: string };
 
 export type ProductExtras = {
+  updatedAt?: string;
   specs?: ProductSpecs;
   differentiators?: string[];
   compareWith?: Array<{ slug: string; difference: string }>;

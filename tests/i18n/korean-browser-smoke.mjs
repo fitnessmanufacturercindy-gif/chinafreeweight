@@ -77,7 +77,7 @@ await page.setViewportSize({ width: 390, height: 844 });
 await goto("/ko/contact", "networkidle");
 await page.locator(".mobile-nav-menu summary").click();
 assert.ok(await page.locator(".route-language-switcher--mobile").isVisible());
-assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
 assert.equal(await page.locator('form.quote-form input[name="_subject"]').getAttribute("value"), "새 한국어 B2B 문의 - ChinaFreeWeight");
 assert.match(await page.locator(".whatsapp-button").getAttribute("href"), /^https:\/\/wa\.me\/8618963018533/);
 

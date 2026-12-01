@@ -1,3 +1,4 @@
+import TrustStrip from "../../../components/TrustStrip";
 ﻿import { siteUrl } from "../../../site";
 import WhatsAppButton from "../../../components/WhatsAppButton";
 import { catalogWhatsAppMessage } from "../../../../lib/whatsapp";
@@ -77,6 +78,7 @@ export default function WeightPlatesPage() {
           <img src="/assets/products/weight-plates/catalog/rubber-bumper-plate.jpg" alt="Rubber bumper plates for commercial gyms" width={900} height={700} loading="lazy" decoding="async" />
         </div>
       </section>
+      <TrustStrip />
 
       <section className="product-trust-strip" aria-label="Weight plate factory advantages">
         <article>

@@ -1,3 +1,4 @@
+import TrustStrip from "../../../components/TrustStrip";
 ﻿import { siteUrl } from "../../../site";
 import WhatsAppButton from "../../../components/WhatsAppButton";
 import { catalogWhatsAppMessage } from "../../../../lib/whatsapp";
@@ -93,6 +94,7 @@ export default function DumbbellsPage() {
           <img src="/assets/products/dumbbells/catalog-v2/tpu-dumbbell-kg.jpg" alt="TPU dumbbell" width={920} height={680} loading="lazy" decoding="async" />
         </div>
       </section>
+      <TrustStrip />
 
       <section className="product-trust-strip" aria-label="Dumbbell factory advantages">
         <article>

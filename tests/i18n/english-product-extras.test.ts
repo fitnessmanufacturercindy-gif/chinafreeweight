@@ -39,7 +39,7 @@ function fingerprint(markup: string) {
   return createHash("sha256").update(markup.replace(catalogLink, "")).digest("hex");
 }
 
-test("English product pages match the static markup snapshots (PR #50 baseline, re-baselined for the Task 2 related-product rotation)", async () => {
+test("English product pages match the static markup snapshots (including the trust strip and inline quote form)", async () => {
   const snapshots = new Map(Object.entries(baseline));
 
   for (const [page, params] of routes) {
@@ -105,7 +105,7 @@ test("English product routes render supplied extras and omit missing values", as
     }
 
     assert.equal(markup.match(/<table>/gu)?.length, 1);
-    assert.match(markup, /<\/section><section class="products-section"><div class="localized-table-wrap"><table><caption>Specifications<\/caption>/u);
+    assert.match(markup, /<\/section><ul class="trust-strip">[^]*?<\/ul><section class="products-section"><div class="localized-table-wrap"><table><caption>Specifications<\/caption>/u);
     assert.match(markup, /<th scope="row">LB range<\/th><td colSpan="1">fixture value<br\/><small>fixture note<\/small>/u);
     assert.match(markup, /<th scope="col">fixture column A<\/th>/u);
     assert.match(markup, /<th scope="row">fixture packaging label<\/th>/u);
@@ -132,7 +132,7 @@ test("English product routes render supplied extras and omit missing values", as
     }
     assert.doesNotMatch(markup, /<h3>What is the MOQ for|<h3>What is a textured rubber hex dumbbell\?/u);
     if (page === DumbbellPage) {
-      assert.equal(fingerprint(markup), "e772598a960eae0aef5d82e9c391121d3fbb2298dd91db0f5cb2ca3392a9d767");
+      assert.equal(fingerprint(markup), "fa499fe3de7239092f328e6929a963177701fe1bcb69c7d4e55e17673ac50169");
     }
   }
 });

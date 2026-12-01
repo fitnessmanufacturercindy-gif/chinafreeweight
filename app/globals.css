@@ -84,10 +84,6 @@ a {
     filter 180ms ease;
 }
 
-[data-whatsapp-catalog] ~ .whatsapp-button:not([data-whatsapp-catalog]) {
-  display: none;
-}
-
 .whatsapp-button:hover {
   transform: translateY(-2px) scale(1.07);
   filter: saturate(1.08);
@@ -5566,6 +5562,128 @@ body {
     object-fit: contain;
     object-position: center;
   }
+}
+
+.trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 16px auto 24px;
+  padding: 16px 24px;
+  border-block: 1px solid #d8dee4;
+  background: #f4f6f8;
+  color: #29323a;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.trust-strip-count {
+  display: inline-block;
+  position: relative;
+  font-variant-numeric: tabular-nums;
+}
+
+.trust-strip-count > span {
+  display: inline-block;
+}
+
+.trust-strip-count-final {
+  clip-path: inset(50%);
+}
+
+.trust-strip-count-frame {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+}
+
+.product-quote-actions {
+  margin-block: 20px;
+}
+
+.product-quote-cta {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+}
+
+.product-lead-time {
+  line-height: 1.4;
+}
+
+.product-inquiry {
+  display: none;
+  scroll-margin-block-start: 100px;
+  inline-size: min(750px, calc(100% - 32px));
+  margin: 20px auto;
+  padding: clamp(16px, 4vw, 36px);
+  border: 1px solid #d8dee4;
+  border-radius: 12px;
+  background: #fff;
+  color: #17191c;
+}
+
+.product-inquiry:target,
+.product-inquiry:has(.inquiry-status) {
+  display: block;
+}
+
+.product-inquiry .quote-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.product-inquiry .quote-form label {
+  display: block;
+}
+
+.product-inquiry .quote-form :is(input:not([type="hidden"]), textarea) {
+  display: block;
+  inline-size: 100%;
+  margin-block-start: 4px;
+  padding: 10px;
+  border: 1px solid #818b95;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.product-inquiry .quote-form textarea {
+  min-block-size: 100px;
+  resize: vertical;
+}
+
+.product-inquiry .quote-form .spam-field {
+  display: none;
+}
+
+.product-inquiry .quote-form .full {
+  grid-column: 1 / -1;
+}
+
+.product-inquiry .quote-form button {
+  justify-self: start;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: #20262c;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .product-inquiry .quote-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mirror-product-quote {
+  grid-column: 1 / -1;
+}
+
+:is(.product-page .products-section, .localized-content section):has(+ .product-quote-actions) {
+  margin-block-end: 16px;
 }
 
 .inquiry-direct-contact {
