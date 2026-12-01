@@ -86,11 +86,13 @@ test("rendered GA loader configures GA after 3500 ms on www only without trackin
 
   const click = listeners.get("click");
   assert.ok(click);
-  click({ target: new Element({ href: "https://wa.me/8618963018533" }) });
   click({ target: new Element({ href: "/contact" }) });
+  assert.equal(calls.length, 2);
+  click({ target: new Element({ href: "https://wa.me/8618963018533" }) });
+  click({ target: new Element({ href: "#product-inquiry", "data-product-quote": "Example Dumbbell" }) });
   assert.deepEqual(calls.slice(-2).map(([, event, parameters]) => [
     event, (parameters as Record<string, string>).product_name
-  ]), [["whatsapp_click", "Example Dumbbell"], ["product_inquiry", "Example Dumbbell"]]);
+  ]), [["whatsapp_click", "Example Dumbbell"], ["get_quote_click", "Example Dumbbell"]]);
 });
 
 test("rendered GA loader uses the default for blank env and trims the override", () => {

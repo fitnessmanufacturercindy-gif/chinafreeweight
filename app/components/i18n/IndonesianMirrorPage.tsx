@@ -1,3 +1,8 @@
+import ProductQuoteForm, { ProductQuoteLink } from "../ProductQuoteForm";
+import TrustStrip from "../TrustStrip";
+import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
+import { siteUrl } from "../../site";
+import { Fragment, type ReactNode } from "react";
 import { groupedBlogPosts, relatedProductLinks } from "../../../lib/content/internal-links";
 import { BlogRelatedLinks, InternalLinkList, ProjectHomeBreadcrumb, ProjectLinkList, relatedProductHeading } from "./InternalLinkLists";
 import { canLinkToBlogPath } from "../../resources/blog-links";
@@ -148,8 +153,24 @@ function EditorialBlock({ block }: { block: ContentBlock }) {
   );
 }
 
-function EditorialGrid({ version, start = 0, end }: { version: Version; start?: number; end?: number }) {
-  return <div className={styles.editorialGrid}>{version.body.slice(start, end).map((block) => <EditorialBlock key={block.id} block={block} />)}</div>;
+function EditorialGrid({
+  version, start = 0, end, insert
+}: {
+  version: Version;
+  start?: number;
+  end?: number;
+  insert?: { after: number; content: ReactNode };
+}) {
+  return (
+    <div className={styles.editorialGrid}>
+      {version.body.slice(start, end).map((block, index) => (
+        <Fragment key={block.id}>
+          <EditorialBlock block={block} />
+          {insert?.after === start + index ? insert.content : null}
+        </Fragment>
+      ))}
+    </div>
+  );
 }
 
 function FinalCta({ locale, href }: { locale: MirrorLocale; href?: string }) {
@@ -246,17 +267,26 @@ function ProductMirror({ content }: { content: PublishedContent }) {
   const productType = version.schemaData.category;
   const rangeLabel = locale === "nl" ? "Bereik" : locale === "pl" ? "Zakres" : "Berat dan ukuran";
   const productRange = version.schemaData.specifications?.find((item) => item.name === rangeLabel)?.value;
+  const specsIndex = version.body.slice(1, 12).findLastIndex((block) => block.type === "specifications") + 1;
+  const quoteSection = (
+    <div className="mirror-product-quote">
+      <div className="product-quote-actions"><ProductQuoteLink name={version.h1} locale={locale} className={styles.primaryButton} /></div>
+      <ProductQuoteForm name={version.h1} canonical={sitemapPageUrl(version.publicPath, siteUrl)} locale={locale} />
+    </div>
+  );
+  const quoteInsert = { after: specsIndex, content: quoteSection };
   return (
     <main className={`${styles.page} ${styles.productPage}`} data-page-family="product-detail">
       <section className={styles.productHero}>
-        <div className={styles.productCopy}><a href={version.schemaData.breadcrumbs?.at(-2)?.path ?? tr(locale, "/id/produk", "/pl/produkty", "/nl/producten")}>← {tr(locale, "Kembali ke kategori", "Wróć do kategorii", "Terug naar de categorie")}</a><span>{productType}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.specRail}><div><small>{tr(locale, "Rentang", "Zakres", "Bereik")}</small><strong>{productRange ?? tr(locale, "Sesuai konfigurasi", "Według zatwierdzonej konfiguracji", "Volgens goedgekeurde configuratie")}</strong></div><div><small>{tr(locale, "Jenis produk", "Rodzaj produktu", "Producttype")}</small><strong>{productType}</strong></div><div><small>{tr(locale, "Sasaran pembeli", "Odbiorcy", "Doelgroep")}</small><strong>{tr(locale, "Gym, distributor, dan merek OEM", "Siłownie, dystrybutorzy i marki OEM", "Sportscholen, distributeurs en OEM-merken")}</strong></div></div><a className={styles.primaryButton} href={tr(locale, "/id/kontak", "/pl/kontakt", "/nl/contact")} data-product-inquiry="">{tr(locale, "Minta penawaran", "Poproś o wycenę", "Offerte aanvragen")} <ArrowRight size={20} /></a></div>
+        <div className={styles.productCopy}><a href={version.schemaData.breadcrumbs?.at(-2)?.path ?? tr(locale, "/id/produk", "/pl/produkty", "/nl/producten")}>← {tr(locale, "Kembali ke kategori", "Wróć do kategorii", "Terug naar de categorie")}</a><span>{productType}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.specRail}><div><small>{tr(locale, "Rentang", "Zakres", "Bereik")}</small><strong>{productRange ?? tr(locale, "Sesuai konfigurasi", "Według zatwierdzonej konfiguracji", "Volgens goedgekeurde configuratie")}</strong></div><div><small>{tr(locale, "Jenis produk", "Rodzaj produktu", "Producttype")}</small><strong>{productType}</strong></div><div><small>{tr(locale, "Sasaran pembeli", "Odbiorcy", "Doelgroep")}</small><strong>{tr(locale, "Gym, distributor, dan merek OEM", "Siłownie, dystrybutorzy i marki OEM", "Sportscholen, distributeurs en OEM-merken")}</strong></div></div><ProductQuoteLink name={version.h1} locale={locale} className={styles.primaryButton} showLeadTime /></div>
         <div className={styles.productMainImage}><img src={images[0]} alt={version.images[0]?.alt ?? version.h1} /></div>
       </section>
+      <TrustStrip locale={locale} />
       {images.length > 1 ? <section className={styles.gallery}>{images.slice(0, 5).map((image, index) => <img key={image} src={image} alt={`${version.h1} — ${tr(locale, "tampilan", "widok", "beeld")} ${index + 1}`} loading={index ? "lazy" : "eager"} />)}</section> : null}
-      <section className={styles.productOverview}><div className={styles.sectionHeading}><span>{tr(locale, "Ikhtisar produk", "Przegląd produktu", "Productoverzicht")}</span><h2>{tr(locale, `Spesifikasi dan keputusan pembelian ${version.h1}`, `Specyfikacja i decyzje zakupowe — ${version.h1}`, `Specificatie en inkoopbeslissingen — ${version.h1}`)}</h2><p>{textBlock(version.body[0], version.description)}</p></div><EditorialGrid version={version} start={1} end={5} /></section>
+      <section className={styles.productOverview}><div className={styles.sectionHeading}><span>{tr(locale, "Ikhtisar produk", "Przegląd produktu", "Productoverzicht")}</span><h2>{tr(locale, `Spesifikasi dan keputusan pembelian ${version.h1}`, `Specyfikacja i decyzje zakupowe — ${version.h1}`, `Specificatie en inkoopbeslissingen — ${version.h1}`)}</h2><p>{textBlock(version.body[0], version.description)}</p></div><EditorialGrid version={version} start={1} end={5} insert={quoteInsert} />{specsIndex === 0 ? quoteSection : null}</section>
       <section className={styles.darkBand}><div><span>{tr(locale, "Fitur utama", "Najważniejsze punkty", "Belangrijkste punten")}</span><h2>{tr(locale, "Hal yang perlu dikonfirmasi sebelum sampel dan produksi", "Co potwierdzić przed próbką i produkcją", "Wat u vóór monster en productie bevestigt")}</h2></div><ul>{featureItems.map((item) => <li key={item}><CheckCircle2 />{item}</li>)}</ul></section>
       <section className={styles.twoColumn}><div><span>{tr(locale, "Aplikasi", "Zastosowanie", "Toepassing")}</span><h2>{tr(locale, "Penggunaan dan posisi produk", "Sposób użycia i pozycjonowanie produktu", "Gebruik en positionering van het product")}</h2><p>{textBlock(version.body[5], version.description)}</p><ul>{(locale === "nl" ? ["Commerciële sportscholen", "Distributeurs en importeurs", "Private-labelprojecten"] : locale === "pl" ? ["Siłownie komercyjne", "Dystrybutorzy i importerzy", "Projekty marki własnej"] : ["Gym komersial", "Distributor dan importir", "Proyek merek sendiri"]).map((item) => <li key={item}>{item}</li>)}</ul></div><div><span>{tr(locale, "OEM dan merek sendiri", "OEM i marka własna", "OEM en private label")}</span><h2>{tr(locale, "Opsi merek untuk pasar Indonesia", "Opcje marki dla rynku polskiego", "Merkopties voor de Nederlandse markt")}</h2><ul>{oemItems.map((item) => <li key={item}><ShieldCheck />{item}</li>)}</ul></div></section>
-      <section className={styles.infoSection}><EditorialGrid version={version} start={5} end={12} /></section>
+      <section className={styles.infoSection}><EditorialGrid version={version} start={5} end={12} insert={quoteInsert} /></section>
       <div className={styles.infoSection}>
         <InternalLinkList heading={relatedProductHeading(locale)} links={relatedProductLinks(content)} />
       </div>
@@ -290,6 +320,7 @@ function CategoryMirror({ content }: { content: PublishedContent }) {
   return (
     <main className={`${styles.page} ${styles.categoryPage}`} data-page-family="category">
       <section className={styles.categoryHero}><div><span>{tr(locale, "Katalog peralatan gym PowerBaseFit", "Katalog sprzętu fitness PowerBaseFit", "Catalogus fitnessapparatuur van PowerBaseFit")}</span><h1>{version.h1}</h1><p>{version.description}</p><a className={styles.primaryButton} href="#producten">{tr(locale, "Lihat produk", "Zobacz produkty", "Bekijk producten")} <ArrowRight size={20} /></a></div><img src={hero} alt={version.h1} /></section>
+      <TrustStrip locale={locale} />
       <section className={styles.capabilityStrip}><div><ShieldCheck />{tr(locale, "Kontrol mutu batch", "Kontrola jakości partii", "Kwaliteitscontrole per partij")}</div><div><Factory />{tr(locale, "Pasokan langsung pabrik", "Dostawa bezpośrednio z fabryki", "Rechtstreeks vanuit de fabriek")}</div><div><PackageCheck />{tr(locale, "Kemasan ekspor dan OEM", "Opakowanie eksportowe i OEM", "Exportverpakking en OEM")}</div></section>
       <section className={styles.catalogSection} id="producten"><div className={styles.sectionHeading}><span>{tr(locale, "Pilih produk", "Wybierz produkt", "Kies een product")}</span><h2>{tr(locale, "Model untuk proyek, distribusi, dan merek sendiri", "Modele dla projektów, dystrybucji i marek własnych", "Modellen voor projecten, distributie en private labels")}</h2></div><div className={styles.productGrid}>{allProducts.map((item) => { const data = productData(item); const display = locale === "nl" ? item.version.h1.replace(" voor professionele sportscholen en B2B-inkoop", "") : locale === "pl" ? item.version.h1.replace(" do profesjonalnych siłowni i zakupów B2B", "") : item.version.h1.replace(" untuk gym profesional dan pengadaan B2B", ""); return <article key={item.entity.id}><a href={item.version.publicPath}><img src={data?.image ?? item.version.images[0]?.src} alt={item.version.images[0]?.alt ?? item.version.h1} /><div><span>{item.version.schemaData.category}</span><h3>{display}</h3><p>{item.version.description}</p><strong>{tr(locale, "Lihat detail", "Zobacz szczegóły", "Bekijk details")} <ArrowRight size={17} /></strong></div></a></article>; })}</div></section>
       <section className={styles.infoSection}><EditorialGrid version={version} start={0} end={10} /></section>

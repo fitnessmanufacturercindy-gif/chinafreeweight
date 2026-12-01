@@ -90,6 +90,7 @@ import { withBumperPlateHubCorrosionGuide } from "./bumper-plate-hub-corrosion-g
 import { withFreeWeightIncotermsGuide } from "./free-weight-incoterms-guide";
 import { withFreeWeightPaymentTermsGuide } from "./free-weight-payment-terms-guide";
 import { withFreeWeightLotTraceabilityGuide } from "./free-weight-lot-traceability-guide";
+import { withArabicBlogIndex } from "./arabic-blog-index";
 import { withArabicHomepage } from "./arabic-homepage";
 
 const spanishById = new Map(spanishPublishedVersions.map((item) => [item.id, item.version]));
@@ -245,6 +246,6 @@ const freeWeightIncotermsManifest = withFreeWeightIncotermsGuide(bumperPlateHubC
 const freeWeightPaymentTermsManifest = withFreeWeightPaymentTermsGuide(freeWeightIncotermsManifest);
 const freeWeightLotTraceabilityManifest = withFreeWeightLotTraceabilityGuide(freeWeightPaymentTermsManifest);
 
-export const multilingualManifest: ContentManifest = withArabicHomepage(
-  withoutRetiredRacksBenches(freeWeightLotTraceabilityManifest)
+export const multilingualManifest: ContentManifest = withArabicBlogIndex(
+  withArabicHomepage(withoutRetiredRacksBenches(freeWeightLotTraceabilityManifest))
 );

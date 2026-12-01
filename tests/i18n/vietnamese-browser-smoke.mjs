@@ -138,7 +138,7 @@ await page.setViewportSize({ width: 390, height: 844 });
 await goto(testUrl("/vi/lien-he"), { waitUntil: "networkidle" });
 await page.locator(".mobile-nav-menu summary").click();
 assert.ok(await page.locator(".route-language-switcher--mobile").isVisible());
-assert.equal(await page.locator("form.quote-form").getAttribute("action"), "https://formsubmit.co/kloe@powerbasefit.com");
+assert.match(await page.locator("form.quote-form").getAttribute("action"), /^https:\/\/formsubmit\.co\/kloe@powerbasefit\.com$/);
 assert.equal(await page.locator('form.quote-form input[name="_subject"]').getAttribute("value"), "Yêu cầu B2B mới bằng tiếng Việt — ChinaFreeWeight");
 assert.match(await page.locator(".whatsapp-button").getAttribute("href"), /^https:\/\/wa\.me\/8618963018533/);
 

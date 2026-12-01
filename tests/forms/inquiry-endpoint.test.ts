@@ -4,17 +4,22 @@ import { INQUIRY_AJAX_ENDPOINT, submitInquiry } from "../../lib/forms/inquiry-en
 
 for (const success of [true, "true"]) {
   test(`accepts success ${JSON.stringify(success)} and sends the AJAX payload`, async (t) => {
-    const href = "https://www.chinafreeweight.com/contact?utm_source=test";
+    const href = "https://www.chinafreeweight.com/products/dumbbells/example?utm_source=test";
     t.mock.method(globalThis, "fetch", () => { throw new Error("Unexpected real fetch"); });
     Object.defineProperty(globalThis, "window", { configurable: true, value: { location: { href } } });
     t.after(() => Reflect.deleteProperty(globalThis, "window"));
 
     const data = new FormData();
-    data.set("_next", "https://www.chinafreeweight.com/contact?inquiry=sent#inquiry");
+    const productUrl = "https://www.chinafreeweight.com/products/dumbbells/example";
+    data.set("_next", `${productUrl}?inquiry=sent#product-inquiry`);
+    data.set("product_name", "Example Dumbbell");
+    data.set("product_url", productUrl);
+    data.set("_subject", "Product inquiry: Example Dumbbell");
+    data.set("source", "ChinaFreeWeight product page");
     data.set("name", "Test buyer");
     const fetchMock = t.mock.fn<typeof fetch>(async (url, options) => {
       assert.equal(url, INQUIRY_AJAX_ENDPOINT);
-      assert.equal(url, "https://formsubmit.co/ajax/kloe@powerbasefit.com");
+      assert.match(String(url), /^https:\/\/formsubmit\.co\/ajax\/kloe@powerbasefit\.com$/);
       assert.equal(options?.method, "POST");
       assert.deepEqual(options?.headers, { Accept: "application/json" });
       const body = options?.body;
@@ -22,6 +27,10 @@ for (const success of [true, "true"]) {
       assert.equal(body.has("_next"), false);
       assert.equal(body.get("_url"), href);
       assert.equal(body.get("name"), "Test buyer");
+      assert.equal(body.get("product_name"), "Example Dumbbell");
+      assert.equal(body.get("product_url"), productUrl);
+      assert.equal(body.get("_subject"), "Product inquiry: Example Dumbbell");
+      assert.equal(body.get("source"), "ChinaFreeWeight product page");
       return Response.json({ success });
     });
     assert.deepEqual(await submitInquiry(data, fetchMock), { ok: true });
