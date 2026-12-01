@@ -277,6 +277,12 @@ Weight plates and bumper plates are both important free weight categories, but t
 
 For B2B buyers, the right sourcing decision should include product application, material, durability, markings, OEM requirements, packaging, and shipment inspection. A clear product plan helps the factory quote accurately and helps the buyer avoid unnecessary cost.
 
+## Related buyer resources
+
+- [Olympic vs standard weight plates](/resources/olympic-vs-standard-weight-plates)
+- [Custom bumper plates](/oem/custom-bumper-plates)
+- [Custom weight plates](/oem/custom-weight-plates)
+
 ## Final CTA
 
 If you are sourcing weight plates or bumper plates for a gym project, distribution business, or private label brand, send your product list to PowerBaseFit. We can help prepare a factory quotation and product recommendation.

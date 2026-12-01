@@ -107,6 +107,11 @@ export default function OemPage() {
       <section className={`${styles.section} ${styles.capabilitySection}`} aria-labelledby="capability-title">
         <div className={styles.sectionLead}><h2 id="capability-title">What You Can Customize</h2><p>Every project begins with the buyer&apos;s commercial requirements and ends with a confirmed production reference.</p></div>
         <div className={styles.capabilityList}>{capabilities.map((item) => <article key={item.title}><item.icon size={25} /><h3>{item.title}</h3><div><p><strong>You provide</strong>{item.buyer}</p><p><strong>We confirm</strong>{item.factory}</p></div></article>)}</div>
+        <ul>
+          <li><a href="/oem/custom-bumper-plates">Custom bumper plates</a></li>
+          <li><a href="/oem/custom-weight-plates">Custom weight plates</a></li>
+          <li><a href="/oem/custom-kettlebells">Custom kettlebells</a></li>
+        </ul>
       </section>
 
       <section className={`${styles.section} ${styles.marketSection}`} aria-labelledby="market-title">

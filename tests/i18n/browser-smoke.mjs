@@ -253,6 +253,36 @@ for (const route of englishRoutes) {
   assertSchemaLanguage(await schemaNodes(), "en", route);
 }
 
+const olympicEnglish = "/resources/olympic-vs-standard-weight-plates";
+const materialsArticle = "/resources/rubber-vs-urethane-dumbbells-commercial-gyms";
+const materialComparison = "/resources/cpu-vs-tpu-vs-rubber-dumbbells";
+const batch1Routes = [
+  olympicEnglish,
+  materialComparison,
+  "/resources/how-to-import-dumbbells-weight-plates-from-china",
+  "/resources/exw-fob-cif-ddp-free-weight-import-guide",
+  "/oem/custom-bumper-plates",
+  "/oem/custom-kettlebells",
+  "/oem/custom-weight-plates",
+  materialsArticle,
+  "/pt/blog/anilha-olimpica-vs-padrao",
+  "/es/blog/disco-olimpico-vs-estandar"
+];
+
+for (const route of batch1Routes) {
+  const response = await page.goto(testUrl(route), { waitUntil: "domcontentloaded" });
+  assert.equal(response?.status(), 200, route);
+  assert.equal(response?.request().redirectedFrom(), null, route);
+  if (route === materialsArticle) {
+    assert.ok(await page.locator(`main a[href="${materialComparison}"]`, { hasText: "CPU vs TPU vs rubber dumbbells" }).first().isVisible());
+  }
+  if ([olympicEnglish, "/pt/blog/anilha-olimpica-vs-padrao", "/es/blog/disco-olimpico-vs-estandar"].includes(route)) {
+    for (const lang of ["en", "x-default"]) {
+      assert.equal(await page.locator(`link[hreflang="${lang}"]`).getAttribute("href"), `https://www.chinafreeweight.com${olympicEnglish}`, route);
+    }
+  }
+}
+
 const sourceResponse = await page.goto(testUrl("/pt/produtos/halteres/halter-sextavado-borracha"), { waitUntil: "domcontentloaded" });
 assert.ok(sourceResponse);
 const sourceHtml = await sourceResponse.text();

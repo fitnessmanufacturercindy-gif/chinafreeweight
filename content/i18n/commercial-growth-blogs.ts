@@ -564,6 +564,7 @@ function markdownFor(profile: Profile): string {
   }
   chunks.push("## Related buyer resources");
   chunks.push(profile.links.flatMap(([target, label]) => englishPathByTarget[target] ? [`- [${label}](${englishPathByTarget[target]})`] : []).join("\n"));
+  if (profile.id === "materials-guide") chunks.push("See also: [CPU vs TPU vs rubber dumbbells](/resources/cpu-vs-tpu-vs-rubber-dumbbells).");
   chunks.push("## Frequently Asked Questions");
   for (const [question, answer] of profile.faq) chunks.push(`### ${question}\n\n${answer}`);
   chunks.push("## Conclusion");
