@@ -125,9 +125,10 @@ test("product short forms and catalog links render with the current canonical an
 
 test("category pages retain their catalog prefill and ordinary pages use one generic floating link", async (t) => {
   installReact(t);
-  const categories = [ProductsPage, DumbbellsPage, WeightPlatesPage, AccessoriesPage].map((Page, index) => ({
-    path: ["/products", "/products/dumbbells", "/products/weight-plates", "/products/gym-accessories"][index],
-    html: renderToStaticMarkup(React.createElement(Page))
+  // Category pages contain async server components on the CMS pilot branch, so check the built HTML.
+  const categories = ["/products", "/products/dumbbells", "/products/weight-plates", "/products/gym-accessories"].map((path) => ({
+    path,
+    html: readPage(path)
   }));
   for (const locale of locales) {
     const content = localizedCategories.find(({ version }) => version.locale === locale);
