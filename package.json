@@ -9,7 +9,7 @@
     "start": "next start --hostname 127.0.0.1",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test tests/i18n/infrastructure.test.ts tests/i18n/blog-publication.test.ts tests/seo/gsc-404-2026-11-27.test.ts tests/seo/next-config-hostinger.test.ts tests/seo/batch2-rendered.test.ts tests/i18n/whatsapp-phone-i18n.test.ts tests/seo/batch3-rendered.test.ts tests/seo/batch1-content.test.ts tests/forms/inquiry-endpoint.test.ts tests/forms/inquiry-rendered.test.tsx tests/forms/inquiry-polish.test.tsx",
+    "test": "node --import tsx --test tests/i18n/infrastructure.test.ts tests/i18n/blog-publication.test.ts tests/seo/gsc-404-2026-11-27.test.ts tests/seo/next-config-hostinger.test.ts tests/seo/batch2-rendered.test.ts tests/i18n/whatsapp-phone-i18n.test.ts tests/seo/batch3-rendered.test.ts tests/seo/batch1-content.test.ts tests/forms/inquiry-endpoint.test.ts tests/forms/inquiry-rendered.test.tsx tests/forms/inquiry-polish.test.tsx tests/forms/oem-inquiry-rendered.test.tsx",
     "audit:multilingual-blogs": "tsx scripts/audit-multilingual-blog-expansion.ts",
     "audit:rendered-blogs": "tsx scripts/audit-rendered-multilingual-pages.ts",
     "site:health": "node scripts/site-health-check.js",

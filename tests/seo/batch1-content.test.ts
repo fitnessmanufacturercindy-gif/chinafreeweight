@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import test from "node:test";
+import { createRequire } from "node:module";
+import test, { before } from "node:test";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import OemPage, * as oemRoute from "../../app/(en)/oem/[slug]/page";
 import ResourcePage, * as resourceRoute from "../../app/(en)/resources/[slug]/page";
 import { canLinkToBlogPath } from "../../app/resources/blog-links";
 import { getAllPosts } from "../../app/resources/blogData";
@@ -46,6 +46,24 @@ function pageSource(path: string) {
 function internalLinks(source: string) {
   return new Set(Array.from(source.matchAll(/\]\((\/(?!\/)[^)]+)\)|^- (\/(?!\/)\S+)$/gm), ([, inline, bare]) => inline ?? bare));
 }
+
+type OemRoute = typeof import("../../app/(en)/oem/[slug]/page");
+let oemRoute: OemRoute;
+let OemPage: OemRoute["default"];
+
+before(async () => {
+  // The OEM landing route now renders the shared OEM inquiry form, which imports a CSS module.
+  const require = createRequire(import.meta.url);
+  const previous = require.extensions[".css"];
+  require.extensions[".css"] = (module) => { module.exports = {}; };
+  try {
+    oemRoute = await import("../../app/(en)/oem/[slug]/page");
+    OemPage = oemRoute.default;
+  } finally {
+    if (previous) require.extensions[".css"] = previous;
+    else delete require.extensions[".css"];
+  }
+});
 
 test("Batch 1 links target published routes and survive the article link gate", () => {
   const knownRoutes = new Set([
