@@ -8,7 +8,7 @@ export const productLeadTime = {
   de: "Lieferzeit: ca. 10 Tage nach Eingang der Anzahlung",
   fr: "Délai de livraison : environ 10 jours après réception de l’acompte",
   vi: "Thời gian giao hàng: khoảng 10 ngày sau khi nhận tiền đặt cọc",
-  sv: "Leveranstid: cirka 10 dagar efter mottagen handpenning",
+  sv: "Leveranstid: cirka 10 dagar efter mottaget förskott",
   it: "Tempi di consegna: circa 10 giorni dal ricevimento dell’acconto",
   nl: "Levertijd: circa 10 dagen na ontvangst van de aanbetaling",
   ar: "مدة التسليم: نحو 10 أيام بعد استلام الدفعة المقدّمة",

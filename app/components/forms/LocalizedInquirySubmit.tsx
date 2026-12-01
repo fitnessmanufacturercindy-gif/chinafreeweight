@@ -16,7 +16,7 @@ export default function LocalizedInquirySubmit({
   directContact: boolean;
   children: ReactNode;
 }) {
-  const { status, handleInquirySubmit } = useInquirySubmit();
+  const { status, activationReason, handleInquirySubmit } = useInquirySubmit();
   return (
     <form className="quote-form" action={action} method={method} onSubmit={(event) => void handleInquirySubmit(event)}>
       {children}
@@ -24,9 +24,7 @@ export default function LocalizedInquirySubmit({
         {status === "submitting" ? inquiryCopy[locale].sending : submitLabel}
       </button>
       {directContact && <InquiryContactLine locale={locale} />}
-      {(status === "success" || status === "error") && (
-        <InquiryStatus locale={locale} status={status} className={`inquiry-status ${status}`} />
-      )}
+      <InquiryStatus locale={locale} status={status} activationReason={activationReason} className={`inquiry-status ${status}`} />
     </form>
   );
 }

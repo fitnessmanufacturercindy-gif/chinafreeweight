@@ -11,7 +11,7 @@ export const INQUIRY_WHATSAPP_URL = `https://wa.me/${company.whatsapp.replace(/\
 export async function submitInquiry(
   form: HTMLFormElement | FormData,
   fetchImpl = fetch
-): Promise<{ ok: true } | { ok: false; reason: string }> {
+): Promise<{ ok: true } | { ok: false; reason: string; kind: "activation" | "error" }> {
   try {
     const body = form instanceof FormData ? form : new FormData(form);
     if (body.get("_honey")) return { ok: true };
@@ -28,13 +28,12 @@ export async function submitInquiry(
     if (response.ok && (result?.success === true || result?.success === "true")) {
       return { ok: true };
     }
-    return {
-      ok: false,
-      reason: typeof result?.message === "string" && result.message
-        ? result.message
-        : `Inquiry delivery failed (HTTP ${response.status}).`
-    };
+    const reason = typeof result?.message === "string" && result.message
+      ? result.message
+      : `Inquiry delivery failed (HTTP ${response.status}).`;
+    const needsActivation = (result?.success === false || result?.success === "false") && /activat/i.test(reason);
+    return { ok: false, reason, kind: needsActivation ? "activation" : "error" };
   } catch (error) {
-    return { ok: false, reason: error instanceof Error ? error.message : "Inquiry delivery failed." };
+    return { ok: false, kind: "error", reason: error instanceof Error ? error.message : "Inquiry delivery failed." };
   }
 }

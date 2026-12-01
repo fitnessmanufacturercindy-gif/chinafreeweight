@@ -56,7 +56,7 @@ test("all supported locales render distinct failure copy and both fallback links
   for (const locale of locales) {
     const html = renderToStaticMarkup(<InquiryStatus status="error" locale={locale} className="inquiry-status" />);
     assert.ok(html.includes(inquiryCopy[locale].failure), locale);
-    assert.match(html, /role="alert"/);
+    assert.match(html, /role="alert" aria-live="assertive" tabindex="-1"/);
     assert.match(html, /href="https:\/\/wa\.me\/8618963018533/);
     assert.match(html, /href="mailto:kloe@powerbasefit\.com"/);
     if (locale !== "en") {

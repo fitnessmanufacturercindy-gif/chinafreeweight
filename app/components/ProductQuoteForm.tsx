@@ -81,13 +81,18 @@ export default function ProductQuoteForm({
 }) {
   const copy = quoteCopy(locale);
   const formLocale = locale === "ja" || locale === "ru" ? "en" : locale;
-  const { status, clearStatus, handleInquirySubmit } = useInquirySubmit();
+  const { status, activationReason, clearStatus, handleInquirySubmit } = useInquirySubmit();
 
   return (
     <section className="product-inquiry" id={inquiryId} tabIndex={-1} aria-labelledby="product-inquiry-title">
       <h2 id="product-inquiry-title">{copy.submit}</h2>
-      {status === "success" && <InquiryStatus locale={formLocale} status="success" success={successCopy[formLocale]} className="inquiry-status product-inquiry-success" />}
-      {status === "error" && <InquiryStatus locale={formLocale} status="error" className="inquiry-status error" />}
+      <InquiryStatus
+        locale={formLocale}
+        status={status}
+        activationReason={activationReason}
+        success={successCopy[formLocale]}
+        className={status === "success" ? "inquiry-status product-inquiry-success" : "inquiry-status error"}
+      />
       <form className="quote-form" id="product-inquiry-form" aria-labelledby="product-inquiry-title" action={INQUIRY_FORM_ACTION} method={INQUIRY_FORM_METHOD} onSubmit={(event) => void handleInquirySubmit(event)} onChange={clearStatus}>
         <input type="hidden" name="_subject" value={`Product inquiry: ${name}`} />
         <input type="hidden" name="_template" value={INQUIRY_FORM_TEMPLATE} />
@@ -97,7 +102,7 @@ export default function ProductQuoteForm({
         <input type="hidden" name="product_url" value={canonical} />
         <input type="hidden" name="source" value="ChinaFreeWeight product page" />
         <LeadAttributionFields language={locale} />
-        <input type="text" name="_honey" className="spam-field" tabIndex={-1} autoComplete="off" />
+        <input type="text" name="_honey" aria-hidden="true" className="spam-field" tabIndex={-1} autoComplete="off" />
         <label>{copy.name} <span className="required-mark">*</span><input name="name" autoComplete="name" pattern={String.raw`.*\S.*`} required /></label>
         <label>{copy.email} <span className="required-mark">*</span><input name="email" type="email" autoComplete="email" pattern={String.raw`[^\s@]+@[^\s@]+\.[^\s@]+`} required /></label>
         <label>{copy.company}<input name="company" autoComplete="organization" /></label>
