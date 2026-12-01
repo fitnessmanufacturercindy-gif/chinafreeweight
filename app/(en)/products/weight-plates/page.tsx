@@ -139,6 +139,9 @@ export default function WeightPlatesPage() {
             packaging. PBF supports commercial gym plates for mixed container
             projects and distributor programs.
           </p>
+          <p>
+            Explore <a href="/oem/custom-weight-plates">custom weight plates</a> and <a href="/oem/custom-bumper-plates">custom bumper plates</a>, or compare <a href="/resources/olympic-vs-standard-weight-plates">Olympic and standard plate fit</a>.
+          </p>
           <a className="primary-button" href="/oem">
             Plan Custom Weight Plates <ArrowRight size={18} />
           </a>
