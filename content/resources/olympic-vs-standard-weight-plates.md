@@ -29,6 +29,8 @@ A 20 kg or 45 lb plate in either system has the same nominal mass. The differenc
 
 **Olympic is not the same as bumper.** “Olympic” describes the fit class. “Bumper” describes a plate built with a rubber body and a more uniform diameter for dropping on a platform. A bumper plate is usually Olympic-class, but an Olympic iron, rubber-coated or polyurethane plate is not a bumper unless that construction is specified.
 
+![Competition bumper plates loaded on an Olympic barbell, showing knurled rubber rims and the chrome sleeve](/assets/resources/olympic-vs-standard-weight-plates/a03-2-bumper-plates-on-olympic-bar-rims.webp)
+
 ## Olympic vs standard: side-by-side comparison
 
 The hole and sleeve figures below are the class names used in commercial catalogs and, for Olympic sleeves, in a published IWF equipment specification. They are not PowerBaseFit’s finished tolerances. Always confirm the finished bore and sleeve for the models on the order.

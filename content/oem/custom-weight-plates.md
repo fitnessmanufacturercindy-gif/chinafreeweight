@@ -42,6 +42,8 @@ On a quote request, include at least:
 
 For a materials comparison of iron, rubber-covered and urethane-type plates, see the [cast iron, rubber and urethane plate guide](/resources/cast-iron-rubber-urethane-weight-plates). For plates specified where a barbell may be dropped, use the bumper links above, not this OEM page.
 
+![Solid steel 20 kg Olympic plate with a 50 mm centre hole, grip windows and a machined face](/assets/oem/custom-weight-plates/a41-2-solid-steel-olympic-plate-20kg.webp)
+
 ## Logo, color, paint and packing
 
 OEM work on a weight plate is more than a logo file. Confirm, in writing, the process and the placement for that model, the color or paint reference, the weight markings, and the export packing. Logo methods that can be quoted include **laser**, **sticker** and **screen printing**. At volume, colors can be selected. The method, and any painted or other finish, is still confirmed per model against a reference. The [logo options guide](/resources/custom-logo-options-dumbbells-weight-plates) explains common methods and states that not every method is available on every product. This page does not publish a standard color list or tooling terms.
@@ -49,6 +51,8 @@ OEM work on a weight plate is more than a logo file. Confirm, in writing, the pr
 Packing — cartons, inner protection, pallets, labels and shipping marks — is confirmed with the order. Branded cartons and labels can carry the brand even when the product mark is simple; they do not replace a product logo if you need a permanent mark. See [export packaging](/resources/export-packaging-dumbbells-weight-plates).
 
 Tooling or new artwork, if required, should be identified on the quotation, including who holds the tool and how later reorders will repeat the same mark. This page does not publish tooling terms as a standard schedule.
+
+![Cast-iron grip plates with kilogram and pound markings from 1.25 kg to 25 kg on a plywood board, with no brand](/assets/oem/custom-weight-plates/a41-3-grip-plates-kg-and-lb-set.webp)
 
 ## Samples, inspection and lead time
 

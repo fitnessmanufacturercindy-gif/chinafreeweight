@@ -1,3 +1,4 @@
+import { batch1ArticleImages } from "../../lib/content/batch1-article-images";
 import { readFrontmatter } from "../../lib/content/read-frontmatter";
 import { contentRepository } from "../../lib/content/repository";
 import { isPublishedVersion } from "../../lib/content/types";
@@ -106,14 +107,48 @@ export type ResourceImage = {
 
 const postsDirectory = path.join(process.cwd(), "content", "resources");
 
+const fallbackVisuals = {
+  coverImage: "/assets/case-gym.avif",
+  coverAlt: "PowerBaseFit free weight product display",
+  articleImages: [
+    {
+      src: "/assets/case-gym.avif",
+      alt: "PowerBaseFit free weight project display",
+      caption: "Project reference image for free weight sourcing decisions."
+    }
+  ]
+};
+
+function resourceCover({ src, alt, width, height }: Pick<ResourceImage, "src" | "alt" | "width" | "height">) {
+  return { coverImage: src, coverAlt: alt, coverWidth: width, coverHeight: height };
+}
+
 const postVisuals: Record<
   string,
   {
     coverImage: string;
     coverAlt: string;
+    coverWidth?: number;
+    coverHeight?: number;
     articleImages: ResourceImage[];
   }
 > = {
+  "cpu-vs-tpu-vs-rubber-dumbbells": {
+    ...resourceCover(batch1ArticleImages["A01-1"]),
+    articleImages: [
+      { ...batch1ArticleImages["A01-2"], caption: batch1ArticleImages["A01-2"].alt },
+      batch1ArticleImages["A01-4"]
+    ]
+  },
+  "how-to-import-dumbbells-weight-plates-from-china": {
+    ...resourceCover(batch1ArticleImages["A02-1"]),
+    articleImages: []
+  },
+  "olympic-vs-standard-weight-plates": {
+    coverImage: fallbackVisuals.coverImage,
+    coverAlt: fallbackVisuals.coverAlt,
+    articleImages: [{ ...batch1ArticleImages["A03-2"], caption: batch1ArticleImages["A03-2"].alt }]
+  },
   "do-dumbbells-help-with-bone-density": {
     coverImage: "/assets/resources/bone-density-dumbbells-hero.webp",
     coverAlt: "Adult performing controlled dumbbell resistance training in a premium commercial gym",
@@ -232,18 +267,6 @@ const postVisuals: Record<
       }
     ]
   }
-};
-
-const fallbackVisuals = {
-  coverImage: "/assets/case-gym.avif",
-  coverAlt: "PowerBaseFit free weight product display",
-  articleImages: [
-    {
-      src: "/assets/case-gym.avif",
-      alt: "PowerBaseFit free weight project display",
-      caption: "Project reference image for free weight sourcing decisions."
-    }
-  ]
 };
 
 function parseKeywordList(value?: string) {

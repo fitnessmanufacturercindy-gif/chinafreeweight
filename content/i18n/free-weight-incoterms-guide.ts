@@ -1,3 +1,4 @@
+import { batch1ArticleImages } from "../../lib/content/batch1-article-images";
 import type { InternalLocale } from "../../i18n/locale-registry";
 import type { ContentBlock, ContentEntity, ContentManifest, LocalizedContentVersion, LocalizedImage } from "../../lib/content/types";
 import { freeWeightIncotermsPrimaryCopies } from "./free-weight-incoterms-copy-primary";
@@ -61,10 +62,21 @@ function versionFor(copy: FreeWeightIncotermsCopy, manifest: ContentManifest): L
     images: [imageFor(copy)], internalLinks, canonicalData: { mode: "self" }, hreflangData: { include: true }, publishedAt, updatedAt: copy.locale === "en" ? englishUpdatedAt : publishedAt, version: 1
   };
 }
+const { slot, src, alt, width, height, caption } = batch1ArticleImages["A06-2"];
+const englishArticleImage: LocalizedImage = { id: slot.toLowerCase(), src, alt, width, height, caption };
+
 function englishMarkdown() {
   const blocks = bodyFor(english).map((block) => {
     let content = block.content ?? String(block.data?.markdown ?? "");
-    if (block.type === "specifications") content = [`| ${english.table.columns.join(" | ")} |`, `| ${english.table.columns.map(() => "---").join(" | ")} |`, ...english.table.rows.map((row) => `| ${row.join(" | ")} |`)].join("\n");
+    if (block.type === "specifications") {
+      content = [
+        `| ${english.table.columns.join(" | ")} |`,
+        `| ${english.table.columns.map(() => "---").join(" | ")} |`,
+        ...english.table.rows.map((row) => `| ${row.join(" | ")} |`),
+        "",
+        `![${englishArticleImage.alt}](${englishArticleImage.src})`
+      ].join("\n");
+    }
     if (block.type === "features") content = english.checklist.items.map((item) => `- ${item}`).join("\n");
     return block.heading ? `## ${block.heading}\n\n${content}` : content;
   });
@@ -77,7 +89,7 @@ function englishMarkdown() {
     `${english.linkHeading}: ${relatedLinks}`
   ].join("\n\n");
 }
-export const freeWeightIncotermsEnglishPost = { entityId, publicPath: english.path, title: english.title, h1: english.h1, description: english.description, primaryKeyword: english.keyword, secondaryKeywords: ["FCA vs FOB gym equipment", "DDP dumbbell import", "CIF weight plates", "Incoterms 2020 fitness equipment"], searchIntent: "Compare wholesale free-weight quotations by named place, cost scope and risk handoff under Incoterms 2020", content: englishMarkdown(), images: [imageFor(english)], publishedAt, updatedAt: englishUpdatedAt };
+export const freeWeightIncotermsEnglishPost = { entityId, publicPath: english.path, title: english.title, h1: english.h1, description: english.description, primaryKeyword: english.keyword, secondaryKeywords: ["FCA vs FOB gym equipment", "DDP dumbbell import", "CIF weight plates", "Incoterms 2020 fitness equipment"], searchIntent: "Compare wholesale free-weight quotations by named place, cost scope and risk handoff under Incoterms 2020", content: englishMarkdown(), images: [imageFor(english), englishArticleImage], publishedAt, updatedAt: englishUpdatedAt };
 export function withFreeWeightIncotermsGuide(manifest: ContentManifest): ContentManifest {
   if (manifest.entities.some((entity) => entity.id === entityId)) throw new Error(`Duplicate content entity: ${entityId}`);
   const entity: ContentEntity = { id: entityId, type: "blog", defaultLocale: "en", versions: Object.fromEntries(freeWeightIncotermsCopies.map((copy) => [copy.locale, versionFor(copy, manifest)])) as ContentEntity["versions"] };

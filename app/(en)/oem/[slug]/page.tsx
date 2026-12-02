@@ -1,6 +1,7 @@
 ﻿import fs from "fs";
 import path from "path";
 import type { Metadata } from "next";
+import { batch1ArticleImages } from "../../../../lib/content/batch1-article-images";
 import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -11,6 +12,7 @@ import styles from "../OemPage.module.css";
 
 type PageProps = { params: Promise<{ slug: string }> };
 const contentDir = path.join(process.cwd(), "content", "oem");
+const articleImagesBySrc = new Map(Object.values(batch1ArticleImages).map((image) => [image.src, image]));
 const productInterests = new Map([
   ["custom-bumper-plates", "Bumper plates"],
   ["custom-weight-plates", "Weight plates"],
@@ -180,17 +182,24 @@ function renderMarkdown(body: string, publicPath: string) {
     if (text.startsWith("## ") && hiddenHeadingLabels.has(text.slice(3))) continue;
     const image = text.match(/^!\[(.*?)\]\((.*?)\)$/);
     if (image) {
+      const [, alt, src] = image;
+      const metadata = articleImagesBySrc.get(src);
+      const caption = lines[index + 1]?.trim().match(/^\*([^*].*)\*$/);
       elements.push(
         <figure className="article-image" key={index}>
-          <img src={image[2]} alt={image[1]} loading="lazy" />
+          <img
+            src={src}
+            alt={alt}
+            width={metadata?.width ?? 1600}
+            height={metadata?.height ?? 900}
+            loading={metadata?.role === "cover" ? "eager" : "lazy"}
+            decoding="async"
+            sizes="(max-width: 900px) 100vw, 900px"
+          />
+          {caption ? <figcaption>{caption[1]}</figcaption> : null}
         </figure>
       );
-      continue;
-    }
-    if (text.startsWith("*") && text.endsWith("*") && !text.startsWith("**")) {
-      elements.push(lines[index - 1]?.trim().startsWith("![")
-        ? <figcaption key={index}>{text.slice(1, -1)}</figcaption>
-        : <p key={index}>{format(text)}</p>);
+      if (caption) index += 1;
       continue;
     }
     if (text.startsWith("# ")) elements.push(<h1 key={index}>{format(text.slice(2))}</h1>);
