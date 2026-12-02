@@ -12,6 +12,8 @@ updated_at: "2026-12-01"
 
 This page is the OEM inquiry landing page for **bumper plates**. It is not the general plate catalog, not a “custom weight plates” page for painted or steel plates, and not a comparison guide. Use the links below for those jobs.
 
+![IWF-colour bumper plates in 5, 10, 15, 20 and 25 kg, with stacked kilogram marks and steel inserts and no brand](/assets/oem/custom-bumper-plates/a08-1-iwf-bumper-plates-5-10-15-20-25kg.webp)
+
 ## Where to go on this site (so this page does not repeat other URLs)
 
 | If you need… | Use this URL |
@@ -41,6 +43,8 @@ On a quote request, name at least:
 
 CPU, here, means **cast polyurethane**. Do not assume a CPU bumper is interchangeable with a rubber bumper or with a TPU plate without a sample of the exact model.
 
+![Close-up of a bumper-plate steel insert and 50 mm centre hole, with a knurled rubber rim](/assets/oem/custom-bumper-plates/a08-2-bumper-plate-steel-insert-close-up.webp)
+
 ## Logo, color and packing
 
 OEM work on a bumper plate is more than a logo file. Confirm, in writing, the process and the placement for that model, the color reference, the weight markings, and the export packing. Logo methods that can be quoted include **laser**, **sticker** and **screen printing**. The method and placement are still confirmed per model. At volume, colors can be selected; confirm the color against a reference for that model. This page does not publish a standard color list, and it does not treat a fleck or speckle finish as a default option. The [logo options guide](/resources/custom-logo-options-dumbbells-weight-plates) explains common methods and states that not every method is available on every product.
@@ -48,6 +52,8 @@ OEM work on a bumper plate is more than a logo file. Confirm, in writing, the pr
 Packing — cartons, inner protection, pallets, labels and shipping marks — is confirmed with the order. Branded cartons and labels can carry the brand even when the product mark is simple; they do not replace a product logo if you need a permanent mark. See [export packaging](/resources/export-packaging-dumbbells-weight-plates).
 
 Tooling or new artwork, if required, should be identified on the quotation, including who holds the tool and how later reorders will repeat the same mark. This page does not publish tooling terms as a standard schedule.
+
+![Red 25 kg competition bumper plate with stacked 25/KG marks at nine and three o’clock and a steel insert](/assets/oem/custom-bumper-plates/a08-3-red-25kg-bumper-plate-face.webp)
 
 ## Samples, inspection and lead time
 
