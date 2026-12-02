@@ -12,6 +12,8 @@ updated_at: "2026-12-01"
 
 This page is the OEM inquiry landing page for **custom kettlebells**. It is not the product catalog and not the selection guide. Use the links below for those jobs.
 
+![Showroom rack of colour and cast-iron kettlebells with kilogram marks only](/assets/oem/custom-kettlebells/a11-1-kettlebell-display-rack.webp)
+
 ## Where to go on this site (so this page does not repeat other URLs)
 
 | If you need… | Use this URL |
@@ -43,6 +45,8 @@ OEM work on a kettlebell is more than a logo file. Confirm, in writing, the proc
 Packing — cartons, inner protection, pallets, labels and shipping marks — is confirmed with the order. Kettlebells are dense, and the handle can load the carton, so packing should be agreed with the product, not left to a catalog default. Branded cartons and labels can carry the brand even when the product mark is simple; they do not replace a product logo if you need a permanent mark. See [export packaging](/resources/export-packaging-dumbbells-weight-plates).
 
 Tooling or new artwork, if required, should be identified on the quotation, including who holds the tool and how later reorders will repeat the same mark. This page does not publish tooling terms as a standard schedule.
+
+![Colour competition-style kettlebells with kilogram marks on a black rack, and otherwise blank bodies](/assets/oem/custom-kettlebells/a11-3-colour-kettlebells-with-kg-marks.webp)
 
 ## Samples, inspection and lead time
 

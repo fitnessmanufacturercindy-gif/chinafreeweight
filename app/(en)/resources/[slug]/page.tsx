@@ -134,9 +134,17 @@ function renderArticleImage(image: ResourceImage, key: string) {
   );
 }
 
+const markdownImage = /^!\[(.*?)\]\((.*?)\)$/;
+
 function renderMarkdown(content: string, images: ResourceImage[], publicPath: string, relatedLinks: ReactNode) {
   const format = (text: string) => inlineFormat(text, publicPath);
   const lines = content.split("\n");
+  const explicitImageSources = new Set(lines.flatMap((line) => {
+    const image = line.trim().match(markdownImage);
+    return image ? [image[2]] : [];
+  }));
+  const imagesBySrc = new Map(images.map((image) => [image.src, image]));
+  const remainingImages = images.filter((image) => !explicitImageSources.has(image.src));
   const blocks: ReactNode[] = [];
   let index = 0;
   let h2Count = 0;
@@ -151,6 +159,21 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
       continue;
     }
 
+    const image = line.match(markdownImage);
+    if (image) {
+      const [, alt, src] = image;
+      const metadata = imagesBySrc.get(src);
+      blocks.push(renderArticleImage({
+        src,
+        alt,
+        width: metadata?.width ?? 1600,
+        height: metadata?.height ?? 900,
+        caption: metadata?.caption ?? alt
+      }, `markdown-image-${index}`));
+      index += 1;
+      continue;
+    }
+
     if (line.startsWith("# ")) {
       index += 1;
       continue;
@@ -159,8 +182,8 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
     if (line.startsWith("## ")) {
       h2Count += 1;
       faqMode = line.includes("Frequently Asked Questions") || /\bFAQ\b/i.test(line);
-      if ([4, 7].includes(h2Count) && images[imageIndex]) {
-        blocks.push(renderArticleImage(images[imageIndex], `article-image-${imageIndex}`));
+      if ([4, 7].includes(h2Count) && remainingImages[imageIndex]) {
+        blocks.push(renderArticleImage(remainingImages[imageIndex], `article-image-${imageIndex}`));
         imageIndex += 1;
       }
       if (faqMode && !insertedRelatedLinks) {
@@ -262,7 +285,7 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
     while (
       index < lines.length &&
       lines[index].trim() &&
-      !/^(#|\||- |\d+\. |CTA Button:)/.test(lines[index].trim())
+      !/^(#|\||- |\d+\. |CTA Button:|!\[)/.test(lines[index].trim())
     ) {
       paragraphLines.push(lines[index].trim());
       index += 1;
@@ -275,8 +298,8 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
     );
   }
 
-  while (imageIndex < images.length) {
-    blocks.push(renderArticleImage(images[imageIndex], `article-image-tail-${imageIndex}`));
+  while (imageIndex < remainingImages.length) {
+    blocks.push(renderArticleImage(remainingImages[imageIndex], `article-image-tail-${imageIndex}`));
     imageIndex += 1;
   }
   if (!insertedRelatedLinks) blocks.push(relatedLinks);

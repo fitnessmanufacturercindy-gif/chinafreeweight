@@ -44,7 +44,7 @@ function pageSource(path: string) {
 }
 
 function internalLinks(source: string) {
-  return new Set(Array.from(source.matchAll(/\]\((\/(?!\/)[^)]+)\)|^- (\/(?!\/)\S+)$/gm), ([, inline, bare]) => inline ?? bare));
+  return new Set(Array.from(source.matchAll(/(?<!!)\[[^\]\n]*\]\((\/(?!\/)[^)]+)\)|^- (\/(?!\/)\S+)$/gm), ([, inline, bare]) => inline ?? bare));
 }
 
 type OemRoute = typeof import("../../app/(en)/oem/[slug]/page");

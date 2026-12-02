@@ -44,6 +44,8 @@ The table summarizes how these constructions are commonly positioned for commerc
 
 Logo methods that can be quoted include **laser**, **sticker** and **screen printing**. The method and placement are confirmed per model. Tooling ownership, if it arises, is confirmed on the quotation. This page does not publish a color list or tooling fees.
 
+![Close-up of a 7.5 kg rubber-coated round dumbbell end cap, showing the textured rubber surface and the stamped weight mark](/assets/resources/cpu-vs-tpu-vs-rubber-dumbbells/a01-2-rubber-dumbbell-end-cap-texture.webp)
+
 ## Which should you specify?
 
 Start from the use, then name the live model:
@@ -67,6 +69,8 @@ Ask any factory — including us — to confirm in writing:
 MOQ is confirmed per product and specification. Approve a sample in writing before mass production; a sample does not replace a [pre-shipment inspection](/resources/pre-shipment-inspection-dumbbells-weight-plates). See also the [logo options guide](/resources/custom-logo-options-dumbbells-weight-plates), the [sample approval process](/resources/oem-free-weight-sample-approval-process) and the [MOQ guide](/resources/free-weight-moq-mixed-sku-order-guide).
 
 Certificates and audit reports can be reviewed after an inquiry or during a factory visit. This page does not name specific certificates.
+
+![Four OEM dumbbell constructions — CPU, TPU, PU and hexagonal rubber — shown as product photographs](/assets/resources/cpu-vs-tpu-vs-rubber-dumbbells/a01-4-cpu-tpu-pu-hex-dumbbell-strip.webp)
 
 ## What PowerBaseFit can confirm today
 
