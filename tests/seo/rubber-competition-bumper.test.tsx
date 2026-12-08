@@ -235,7 +235,7 @@ test("English OEM, guides and case each link to the bumper product in context", 
   const landing = renderToStaticMarkup(await oem.default({ params: Promise.resolve({ slug: "custom-bumper-plates" }) }));
   const links = (html: string) => [...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gu)]
     .filter((match) => match[1] === bumperPath).map((match) => plainText(match[2]));
-  assert.deepEqual(links(landing), ["rubber competition bumper plates with your logo"]);
+  assert.deepEqual(links(landing), ["Rubber competition bumper", "rubber competition bumper plates with your logo"]);
   assert.deepEqual(links(renderToStaticMarkup(project.default())), ["colour-coded competition bumper plates"]);
   for (const [slug, anchor] of [
     ["training-vs-competition-bumper-plates", "our 450 mm rubber competition plates"],

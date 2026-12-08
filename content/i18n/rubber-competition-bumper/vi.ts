@@ -3,7 +3,7 @@ import type { BumperOverride } from "./types";
 
 export const vietnameseBumperOverride: BumperOverride = {
   title: "Bánh tạ bumper cao su thi đấu phi 50, đường kính 450 mm",
-  description: "Bánh tạ bumper cao su đặc: đường kính 450 mm, lõi thép phi 50, sai số dưới 10 g. In chữ FITNESS, chỉ số kg hoặc logo riêng.",
+  description: "Bánh tạ bumper cao su đặc: đường kính 450 mm, lõi thép phi 50, sai số trong 10 g. In chữ FITNESS, chỉ số kg hoặc logo riêng.",
   h1: "Bánh tạ bumper cao su thi đấu – nhận in logo cho phòng gym và đại lý",
   intro: "Dòng bánh tạ bumper kiểu thi đấu dùng thân cao su đặc, đường kính ngoài 450 mm và lỗ tâm 50 mm có lõi thép. Sai lệch so với khối lượng ghi trên bánh nằm trong 10 g, phù hợp để chủ phòng gym, đại lý nhập khẩu và đơn vị đặt hàng theo thương hiệu riêng đưa vào hồ sơ mua hàng.",
   categorySummary: "Bánh tạ cao su đường kính 450 mm, lỗ tâm 50 mm có lõi thép, sai số khối lượng trong 10 g.",
@@ -53,7 +53,7 @@ export const vietnameseBumperOverride: BumperOverride = {
       afterTable: "Bánh tạ màu có số lớn phía trên chữ KG ở hai vị trí chín giờ và ba giờ. Quý khách có thể chọn bản FITNESS, bản chỉ ghi khối lượng hoặc đặt màu riêng.",
     },
     {
-      id: "weight", heading: "Sai số dưới 10 g",
+      id: "weight", heading: "Sai số trong 10 g",
       body: "Khi nghiệm thu, lấy số kg ghi trên bánh làm mốc và đối chiếu với kết quả cân thực tế. Mức chênh lệch nằm trong 10 g. Quý khách có thể ghi cả khối lượng danh định và số cân thực tế vào phiếu kiểm.",
     },
     {

@@ -5762,8 +5762,39 @@ body {
   max-width: 100%;
 }
 
-.bumper-product-sections .localized-table-wrap table {
-  min-width: 360px;
+/* Dark-themed bumper product pages (en / nl / pl / id) inherit light body text.
+   Keep spec-table cells dark on the white table surface (contrast >= 4.5:1). */
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap {
+  background: #fff;
+  color: #17191c;
+}
+
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap td {
+  color: #17191c;
+  border-bottom-color: #d9dcdf;
+}
+
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap caption {
+  color: #3d4249;
+}
+
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap th {
+  background: #202328;
+  color: #fff;
+}
+
+/* Mobile: fit the bumper spec table to its container so no column is clipped at 390 px. */
+@media (max-width: 700px) {
+  .bumper-product-sections .localized-table-wrap table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .bumper-product-sections .localized-table-wrap th,
+  .bumper-product-sections .localized-table-wrap td {
+    overflow-wrap: anywhere;
+  }
 }
 
 .bumper-product-sections :is(ul, ol) {

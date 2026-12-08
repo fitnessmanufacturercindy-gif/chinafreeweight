@@ -50,7 +50,7 @@ export const indonesianBumperOverride: BumperOverride = {
       afterTable: "Angka besar di atas tulisan KG dicetak di posisi pukul sembilan dan tiga. Pilihan standar mencakup cetakan FITNESS dan penanda berat saja. Anda juga dapat mengajukan warna sesuai acuan merek.",
     },
     {
-      id: "branding", heading: "Logo merek sendiri: proof, persetujuan, cetakan, produksi",
+      id: "branding", heading: "Logo merek sendiri: rancangan, persetujuan, cetakan, produksi",
       body: "Siapkan berkas logo saat meminta penawaran. Lama pembuatan cetakan dan biaya cetakan jika ada dikonfirmasi dalam penawaran.",
       steps: ["Pabrik menyiapkan rancangan visual yang memperlihatkan letak dan ukuran logo pada piringan.", "Anda memeriksa dan menyetujui rancangan tersebut.", "Pabrik membuat cetakan berdasarkan rancangan yang disetujui.", "Pabrik memproduksi piringan dengan logo merek Anda."],
     },
