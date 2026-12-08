@@ -20,7 +20,7 @@ This page is the OEM inquiry landing page for **bumper plates**. It is not the g
 |---|---|
 | The overall OEM / private-label program | [OEM](/oem) |
 | The full weight-plate catalog | [Weight plates](/products/weight-plates) |
-| A specific bumper construction already listed | [Rubber bumper](/products/weight-plates/rubber-bumper-plate) · [Rubber competition bumper](/products/weight-plates/rubber-competition-bumper-plate) · [CPU bumper](/products/weight-plates/cpu-bumper-plate) · [CPU color bumper](/products/weight-plates/cpu-color-bumper-plate) · [CPU mini bumper](/products/weight-plates/cpu-mini-bumper-plate) |
+| A specific bumper construction already listed | [Rubber bumper](/products/weight-plates/rubber-bumper-plate) · Rubber competition bumper · [CPU bumper](/products/weight-plates/cpu-bumper-plate) · [CPU color bumper](/products/weight-plates/cpu-color-bumper-plate) · [CPU mini bumper](/products/weight-plates/cpu-mini-bumper-plate) |
 | Rubber-covered plates for general strength work (not bumpers) | [Rubber weight plate](/products/weight-plates/rubber-weight-plate) and the [plates vs bumper plates guide](/resources/weight-plates-vs-bumper-plates-b2b-guide) |
 | How logo methods are chosen | [Custom logo options](/resources/custom-logo-options-dumbbells-weight-plates) |
 | How bumper plates are made, or training vs competition | [How bumper plates are made](/resources/how-are-bumper-plates-made) · [Training vs competition](/resources/training-vs-competition-bumper-plates) |
@@ -54,6 +54,10 @@ Packing — cartons, inner protection, pallets, labels and shipping marks — is
 Tooling or new artwork, if required, should be identified on the quotation, including who holds the tool and how later reorders will repeat the same mark. This page does not publish tooling terms as a standard schedule.
 
 ![Red 25 kg competition bumper plate with stacked 25/KG marks at nine and three o’clock and a steel insert](/assets/oem/custom-bumper-plates/a08-3-red-25kg-bumper-plate-face.webp)
+
+## How a custom logo bumper plate order runs
+
+For [rubber competition bumper plates with your logo](/products/weight-plates/rubber-competition-bumper-plate), we prepare a proof showing the logo position and size. Once you approve it, we open the mold and produce the plates. Mold lead time and any mold fee are confirmed with the quotation.
 
 ## Samples, inspection and lead time
 
