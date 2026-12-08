@@ -57,6 +57,7 @@ export default function LeadAttributionFields({ language }: { language: string }
 
   return (
     <>
+      <input type="hidden" name="website_domain" value="chinafreeweight.com" />
       {Object.entries(attribution).map(([name, value]) => (
         <input key={name} type="hidden" name={name} value={value} />
       ))}
