@@ -30,7 +30,7 @@ const differentiators = [
   "The rubber surface resists wear and scratches, so plates stay presentable in commercial lifting areas. Distributors reorder the range for that reason.",
 ];
 const compareWith = [
-  { slug: "rubber-bumper-plate", difference: "Compare the training-style rubber model when choosing a range for general gym stock." },
+  { slug: "rubber-bumper-plate", difference: "Compare the rubber bumper plate range when choosing stock for general gym use." },
   { slug: "cpu-bumper-plate", difference: "Compare the separate CPU model if your order calls for a different construction." },
 ];
 const faqs = [
@@ -112,7 +112,7 @@ export const englishBumperOverride: BumperOverride = {
       id: "supplier-checklist", heading: "Checklist: comparing bumper plate suppliers", list: checklist,
       links: compareWith.map(({ slug, difference }, index) => ({
         href: `/products/weight-plates/${slug}`,
-        label: index === 0 ? "Rubber training bumper plates" : "CPU bumper plates",
+        label: index === 0 ? "Rubber bumper plates" : "CPU bumper plates",
         description: difference,
       })),
     },
