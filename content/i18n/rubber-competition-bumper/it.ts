@@ -56,7 +56,7 @@ export const italianBumperOverride: BumperOverride = {
     },
     {
       id: "definizione", heading: "Cosa sono i dischi bumper",
-      body: "In un disco di questa serie il corpo è in gomma e il bilanciere passa nell’inserto in acciaio. Il formato competition dà a chi deve attrezzare una zona di pesistica misure e scarto di peso da riportare nel capitolato.",
+      body: "In un disco di questa serie il corpo è in gomma e il bilanciere passa nell’inserto in acciaio. Il formato competition dà a chi deve attrezzare una zona di pesistica misure e scarto di peso da riportare nel capitolato. Per questo la serie viene scelta come dischi pesi palestra da palestre commerciali, distributori e marchi propri.",
     },
     {
       id: "colori", heading: "Dischi bumper colorati: codice colori 5–25 kg", show: ["colours", "gallery"],

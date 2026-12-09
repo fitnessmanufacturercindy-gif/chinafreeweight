@@ -39,7 +39,7 @@ export const polishBumperOverride: BumperOverride = {
   customSections: [
     {
       id: "porownanie", heading: "Talerze bumper czy obciążenia żeliwne/gumowane?",
-      body: "Przy tworzeniu oferty dla siłowni warto zacząć od budowy talerza. W obciążeniu żeliwnym masę nadaje odlew. W wersji gumowanej odlew pokrywa warstwa gumy. W tej serii obciążeń bumperowych korpus jest gumowy, a stalowa tuleja współpracuje z gryfem.\n\n### Co sprawdzić przy porównywaniu dostawców",
+      body: "Przy tworzeniu oferty dla siłowni warto zacząć od budowy talerza. W obciążeniu żeliwnym masę nadaje odlew. W wersji gumowanej odlew pokrywa warstwa gumy. W tej serii obciążeń bumperowych korpus jest gumowy, a stalowa tuleja współpracuje z gryfem. Takie obciążenia bumperowe nadają się do stref podnoszenia ciężarów w siłowniach i do oferty hurtowni.\n\n### Co sprawdzić przy porównywaniu dostawców",
       list: [
         "Proszę sprawdzić w specyfikacji średnicę zewnętrzną, wymiar otworu i budowę tulei.",
         "Warto ustalić, do jakiej masy odnosi się dopuszczalna odchyłka i jak będzie sprawdzana przy odbiorze.",

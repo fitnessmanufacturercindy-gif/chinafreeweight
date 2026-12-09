@@ -18,7 +18,7 @@ export const germanBumperOverride: BumperOverride = {
     "Rote 25-kg-Gummischeibe mit sichtbarem Stahleinsatz und Gewichtsaufdruck",
   ]),
   specs: {
-    caption: "Maße und Ausführung für die technische Freigabe",
+    caption: "Bumper Plates Set 5–25 kg",
     columns: ["Merkmal", "Ausführung"],
     rows: [
       ["Außendurchmesser", "Ø 450 mm im Bereich 5–25 kg"],

@@ -33,6 +33,7 @@ export const spanishBumperOverride: BumperOverride = {
     { question: "¿Para qué sirven?", answer: "Se usan para cargar barras en zonas de halterofilia de gimnasios y centros de entrenamiento. También se pueden incorporar a un catálogo de distribución o de marca propia." },
     { question: "¿De qué material son?", answer: "El cuerpo del disco es de goma maciza y el inserto central es de acero." },
     { question: "¿Qué diámetro tienen?", answer: "El diámetro exterior es de 450 mm en toda la gama de 5 a 25 kg." },
+    { question: "¿Cuánto miden los discos bumper?", answer: "El diámetro exterior es de 450 mm en toda la gama de 5 a 25 kg, y el orificio central mide 50 mm, con inserto de acero." },
     { question: "¿Sirven para una barra olímpica de 50 mm?", answer: "Sí. El orificio de 50 mm está previsto para una manga de barra olímpica de esa medida." },
     { question: "¿Cuánto tarda la aprobación del logo?", answer: "Depende de cuándo confirme usted la vista con la posición y el tamaño del logo. Con su aprobación, se fabrica el molde y después se producen los discos. El plazo del molde y cualquier cargo asociado se confirman con la cotización." },
     { question: "¿Cuál es el pedido mínimo?", answer: "El pedido mínimo se confirma por producto y especificación." },

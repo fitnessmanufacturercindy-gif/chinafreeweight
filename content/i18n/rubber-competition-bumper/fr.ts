@@ -38,7 +38,7 @@ export const frenchBumperOverride: BumperOverride = {
     { question: "Quels sont les Incoterms et les ports utilisés ?", answer: "Nous travaillons généralement en FOB ou EXW. DAP et DDP sont possibles. Les ports habituels sont Qingdao et Tianjin." },
   ],
   customSections: [
-    { id: "definition", heading: "Le disque bumper, c'est quoi ?", body: "En haltérophilie, le bumper se reconnaît à son corps en caoutchouc. Pour équiper un plateau ou constituer une gamme de revente, partez des cotes de la barre et du disque." },
+    { id: "definition", heading: "Le disque bumper, c'est quoi ?", body: "Un disque haltérophilie de type bumper se reconnaît à son corps en caoutchouc. Pour équiper un plateau ou constituer une gamme de revente, partez des cotes de la barre et du disque." },
     {
       id: "logo", heading: "Votre logo sur le disque : de la maquette au moule",
       body: "Indiquez où vous souhaitez faire figurer votre marque. Le délai de réalisation du moule et les éventuels frais d’outillage sont confirmés avec le devis.",

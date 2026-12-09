@@ -52,7 +52,7 @@ export const koreanBumperOverride: BumperOverride = {
     { id: "specifications", heading: "규격표: 지름·구멍·무게 오차", show: ["specs"] },
     {
       id: "colour-by-weight", heading: "역도 원판 색깔별 무게 (5~25kg)", show: ["colours", "gallery"],
-      body: "원판을 정면에서 보면 아홉 시와 세 시 방향에 큰 숫자와 그 아래 KG가 표시됩니다. 기본형은 FITNESS 인쇄형과 중량만 표시한 형식 중에서 고르실 수 있습니다. 브랜드 지정 색상도 협의할 수 있습니다.",
+      body: "바벨 원판을 정면에서 보면 아홉 시와 세 시 방향에 큰 숫자와 그 아래 KG가 표시됩니다. 기본형은 FITNESS 인쇄형과 중량만 표시한 형식 중에서 고르실 수 있습니다. 브랜드 지정 색상도 협의할 수 있습니다.",
     },
     {
       id: "durability", heading: "마모·스크래치에 강한 표면",
@@ -72,7 +72,7 @@ export const koreanBumperOverride: BumperOverride = {
     { id: "faq", heading: "자주 묻는 질문", show: ["faq"] },
     {
       id: "inquiry", heading: "헬스장 납품 및 유통 주문 문의", show: ["inquiry"],
-      body: "중량별 수량과 납품지, 포장 조건을 알려 주십시오. 자체 브랜드 주문이라면 로고 파일과 원하는 색상도 함께 보내 주시면 됩니다.",
+      body: "헬스장 원판을 새로 들이거나 교체하실 때는 중량별 수량과 납품지, 포장 조건을 알려 주십시오. 자체 브랜드 주문이라면 로고 파일과 원하는 색상도 함께 보내 주시면 됩니다.",
       links: [{ href: "/ko/contact", label: "원판 제작 담당자에게 문의하기" }],
     },
   ],

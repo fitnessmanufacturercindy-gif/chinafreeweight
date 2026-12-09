@@ -43,6 +43,7 @@ export const swedishBumperOverride: BumperOverride = {
     },
     {
       id: "matt", heading: "Mått och färgkod 5–25 kg", show: ["specs", "colours", "gallery"],
+      body: "Dessa viktskivor 50mm passar olympiska stänger med 50 mm hylsa, eftersom centrumhålet i stålnavet är 50 mm. Skivornas ytterdiameter är 450 mm.",
       afterTable: "Vikten står till vänster och höger om navet, vid klockan nio och tre, med en stor siffra över KG. Utöver standardfärgerna kan ni välja egna kulörer.",
     },
     {

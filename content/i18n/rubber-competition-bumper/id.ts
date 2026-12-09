@@ -29,6 +29,7 @@ export const indonesianBumperOverride: BumperOverride = {
   },
   colours: ["5 kg — abu-abu", "10 kg — hijau", "15 kg — kuning", "20 kg — biru", "25 kg — merah"],
   faqs: [
+    { question: "Apa itu bumper plate?", answer: "Bumper plate adalah piringan beban untuk barbel dengan badan dari karet padat dan inti baja di lubang tengah. Model competition ini memiliki diameter luar 450 mm dan lubang tengah 50 mm." },
     { question: "Berapa diameter bumper plate 20 kg?", answer: "Diameter luarnya 450 mm." },
     { question: "Berapa ketebalan piringannya?", answer: "Ketebalan dikonfirmasi sesuai spesifikasi piringan yang Anda pesan." },
     { question: "Apa bedanya dengan plat besi?", answer: "Pada piringan ini, karet membentuk badan piringan dan baja digunakan di lubang tengah. Pada plat besi, logam membentuk badan piringan." },

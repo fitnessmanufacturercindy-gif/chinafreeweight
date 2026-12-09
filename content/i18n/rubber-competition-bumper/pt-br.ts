@@ -29,6 +29,7 @@ export const brazilianBumperOverride: BumperOverride = {
   },
   colours: ["5 kg em cinza", "10 kg em verde", "15 kg em amarelo", "20 kg em azul", "25 kg em vermelho"],
   faqs: [
+    { question: "O que é uma anilha bumper?", answer: "É uma anilha para barra olímpica cujo corpo é feito de borracha maciça, com inserto de aço no furo central. Nesta linha de competição, as versões de 5 a 25 kg têm 450 mm de diâmetro externo." },
     { question: "Qual é a diferença entre anilha bumper e emborrachada?", answer: "Nesta bumper, a borracha forma o corpo da peça e o aço fica no inserto central. Na emborrachada de ferro fundido, a borracha reveste o corpo metálico." },
     { question: "Qual é o diâmetro da anilha?", answer: "São 450 mm de diâmetro externo nas versões de 5 a 25 kg." },
     { question: "Serve em barra olímpica?", answer: "Sim. O furo de 50 mm é destinado a barras olímpicas com ponta dessa medida." },
