@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const spanishBumperOverride: BumperOverride = {
@@ -44,6 +44,11 @@ export const spanishBumperOverride: BumperOverride = {
       body: "Si está preparando discos bumper personalizados, envíenos el diseño de su marca y la ubicación que tiene en mente. El plazo del molde y cualquier cargo asociado se confirman con la cotización.",
       steps: ["La fábrica prepara una vista del disco con el tamaño y la posición del logo.", "Usted revisa y confirma el diseño.", "La fábrica prepara el molde una vez aprobado el diseño.", "Con ese molde se producen los discos con su logo."],
       links: [{ href: "/es/blog/logo-personalizado-mancuernas-discos", label: "Opciones para aplicar su marca en mancuernas y discos" }],
+      examples: customLogoExamples([
+        "Disco bumper azul claro de 5 kg con logo personalizado encima y debajo del inserto de acero",
+        "Disco bumper rosa de 10 kg con logo personalizado en una combinación de colores a medida",
+        "Disco bumper naranja de 20 kg con logo personalizado en la parte superior e inferior de la cara",
+      ]),
     },
     { id: "definition", heading: "Qué son los discos bumper y para qué sirven", body: "El cuerpo de goma rodea el inserto que recibe la barra. Para montar una zona de halterofilia en un gimnasio o un box, defina cuántos pares necesita de cada peso y compruebe que las mangas de las barras sean compatibles." },
     { id: "specs", heading: "Medidas y tabla técnica", show: ["specs", "colours", "gallery"], afterTable: "### Colores de los discos de halterofilia\n\nLa cifra grande sobre KG aparece dos veces en la cara del disco, a las nueve y a las tres. Si necesita un color propio, adjunte una referencia en su consulta.", links: [{ href: "/es/blog/grosor-disco-bumper-capacidad-barra", label: "Cómo comprobar cuántos discos caben en la barra" }] },

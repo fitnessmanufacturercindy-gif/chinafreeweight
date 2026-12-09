@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 const minimum = "Die Mindestbestellmenge wird je Produkt und Spezifikation bestätigt.";
@@ -60,6 +60,11 @@ export const germanBumperOverride: BumperOverride = {
       body: "Für Hantelscheiben mit Logo stimmen wir die Gestaltung mit Ihnen ab. Mit dem Angebot bestätigen wir die Dauer des Formenbaus und ob das Werkzeug gesondert berechnet wird.",
       steps: ["Das Werk erstellt eine Ansicht mit Position und Größe Ihres Logos.", "Sie prüfen die Ansicht und geben sie frei.", "Das Werk fertigt die Form nach Ihrer Freigabe.", "Anschließend werden die Scheiben mit Ihrem Logo produziert."],
       links: [{ href: "/de/blog/logo-kurzhanteln-gewichtsscheiben-private-label", label: "Logo-Optionen für Scheiben und Kurzhanteln" }],
+      examples: customLogoExamples([
+        "Hellblaue 5-kg-Bumper-Plate mit individuellem Logo ober- und unterhalb des Stahlkerns",
+        "Rosa 10-kg-Bumper-Plate mit individuellem Logo in kundeneigener Farbgestaltung",
+        "Orangefarbene 20-kg-Bumper-Plate mit individuellem Logo am oberen und unteren Rand der Scheibe",
+      ]),
     },
     { id: "surface", heading: "Oberfläche und Lebensdauer im Studioalltag", body: "Die Gummioberfläche ist verschleiß- und kratzfest. Dadurch behalten die Scheiben auch im laufenden Studiobetrieb ihr gepflegtes Aussehen. Fachhändler bestellen die Ausführung deshalb nach." },
     { id: "shipping", heading: "Lieferung, Muster, Werksaudit", body: `PowerBaseFit fertigt seit 2008 in Shandong, China. ${minimum} Die Bedingungen für kostenlose Muster klären wir mit Ihrer Anfrage. Werksbesuche, Audits und Inspektionen vor dem Versand sind möglich.

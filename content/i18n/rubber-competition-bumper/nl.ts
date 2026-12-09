@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const dutchBumperOverride: BumperOverride = {
@@ -59,6 +59,11 @@ export const dutchBumperOverride: BumperOverride = {
         "Daarna maken we de mal.",
         "Met de mal produceren we de schijven met uw logo.",
       ],
+      examples: customLogoExamples([
+        "Lichtblauwe rubberen bumper plate van 5 kg met een eigen logo boven en onder de stalen kern",
+        "Roze rubberen bumper plate van 10 kg met een eigen logo in een kleurencombinatie op maat",
+        "Oranje rubberen bumper plate van 20 kg met een eigen logo aan de boven- en onderkant",
+      ]),
     },
     {
       id: "rubber", heading: "Waarom slijtvast rubber minder vervanging betekent",

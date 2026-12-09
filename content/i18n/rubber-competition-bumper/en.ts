@@ -1,4 +1,5 @@
 import type { ProductExtras } from "../../../app/products/types";
+import { customLogoExamples } from "./images";
 import type { BumperImage, BumperOverride } from "./types";
 
 const assets = "/assets/products/weight-plates/rubber-competition-bumper";
@@ -103,6 +104,11 @@ export const englishBumperOverride: BumperOverride = {
       body: "For custom logo bumper plates, send your artwork and preferred placement. Mold lead time and any mold fee are confirmed with the quotation. You can also specify custom colours, request KG or LB markings, and choose retail carton or pallet packing.",
       steps,
       links: [{ href: "/resources/custom-logo-options-dumbbells-weight-plates", label: "Logo options for plates and dumbbells" }],
+      examples: customLogoExamples([
+        "Light blue 5 kg rubber bumper plate with a custom logo printed above and below the steel hub",
+        "Pink 10 kg rubber bumper plate with a custom logo and weight marks in a custom colour layout",
+        "Orange 20 kg rubber bumper plate with a custom logo at the top and bottom of the plate face",
+      ]),
     },
     {
       id: "weight-control", heading: "Weight control within 10 g",

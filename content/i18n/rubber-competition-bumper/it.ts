@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const italianBumperOverride: BumperOverride = {
@@ -48,6 +48,11 @@ export const italianBumperOverride: BumperOverride = {
         "Avviamo la produzione dei dischi con il logo approvato.",
       ],
       links: [{ href: "/it/blog/logo-personalizzato-manubri-dischi", label: "Soluzioni per abbinare il logo su dischi e manubri" }],
+      examples: customLogoExamples([
+        "Disco bumper azzurro da 5 kg con logo personalizzato sopra e sotto il mozzo in acciaio",
+        "Disco bumper rosa da 10 kg con logo personalizzato in una combinazione di colori su misura",
+        "Disco bumper arancione da 20 kg con logo personalizzato nella parte superiore e inferiore",
+      ]),
     },
     {
       id: "definizione", heading: "Cosa sono i dischi bumper",

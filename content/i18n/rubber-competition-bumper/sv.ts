@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const swedishBumperOverride: BumperOverride = {
@@ -59,6 +59,11 @@ export const swedishBumperOverride: BumperOverride = {
         "Därefter tar vi fram formen.",
         "Vi tillverkar skivorna med den godkända loggan.",
       ],
+      examples: customLogoExamples([
+        "Ljusblå bumperviktskiva på 5 kg med egen logga ovanför och nedanför stålnavet",
+        "Rosa bumperviktskiva på 10 kg med egen logga i en kundanpassad färgkombination",
+        "Orange bumperviktskiva på 20 kg med egen logga upptill och nedtill på skivan",
+      ]),
     },
     {
       id: "konstruktion", heading: "Helgummi eller gummiklädda viktskivor?",

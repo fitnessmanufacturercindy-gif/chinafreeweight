@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const polishBumperOverride: BumperOverride = {
@@ -65,6 +65,11 @@ export const polishBumperOverride: BumperOverride = {
         "Po akceptacji wykonujemy formę.",
         "Produkujemy talerze z zatwierdzonym logo.",
       ],
+      examples: customLogoExamples([
+        "Jasnoniebieski talerz bumper 5 kg z logo klienta nad i pod stalową tuleją",
+        "Różowy talerz bumper 10 kg z logo klienta w indywidualnej kolorystyce",
+        "Pomarańczowy talerz bumper 20 kg z logo klienta u góry i u dołu talerza",
+      ]),
     },
     {
       id: "powierzchnia", heading: "Odporna na ścieranie powierzchnia",

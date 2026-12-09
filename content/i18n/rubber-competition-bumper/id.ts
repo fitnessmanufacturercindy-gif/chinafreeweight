@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const indonesianBumperOverride: BumperOverride = {
@@ -53,6 +53,11 @@ export const indonesianBumperOverride: BumperOverride = {
       id: "branding", heading: "Logo merek sendiri: rancangan, persetujuan, cetakan, produksi",
       body: "Siapkan berkas logo saat meminta penawaran. Lama pembuatan cetakan dan biaya cetakan jika ada dikonfirmasi dalam penawaran.",
       steps: ["Pabrik menyiapkan rancangan visual yang memperlihatkan letak dan ukuran logo pada piringan.", "Anda memeriksa dan menyetujui rancangan tersebut.", "Pabrik membuat cetakan berdasarkan rancangan yang disetujui.", "Pabrik memproduksi piringan dengan logo merek Anda."],
+      examples: customLogoExamples([
+        "Bumper plate biru muda 5 kg dengan logo merek sendiri di atas dan di bawah inti baja",
+        "Bumper plate merah muda 10 kg dengan logo merek sendiri dalam kombinasi warna sesuai pesanan",
+        "Bumper plate oranye 20 kg dengan logo merek sendiri di bagian atas dan bawah piringan",
+      ]),
     },
     {
       id: "inspection", heading: "Kontrol berat (≤10 g) dan inspeksi",

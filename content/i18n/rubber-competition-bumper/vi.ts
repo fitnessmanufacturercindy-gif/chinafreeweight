@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const vietnameseBumperOverride: BumperOverride = {
@@ -42,6 +42,11 @@ export const vietnameseBumperOverride: BumperOverride = {
       body: "Khi đặt bánh tạ phòng gym theo nhận diện riêng, quý khách gửi tệp logo và nêu vị trí mong muốn. Thời gian làm khuôn và phí khuôn nếu có được xác nhận khi báo giá.",
       steps: ["Nhà máy dựng bản mô phỏng thể hiện vị trí và kích thước logo trên mặt bánh.", "Quý khách đối chiếu với nhận diện thương hiệu và duyệt bản mô phỏng.", "Nhà máy làm khuôn theo bản đã duyệt.", "Nhà máy sản xuất bánh tạ mang logo đã thống nhất."],
       links: [{ href: "/vi/blog/tuy-chinh-logo-ta-tay-banh-ta", label: "Các cách đưa logo lên tạ tay và bánh tạ" }],
+      examples: customLogoExamples([
+        "Bánh tạ bumper xanh nhạt 5 kg in logo riêng phía trên và phía dưới lõi thép",
+        "Bánh tạ bumper hồng 10 kg in logo riêng với phối màu theo yêu cầu",
+        "Bánh tạ bumper cam 20 kg in logo riêng ở phía trên và phía dưới mặt bánh",
+      ]),
     },
     {
       id: "construction", heading: "Bánh tạ bumper khác bánh tạ gang bọc cao su thế nào?",

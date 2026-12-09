@@ -14,6 +14,8 @@ export type BumperSection = {
   list?: string[];
   steps?: string[];
   image?: BumperImage;
+  /** Custom-logo example photos shown as a row under the section content. */
+  examples?: BumperImage[];
   show?: Array<"specs" | "colours" | "gallery" | "faq" | "inquiry">;
   links?: Array<{ href: string; label: string; description?: string }>;
 };

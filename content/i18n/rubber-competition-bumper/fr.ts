@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const frenchBumperOverride: BumperOverride = {
@@ -44,6 +44,11 @@ export const frenchBumperOverride: BumperOverride = {
       body: "Indiquez où vous souhaitez faire figurer votre marque. Le délai de réalisation du moule et les éventuels frais d’outillage sont confirmés avec le devis.",
       steps: ["L’usine prépare une maquette cotée qui montre l’emplacement du logo.", "Vous donnez votre accord sur la maquette.", "L’atelier réalise le moule.", "L’usine fabrique les disques à votre marque."],
       links: [{ href: "/fr/blog/logo-halteres-disques-marque-privee", label: "Options de logo pour disques et haltères" }],
+      examples: customLogoExamples([
+        "Disque bumper bleu clair de 5 kg avec un logo personnalisé au-dessus et au-dessous du moyeu en acier",
+        "Disque bumper rose de 10 kg avec un logo personnalisé dans une combinaison de couleurs sur mesure",
+        "Disque bumper orange de 20 kg avec un logo personnalisé en haut et en bas de la face",
+      ]),
     },
     { id: "colours", heading: "Code couleur des disques d'haltérophilie 5–25 kg", show: ["colours", "gallery"], body: "Avec ou sans la mention FITNESS, la face du disque porte le poids à gauche et à droite, à neuf et trois heures. Le chiffre se détache au-dessus de KG. Pour une gamme à vos couleurs, transmettez-nous votre référence." },
     { id: "specs", heading: "Fiche technique", show: ["specs"], links: [{ href: "/fr/blog/epaisseur-bumper-plate-capacite-barre", label: "Capacité de la barre selon l’épaisseur des disques" }] },

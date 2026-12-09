@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const brazilianBumperOverride: BumperOverride = {
@@ -51,6 +51,11 @@ export const brazilianBumperOverride: BumperOverride = {
       id: "logo", heading: "Anilhas personalizadas com a sua marca: prova, aprovação, molde",
       body: "Envie a arte da sua marca para a fábrica avaliar a aplicação na face da anilha. O prazo do molde e a eventual cobrança pela ferramenta são confirmados na proposta.",
       steps: ["A fábrica monta uma prova com a posição e o tamanho da marca.", "Sua empresa confere e aprova a aplicação.", "Com a aprovação, a fábrica faz o molde.", "A fábrica produz a série de anilhas com a sua marca."],
+      examples: customLogoExamples([
+        "Anilha bumper azul-clara de 5 kg com logo personalizado acima e abaixo do núcleo de aço",
+        "Anilha bumper rosa de 10 kg com logo personalizado em uma combinação de cores sob medida",
+        "Anilha bumper laranja de 20 kg com logo personalizado na parte superior e inferior da face",
+      ]),
     },
     { id: "weight-control", heading: "Precisão de peso", body: "Na hora de pesar a amostra, use a marcação da própria anilha como referência. A diferença entre a leitura da balança e o peso nominal deve ser de até 10 g. Combine esse critério para a conferência do lote antes do embarque." },
     {

@@ -5828,3 +5828,47 @@ body {
 .bumper-product-sections a:not(.primary-button) {
   text-decoration: underline;
 }
+
+.bumper-logo-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 6px;
+}
+
+.bumper-logo-examples figure {
+  margin: 0;
+}
+
+.bumper-logo-examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 560px) {
+  .bumper-logo-examples {
+    gap: 8px;
+  }
+}
+
+.oem-logo-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 32px 0;
+}
+
+.oem-logo-examples figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 14px;
+}
+
+.oem-logo-examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

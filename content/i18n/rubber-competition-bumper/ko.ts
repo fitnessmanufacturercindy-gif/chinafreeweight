@@ -1,4 +1,4 @@
-import { bumperImages } from "./images";
+import { bumperImages, customLogoExamples } from "./images";
 import type { BumperOverride } from "./types";
 
 export const koreanBumperOverride: BumperOverride = {
@@ -43,6 +43,11 @@ export const koreanBumperOverride: BumperOverride = {
       body: "여러 지점에 같은 로고를 적용할 계획이라면 주문 문의 시 로고 파일과 원하는 배치부터 보내 주십시오. 금형 제작 기간과 금형 비용 발생 여부는 견적과 함께 확인합니다.",
       steps: ["원판에 들어갈 로고의 위치와 크기를 시안에 표시합니다.", "시안을 검토하신 뒤 승인해 주십시오.", "승인된 시안을 기준으로 공장에서 금형을 제작합니다.", "확정된 로고를 적용해 원판을 생산합니다."],
       links: [{ href: "/ko/blog/custom-logo-dumbbells-weight-plates", label: "덤벨과 원판에 로고를 적용하는 방법" }],
+      examples: customLogoExamples([
+        "스틸 허브 위아래에 자체 로고를 인쇄한 하늘색 5kg 고무 범퍼 원판",
+        "주문 색상 조합으로 자체 로고를 인쇄한 분홍색 10kg 고무 범퍼 원판",
+        "원판 윗부분과 아랫부분에 자체 로고를 인쇄한 주황색 20kg 고무 범퍼 원판",
+      ]),
     },
     { id: "specifications", heading: "규격표: 지름·구멍·무게 오차", show: ["specs"] },
     {

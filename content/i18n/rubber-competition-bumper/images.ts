@@ -20,3 +20,20 @@ export function bumperImages(heroAlt: string, galleryAlts: readonly [string, str
   }));
   return { hero, gallery };
 }
+
+const customLogoSamples = [
+  ["custom-logo-light-blue", "custom-logo-bumper-plate-5kg-light-blue-customer-sample.webp"],
+  ["custom-logo-pink", "custom-logo-bumper-plate-10kg-pink-customer-sample.webp"],
+  ["custom-logo-orange", "custom-logo-bumper-plate-20kg-orange-customer-sample.webp"],
+] as const;
+
+/** Customer custom-logo plates (use approved by the owner, 2026-12-09). Alt text never names the customer's brand. */
+export function customLogoExamples(alts: readonly [string, string, string]): BumperImage[] {
+  return customLogoSamples.map(([id, file], index) => ({
+    id,
+    src: `${assets}/${file}`,
+    alt: alts[index],
+    width: 900,
+    height: 1195,
+  }));
+}
