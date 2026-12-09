@@ -23,7 +23,7 @@ const specs = [
   { label: "Standard prints", value: "FITNESS or kg only" },
 ];
 const sizeTable = {
-  caption: "kg bumper plates specifications",
+  caption: "Specifications for kg bumper plates, 5–25 kg",
   columns: ["Specification", "Details"],
   rows: specs.map(({ label, value }) => [label, value]),
 };
@@ -36,7 +36,7 @@ const compareWith = [
 ];
 const faqs = [
   { question: "What diameter are these bumper plates?", answer: "The outer diameter is 450 mm across the 5–25 kg range. The centre hole is 50 mm with a steel hub." },
-  { question: "Are all Olympic bumper plates the same diameter?", answer: "Every plate from 5–25 kg has a 450 mm outer diameter and a 50 mm center hole." },
+  { question: "Are all Olympic bumper plates the same diameter?", answer: "This range is made that way: every plate from 5–25 kg has a 450 mm outer diameter and a 50 mm centre hole." },
   { question: "What are the plates made of?", answer: "The plate body is solid rubber, with a steel insert at the centre." },
   { question: "How accurate is the weight?", answer: "Weight deviation is within 10 g of the marked weight." },
   { question: "What is the difference between competition and training bumper plates?", answer: "Use this competition-style range when a shared outer diameter and a stated weight tolerance matter to your order. Compare training models by their own dimensions, hub and weight tolerance." },
@@ -98,7 +98,7 @@ export const englishBumperOverride: BumperOverride = {
     { id: "surface", heading: "Why distributors reorder: a surface that resists wear and scratches", body: differentiators[0] },
     {
       id: "colour-code", heading: "Colour code 5–25 kg", show: ["colours", "gallery"],
-      body: "### Standard prints: FITNESS or kg only\n\nThe weight appears at nine and three o’clock on the face, as a large number above KG. Custom colours are available. Distributors often list this range among olympic bumper plates for commercial lifting areas.",
+      body: "### Standard prints: FITNESS or kg only\n\nThe weight appears at nine and three o’clock on the face, as a large number above KG. Custom colours are available.",
     },
     {
       id: "custom-logo", heading: "Your logo on the plate: proof, approval, mold, production",
@@ -133,7 +133,7 @@ export const englishBumperOverride: BumperOverride = {
     },
     {
       id: "request-quote", heading: "Request a wholesale or bulk quote", show: ["inquiry"],
-      body: "Send your quantities by weight, logo artwork, packing requirements and destination to PowerBaseFit, your bumper plate manufacturer.",
+      body: "These olympic bumper plates are available for wholesale and bulk orders, with custom colours and your own logo. Send your quantities by weight, logo artwork, packing requirements and destination to PowerBaseFit, your bumper plate manufacturer.",
       links: [{ href: "/contact", label: "Contact PowerBaseFit" }],
     },
   ],

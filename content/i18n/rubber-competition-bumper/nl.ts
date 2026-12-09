@@ -16,7 +16,7 @@ export const dutchBumperOverride: BumperOverride = {
     "Rode 25 kg rubberen bumper plate met stalen kern van 50 mm",
   ]),
   specs: {
-    caption: "Bumper plates set 5–25 kg",
+    caption: "Maten en gewichten voor uw assortiment",
     columns: ["Kenmerk", "Uitvoering"],
     rows: [
       ["Buitendiameter", "450 mm"],
@@ -48,7 +48,7 @@ export const dutchBumperOverride: BumperOverride = {
     },
     {
       id: "specificaties", heading: "Specificaties en kleurcode", show: ["specs", "colours", "gallery"],
-      body: "Deze halterschijven 50mm passen op olympische halterstangen: de boring in de stalen kern is 50 mm, de buitendiameter van de schijven is 450 mm.",
+      body: "Deze halterschijven met een boring van 50 mm passen op olympische halterstangen; de buitendiameter is 450 mm. U kunt deze bumper plates set van 5 tot 25 kg per gewicht in de gewenste aantallen bestellen.",
       afterTable: "Met de vaste kleuren herkent uw personeel het gewicht wanneer het schijven uit het rek haalt. Voor een serie in uw huisstijl kunt u andere kleuren laten maken.",
     },
     {

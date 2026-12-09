@@ -18,7 +18,7 @@ export const germanBumperOverride: BumperOverride = {
     "Rote 25-kg-Gummischeibe mit sichtbarem Stahleinsatz und Gewichtsaufdruck",
   ]),
   specs: {
-    caption: "Bumper Plates Set 5–25 kg",
+    caption: "Maße und Ausführung für die technische Freigabe",
     columns: ["Merkmal", "Ausführung"],
     rows: [
       ["Außendurchmesser", "Ø 450 mm im Bereich 5–25 kg"],
@@ -43,7 +43,7 @@ export const germanBumperOverride: BumperOverride = {
   ],
   customSections: [
     { id: "definition", heading: "Kurz erklärt: Was sind Bumper Plates?", body: "Bumper Plates sind Hantelscheiben mit einem tragenden Gummikörper. Bei der Ausstattung von Gewichtheberbereichen und bei der Sortimentsfreigabe im Fachhandel sollten Sie bei Olympia-Hantelscheiben die Aufnahme und den Außendurchmesser im Datenblatt abgleichen." },
-    { id: "specs", heading: "Technische Daten", show: ["specs", "colours", "gallery"], body: "In der Standardausführung steht links und rechts auf der Vorderseite der Scheibe, auf neun und drei Uhr, die große Gewichtszahl über KG. Sie können Sonderfarben abstimmen." },
+    { id: "specs", heading: "Technische Daten", show: ["specs", "colours", "gallery"], body: "In der Standardausführung steht links und rechts auf der Vorderseite der Scheibe, auf neun und drei Uhr, die große Gewichtszahl über KG. Sie können Sonderfarben abstimmen. Das Bumper Plates Set umfasst die Gewichte 5, 10, 15, 20 und 25 kg." },
     { id: "weight-control", heading: "Gewichtstoleranz: was „max. 10 g“ für die Abnahme bedeutet", body: "Für die Abnahme zählt der Abstand zwischen Waagenanzeige und aufgedrucktem Nenngewicht. Halten Sie die Grenze von 10 g in der Bestellspezifikation fest und verwenden Sie dieselbe Bezugsgröße bei der Musterprüfung und der Kontrolle vor dem Versand." },
     {
       id: "comparison", heading: "Gummierte Hantelscheiben oder Bumper Plates?",
