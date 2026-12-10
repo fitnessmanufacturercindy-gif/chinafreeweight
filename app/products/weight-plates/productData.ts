@@ -1,3 +1,4 @@
+import { englishBumperProduct } from "../../../content/i18n/rubber-competition-bumper/en";
 import type { ProductExtras } from "../types";
 
 export type WeightPlateProduct = ProductExtras & {
@@ -164,13 +165,7 @@ export const weightPlateProducts: WeightPlateProduct[] = [
     range: "Color KG competition plate sets",
     type: "Rubber competition bumper plate",
     image: "/assets/products/weight-plates/rubber-competition-bumper/rubber-competition-bumper-plate-main.webp",
-    copy: "A color rubber competition bumper plate set for Olympic lifting zones, commercial gym projects, and branded strength training areas.",
-    material: "Rubber bumper plate body with color-coded weight recognition, metal center insert, and molded surface details for barbell training.",
-    process: "Production includes rubber material preparation, color control, plate molding, center insert fitting, weight marking inspection, and export packing.",
-    features: ["Color-coded KG weight system", "Rubber bumper construction for training areas", "Metal center insert for Olympic barbell loading"],
-    applications: ["Commercial gym Olympic lifting zones", "Functional training studios", "Distributor color bumper plate lines"],
-    oemOptions: ["Custom logo", "Custom color matching", "KG or LB marking options", "Retail carton and pallet packing"],
-    buyerNotes: "Best for buyers who need a visible color bumper plate line for gym floor organization, private label programs, and commercial gym supply."
+    ...englishBumperProduct
   },
   {
     slug: "cast-iron-weight-plate",

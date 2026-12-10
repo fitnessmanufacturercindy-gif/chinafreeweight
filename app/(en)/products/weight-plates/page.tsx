@@ -1,3 +1,4 @@
+import { bumperSlug } from "../../../../content/i18n/rubber-competition-bumper";
 import TrustStrip from "../../../components/TrustStrip";
 ﻿import { siteUrl } from "../../../site";
 import WhatsAppButton from "../../../components/WhatsAppButton";
@@ -180,7 +181,7 @@ export default function WeightPlatesPage() {
                   <a href={`/products/weight-plates/${product.slug}`}>{product.name}</a>
                 </h3>
                 <strong>{product.range}</strong>
-                <p>{product.copy}</p>
+                <p>{product.slug === bumperSlug ? "Colour-coded rubber competition plates with a 450 mm outer diameter, a 50 mm steel hub and weight deviation within 10 g." : product.copy}</p>
                 <a href={`/products/weight-plates/${product.slug}`}>
                   View details <ArrowRight size={16} />
                 </a>

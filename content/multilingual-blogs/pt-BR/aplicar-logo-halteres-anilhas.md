@@ -56,6 +56,8 @@ O custo está no ferramental. Insert ou molde pode exigir MOQ, amostra e prazo. 
 
 Antes de cortar molde, aprove desenho dimensionado. Confirme propriedade, armazenamento, identificação, manutenção e quantidade de ferramentas na faixa.
 
+Para ver como a posição e o tamanho da marca são aprovados antes de fazer o molde, consulte as [anilhas bumper produzidas com a sua marca](/pt/produtos/anilhas/anilha-bumper-competicao).
+
 ## Impressão e preenchimento
 
 Tampografia transfere imagem a certas superfícies curvas. Serigrafia atende áreas adequadas. Tinta pode preencher detalhe moldado ou gravado. Substrato define tinta, tratamento e cura.

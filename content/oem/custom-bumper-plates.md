@@ -55,6 +55,16 @@ Tooling or new artwork, if required, should be identified on the quotation, incl
 
 ![Red 25 kg competition bumper plate with stacked 25/KG marks at nine and three o’clock and a steel insert](/assets/oem/custom-bumper-plates/a08-3-red-25kg-bumper-plate-face.webp)
 
+## How a custom logo bumper plate order runs
+
+For [rubber competition bumper plates with your logo](/products/weight-plates/rubber-competition-bumper-plate), we prepare a proof showing the logo position and size. Once you approve it, we open the mold and produce the plates. Mold lead time and any mold fee are confirmed with the quotation.
+
+![Light blue 5 kg rubber bumper plate with a custom logo printed above and below the steel hub](/assets/products/weight-plates/rubber-competition-bumper/custom-logo-bumper-plate-5kg-light-blue-customer-sample.webp)
+
+![Pink 10 kg rubber bumper plate with a custom logo and weight marks in a custom colour layout](/assets/products/weight-plates/rubber-competition-bumper/custom-logo-bumper-plate-10kg-pink-customer-sample.webp)
+
+![Orange 20 kg rubber bumper plate with a custom logo at the top and bottom of the plate face](/assets/products/weight-plates/rubber-competition-bumper/custom-logo-bumper-plate-20kg-orange-customer-sample.webp)
+
 ## Samples, inspection and lead time
 
 Free samples are available. Sample terms are confirmed with the inquiry; this page does not state who pays freight or how many pieces are supplied. Approve the construction, color, logo, markings and packing together, in writing, before mass production. The [sample approval process](/resources/oem-free-weight-sample-approval-process) is the step-by-step record. A sample does not replace a [pre-shipment inspection](/resources/pre-shipment-inspection-dumbbells-weight-plates) of the finished order.

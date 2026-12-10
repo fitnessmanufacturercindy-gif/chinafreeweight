@@ -56,6 +56,8 @@ Exige herramienta. Un inserto puede implicar coste, MOQ y preparación. Diferent
 
 Apruebe plano dimensionado y defina propiedad, almacenamiento, identificación, mantenimiento y herramientas necesarias.
 
+Para ver cómo se aprueba la posición del diseño antes de fabricar el molde, consulte los [discos bumper con logo aprobado antes de producción](/es/productos/discos-de-peso/disco-bumper-competicion).
+
 ## Impresión y relleno de color
 
 La tampografía puede transferir diseños a ciertas curvas. La serigrafía sirve para geometría adecuada. La pintura puede rellenar relieve. Sustrato define tinta, tratamiento y curado.

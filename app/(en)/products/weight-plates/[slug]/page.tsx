@@ -1,3 +1,6 @@
+import { bumperPath, getBumperOverride, withBumperOverride } from "../../../../../content/i18n/rubber-competition-bumper";
+import { contentRepository } from "../../../../../lib/content/repository";
+import BumperProductSections from "../../../../components/BumperProductSections";
 import ProductQuoteForm, { ProductQuoteLink } from "../../../../components/ProductQuoteForm";
 import TrustStrip from "../../../../components/TrustStrip";
 ﻿import WhatsAppButton from "../../../../components/WhatsAppButton";
@@ -11,7 +14,7 @@ import { ProductComparison, ProductFaqJsonLd, ProductGallery, ProductQuickAnswer
 import { siteUrl, sourcingFacts } from "../../../../site";
 import { getWeightPlateProduct, weightPlateProducts } from "../../../../products/weight-plates/productData";
 import { getEnglishPageMetadata } from "../../../../../lib/seo/english-alternates";
-import { buildProductPageJsonLd } from "../../../../../lib/seo/schema";
+import { asJsonLdDocument, buildLocalizedSchemaGraph, buildProductPageJsonLd } from "../../../../../lib/seo/schema";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -31,6 +34,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return {};
   }
 
+  const override = getBumperOverride(`/products/weight-plates/${slug}`, "en");
+  if (override) {
+    return {
+      title: override.title,
+      description: override.description,
+      ...getEnglishPageMetadata(bumperPath)
+    };
+  }
+
   return {
     title: `Weight Plates Manufacturer | ${product.name}`,
     description: `${product.name} from PBF weight plates manufacturer. ${product.copy} OEM customization, commercial gym plates, and global supply for Europe, USA, Middle East, and South America.`,
@@ -48,13 +60,15 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
 
   const related = nextSiblingProducts(weightPlateProducts, product.slug, (item) => item.slug);
   const productUrl = `${siteUrl}/products/weight-plates/${product.slug}`;
+  const override = getBumperOverride(`/products/weight-plates/${slug}`, "en");
+  const bumperContent = override && contentRepository.resolvePublishedPath("en", bumperPath);
   const faqs = product.faqs?.length ? product.faqs : [
     { question: "What is the MOQ for this weight plate?", answer: sourcingFacts.moq },
     { question: "How do you control plate quality?", answer: sourcingFacts.quality },
     { question: "How are weight plates packed?", answer: sourcingFacts.packaging },
     { question: "What is the production lead time?", answer: sourcingFacts.leadTime }
   ];
-  const jsonLd = buildProductPageJsonLd({
+  const jsonLd = bumperContent ? asJsonLdDocument(buildLocalizedSchemaGraph(withBumperOverride(bumperContent), siteUrl)) : buildProductPageJsonLd({
     url: productUrl,
     name: product.name,
     description: product.copy,
@@ -62,11 +76,14 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
     inLanguage: "en"
   });
 
+  const name = override?.h1 ?? product.name;
+  const RelatedHeading = override ? "h3" : "h2";
+
   return <>
-    <WhatsAppButton catalog message={catalogWhatsAppMessage(product.name, productUrl)} productName={product.name} />
-    <main className="product-page">
+    <WhatsAppButton catalog message={catalogWhatsAppMessage(name, productUrl)} productName={name} />
+    <main className="product-page" data-bumper-page={override ? "en" : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      {product.faqs?.length ? <ProductFaqJsonLd faqs={faqs} /> : null}
+      {!override && product.faqs?.length ? <ProductFaqJsonLd faqs={faqs} /> : null}
       <header className="products-header">
         <a className="products-brand" href="/">
           <img src="/assets/logo-readable.webp" alt="PowerBaseFit" />
@@ -85,14 +102,14 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
 
       <section className="product-detail-hero">
         <div className="product-detail-media">
-          <img src={product.image} alt={`${product.name} for commercial gym plates`} width={900} height={700} loading="eager" fetchPriority="high" decoding="async" />
+          <img src={product.image} alt={override?.hero.alt ?? `${product.name} for commercial gym plates`} width={override?.hero.width ?? 900} height={override?.hero.height ?? 700} loading="eager" fetchPriority="high" decoding="async" />
         </div>
         <div className="product-detail-copy">
           <a className="breadcrumb-link" href="/products/weight-plates">
             Weight Plates / {product.type}
           </a>
-          <h1>{product.name}</h1>
-          <p>{product.copy}</p>
+          <h1>{name}</h1>
+          <p>{override?.intro ?? product.copy}</p>
           <div className="product-detail-specs">
             <div>
               <span>Plate range</span>
@@ -108,7 +125,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
             </div>
           </div>
           <div className="hero-actions">
-            <ProductQuoteLink name={product.name} showLeadTime />
+            <ProductQuoteLink name={name} showLeadTime />
             <a className="secondary-button" href="/products/weight-plates">
               Back to Weight Plates
             </a>
@@ -117,6 +134,9 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
       </section>
       <TrustStrip />
 
+      {override ? <BumperProductSections override={override} path={bumperPath} inquiry={
+        <ProductQuoteForm name={name} canonical={productUrl} headingLevel="h3" />
+      } /> : <>
       <ProductSpecifications specs={product.specs} />
       <div className="products-section product-quote-actions"><ProductQuoteLink name={product.name} /></div>
       <ProductQuoteForm name={product.name} canonical={productUrl} />
@@ -266,11 +286,13 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
         </div>
       </section>
 
+      </>}
+
       <section className="products-section related-products">
         <div className="section-heading-wide">
           <div>
             <span>Related weight plates</span>
-            <h2>More Weight Plates products</h2>
+            <RelatedHeading>More Weight Plates products</RelatedHeading>
           </div>
           <p>
             Continue comparing plate styles before sending your final product
@@ -298,7 +320,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
         </div>
       </section>
 
-      <section className="product-final-cta">
+      {override ? null : <section className="product-final-cta">
         <span>Product quotation</span>
         <h2>Send requirements for {product.name}</h2>
         <p>
@@ -312,7 +334,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
             Back to Weight Plates
           </a>
         </div>
-      </section>
+      </section>}
     </main>
   </>;
 }
