@@ -5735,3 +5735,140 @@ body {
 .inquiry-status a {
   color: inherit;
 }
+
+.bumper-product-sections {
+  min-width: 0;
+  max-width: 880px;
+}
+
+.product-page .bumper-product-sections {
+  width: min(880px, calc(100% - 36px));
+  margin: 48px auto;
+}
+
+.bumper-product-sections > section {
+  margin-bottom: 38px;
+}
+
+.bumper-product-sections h2 {
+  margin-bottom: 12px;
+}
+
+.bumper-product-sections p + p {
+  margin-top: 12px;
+}
+
+.bumper-product-sections .localized-table-wrap {
+  max-width: 100%;
+}
+
+/* Dark-themed bumper product pages (en / nl / pl / id) inherit light body text.
+   Keep spec-table cells dark on the white table surface (contrast >= 4.5:1). */
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap {
+  background: #fff;
+  color: #17191c;
+}
+
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap td {
+  color: #17191c;
+  border-bottom-color: #d9dcdf;
+}
+
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap caption {
+  color: #3d4249;
+}
+
+:is(.product-page, [data-page-family="product-detail"]) .bumper-product-sections .localized-table-wrap th {
+  background: #202328;
+  color: #fff;
+}
+
+/* Mobile: fit the bumper spec table to its container so no column is clipped at 390 px. */
+@media (max-width: 700px) {
+  .bumper-product-sections .localized-table-wrap table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .bumper-product-sections .localized-table-wrap th,
+  .bumper-product-sections .localized-table-wrap td {
+    overflow-wrap: anywhere;
+  }
+}
+
+.bumper-product-sections :is(ul, ol) {
+  padding-inline-start: 24px;
+}
+
+.bumper-colours {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 16px 0;
+}
+
+.bumper-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(135px, 100%), 1fr));
+  gap: 12px;
+}
+
+.bumper-gallery img, .bumper-inline-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.bumper-inline-image {
+  max-width: 240px;
+}
+
+.bumper-product-sections a:not(.primary-button) {
+  text-decoration: underline;
+}
+
+.bumper-logo-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 6px;
+}
+
+.bumper-logo-examples figure {
+  margin: 0;
+}
+
+.bumper-logo-examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 560px) {
+  .bumper-logo-examples {
+    gap: 8px;
+  }
+}
+
+.oem-logo-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 32px 0;
+}
+
+.oem-logo-examples figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 14px;
+}
+
+.oem-logo-examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

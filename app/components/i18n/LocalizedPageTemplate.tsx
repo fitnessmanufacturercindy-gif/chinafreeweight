@@ -5,12 +5,14 @@ import { siteUrl } from "../../site";
 import { categoryProductLinks, relatedProductLinks } from "../../../lib/content/internal-links";
 import { BlogIndexLinks, BlogRelatedLinks, InternalLinkList, ProjectLinkList } from "./InternalLinkLists";
 import { pageCopy } from "./localized-page-copy";
-import { canLinkToBlogPath } from "../../resources/blog-links";
+import { renderLocalizedMarkdown } from "./renderLocalizedMarkdown";
+import { getBumperOverride } from "../../../content/i18n/rubber-competition-bumper";
+import BumperProductSections from "../BumperProductSections";
 import { contentRepository } from "../../../lib/content/repository";
 import type { PublishedContent } from "../../../lib/content/types";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { Fragment, type ReactNode } from "react";
+import { Fragment } from "react";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { InquiryDirectContact } from "../forms/InquiryContact";
 import LocalizedInquiryForm from "./LocalizedInquiryForm";
@@ -27,80 +29,6 @@ function tableRows(value: unknown): string[][] {
   return Array.isArray(value) && value.every((row) => Array.isArray(row) && row.every((cell) => typeof cell === "string"))
     ? value
     : [];
-}
-
-function inlineFormat(text: string, publicPath: string): ReactNode {
-  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
-  return parts.map((part, index) => {
-    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-    if (link && !canLinkToBlogPath(link[2], publicPath)) return link[1];
-    if (link) return <a key={`${index}-${link[2]}`} href={link[2]}>{link[1]}</a>;
-    if (part.startsWith("**") && part.endsWith("**")) return <strong key={index}>{part.slice(2, -2)}</strong>;
-    return part;
-  });
-}
-
-function parseTableRow(line: string) {
-  return line.replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim());
-}
-
-function renderLocalizedMarkdown(markdown: string, publicPath: string): ReactNode[] {
-  const format = (text: string) => inlineFormat(text, publicPath);
-  const lines = markdown.split("\n");
-  const output: ReactNode[] = [];
-  let index = 0;
-  while (index < lines.length) {
-    const line = lines[index].trim();
-    if (!line) { index += 1; continue; }
-    if (line.startsWith("### ")) {
-      output.push(<h3 key={`h3-${index}`}>{format(line.slice(4))}</h3>);
-      index += 1;
-      continue;
-    }
-    if (line.startsWith("| ") && /^\|?\s*:?-+/.test(lines[index + 1]?.trim() ?? "")) {
-      const headers = parseTableRow(line);
-      index += 2;
-      const rows: string[][] = [];
-      while (index < lines.length && lines[index].trim().startsWith("|")) {
-        rows.push(parseTableRow(lines[index].trim()));
-        index += 1;
-      }
-      output.push(
-        <div className="localized-table-wrap" key={`table-${index}`}>
-          <table><thead><tr>{headers.map((header) => <th scope="col" key={header}>{format(header)}</th>)}</tr></thead>
-            <tbody>{rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{format(cell)}</td>)}</tr>)}</tbody>
-          </table>
-        </div>
-      );
-      continue;
-    }
-    if (line.startsWith("- ")) {
-      const items: string[] = [];
-      while (index < lines.length && lines[index].trim().startsWith("- ")) {
-        items.push(lines[index].trim().slice(2));
-        index += 1;
-      }
-      output.push(<ul className="localized-checklist" key={`ul-${index}`}>{items.map((item) => <li key={item}>{format(item)}</li>)}</ul>);
-      continue;
-    }
-    if (/^\d+\. /.test(line)) {
-      const items: string[] = [];
-      while (index < lines.length && /^\d+\. /.test(lines[index].trim())) {
-        items.push(lines[index].trim().replace(/^\d+\. /, ""));
-        index += 1;
-      }
-      output.push(<ol key={`ol-${index}`}>{items.map((item) => <li key={item}>{format(item)}</li>)}</ol>);
-      continue;
-    }
-    const paragraph = [line];
-    index += 1;
-    while (index < lines.length && lines[index].trim() && !/^(### |\| |- |\d+\. )/.test(lines[index].trim())) {
-      paragraph.push(lines[index].trim());
-      index += 1;
-    }
-    output.push(<p key={`p-${index}`}>{format(paragraph.join(" "))}</p>);
-  }
-  return output;
 }
 
 function articleImage(
@@ -136,12 +64,14 @@ function articleImage(
 
 export default function LocalizedPageTemplate({ content }: { content: PublishedContent }) {
   const { entity, version } = content;
+  const override = getBumperOverride(entity.versions.en?.publicPath, version.locale);
   const breadcrumbs = version.schemaData.breadcrumbs ?? [];
   const locale = version.locale === "en" ? "en" : version.locale === "ar" ? "ar" : version.locale === "pl" ? "pl" : version.locale === "id" ? "id" : version.locale === "ko" ? "ko" : version.locale === "it" ? "it" : version.locale === "sv" ? "sv" : version.locale === "vi" ? "vi" : version.locale === "fr" ? "fr" : version.locale === "de" ? "de" : version.locale === "es" ? "es" : "pt-BR";
   const text = pageCopy[locale];
   const extra = version.schemaData.extra ?? {};
   const eyebrow = typeof extra.eyebrow === "string" ? extra.eyebrow : text.eyebrow;
   const contactPath = typeof extra.contactPath === "string" ? extra.contactPath : text.contactPath;
+  const heroCtaLabel = typeof extra.heroCtaLabel === "string" ? extra.heroCtaLabel : text.quote;
   const ctaTitle = typeof extra.ctaTitle === "string" ? extra.ctaTitle : text.finalTitle;
   const ctaText = typeof extra.ctaText === "string" ? extra.ctaText : text.finalText;
   const ctaLabel = typeof extra.ctaLabel === "string" ? extra.ctaLabel : text.finalLink;
@@ -159,7 +89,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
   const inlineImagePositions = entity.type === "case" ? [2, 5, 8, 11] : [3, 7, 11, 12];
 
   return (
-    <main className="localized-page">
+    <main className="localized-page" data-bumper-page={override ? version.locale : undefined}>
       <article>
         {breadcrumbs.length > 1 ? (
           <nav className="localized-breadcrumbs" aria-label={text.breadcrumb}>
@@ -169,9 +99,9 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
         <header className="localized-hero">
           <p className="eyebrow">{eyebrow}</p>
           <h1>{version.h1}</h1>
-          <p>{version.description}</p>
+          <p>{override?.intro ?? version.description}</p>
           <div className="localized-hero-actions">
-            {isProduct ? <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" showLeadTime /> : <a className="primary-cta" href={contactPath}>{text.quote}</a>}
+            {isProduct ? <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" showLeadTime /> : <a className="primary-cta" href={contactPath}>{heroCtaLabel}</a>}
             <LanguageSwitcher contentId={entity.id} currentLocale={version.locale} />
           </div>
           <div className="localized-editorial-meta">
@@ -185,6 +115,12 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
         {version.images[0] ? articleImage(version.images[0], "localized-feature-image", true) : null}
 
         <div className="localized-content">
+          {override ? <>
+            <BumperProductSections override={override} path={version.publicPath} inquiry={
+              <ProductQuoteForm name={version.h1} canonical={sitemapPageUrl(version.publicPath, siteUrl)} locale={version.locale} headingLevel="h3" />
+            } />
+            <InternalLinkList heading={text.related} links={relatedProductLinks(content)} headingLevel="h3" />
+          </> : <>
           {isProduct && specsIndex === -1 ? quoteSection : null}
           {version.body.map((block, blockIndex) => (
             <Fragment key={block.id}>
@@ -223,7 +159,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           ) : null}
           {entity.type === "projects" || entity.type === "case" ? <ProjectLinkList content={content} /> : null}
           {entity.type === "blog_index" ? <BlogIndexLinks version={version} /> : null}
-          {entity.type === "blog" ? <BlogRelatedLinks locale={version.locale} entity={entity} /> : null}
+          {entity.type === "blog" ? <BlogRelatedLinks locale={version.locale} entity={entity} headingLevel={extra.relatedHeadingLevel === "h3" ? "h3" : "h2"} /> : null}
 
           {version.internalLinks.length ? (
             <section className="localized-related" aria-labelledby={`${entity.id}-related`}>
@@ -249,6 +185,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
             <p>{ctaText}</p>
             {isProduct ? <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" showLeadTime /> : <a className="primary-cta" href={contactPath}>{ctaLabel}</a>}
           </section>
+          </>}
         </div>
       </article>
     </main>

@@ -54,6 +54,8 @@ Anilhas de competição ou “competition style” são direcionadas a clubes de
 
 O conjunto central acrescenta usinagem, montagem e pontos de inspeção. Ele pode melhorar a apresentação e o encaixe, mas precisa ser avaliado quanto a material, acabamento, fixação, corrosão e movimento entre cubo e corpo.
 
+Se o seu critério de compra inclui medidas definidas e tolerância de peso, use como referência estas [anilhas de competição com diâmetro de 450 mm](/pt/produtos/anilhas/anilha-bumper-competicao).
+
 ## Construção, cubo e encaixe
 
 Modelos de treino podem usar um inserto menor travado ao corpo. Modelos de competição frequentemente usam um conjunto de cubo de várias peças. Em ambos, o furo central deve encaixar na manga da barra sem folga excessiva e sem dificultar a carga.

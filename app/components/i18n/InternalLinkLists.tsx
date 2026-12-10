@@ -19,13 +19,14 @@ export function relatedProductHeading(locale: InternalLocale): string {
   return locale === "nl" ? dutchCatalogLabel : relatedHeading(locale);
 }
 
-export function InternalLinkList({ heading, links }: { heading: string; links: InternalLink[] }) {
+export function InternalLinkList({ heading, links, headingLevel = "h2" }: { heading: string; links: InternalLink[]; headingLevel?: "h2" | "h3" }) {
   if (!links.length) return null;
+  const Heading = headingLevel;
   return (
     <section className="internal-link-list">
-      <h2>{heading}</h2>
+      <Heading>{heading}</Heading>
       <ul>
-        {links.map(({ href, label }) => <li key={href}><a href={href}>{label}</a></li>)}
+        {links.map(({ href, label, description }) => <li key={href}><a href={href}>{label}</a>{description ? <p>{description}</p> : null}</li>)}
       </ul>
     </section>
   );
@@ -58,7 +59,7 @@ export function ProjectHomeBreadcrumb({ version }: { version: LocalizedContentVe
   );
 }
 
-export function BlogRelatedLinks(props: { locale: InternalLocale; className?: string } & (
+export function BlogRelatedLinks(props: { locale: InternalLocale; className?: string; headingLevel?: "h2" | "h3" } & (
   { entity: ContentEntity } | { englishPath: string }
 )) {
   const { locale } = props;
@@ -67,8 +68,8 @@ export function BlogRelatedLinks(props: { locale: InternalLocale; className?: st
   if (!guides.length && !products.length) return null;
   const lists = (
     <>
-      <InternalLinkList heading={relatedHeading(locale)} links={guides} />
-      <InternalLinkList heading={relatedProductHeading(locale)} links={products} />
+      <InternalLinkList heading={relatedHeading(locale)} headingLevel={props.headingLevel} links={guides} />
+      <InternalLinkList heading={relatedProductHeading(locale)} headingLevel={props.headingLevel} links={products} />
     </>
   );
   return props.className ? <div className={props.className}>{lists}</div> : lists;
