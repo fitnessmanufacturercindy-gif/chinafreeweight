@@ -21,7 +21,7 @@ updated_at: "2026-12-16"
 
 **Short answer:** There is no single “best” country from which to source OEM dumbbells, weight plates or kettlebells. China, Vietnam, India, Taiwan and Europe can all appear on a buyer’s request-for-quotation, but the useful comparison is not a country ranking. It is the same written specification, compared across origin, trade term, duty and origin rules, transit, samples, inspection and documents. Unit headlines are not enough. Build a landed-cost and risk view from dated official tariff data and a dated forwarder quote, then verify the plant the same way regardless of the country on the letterhead. MOQ is confirmed per product and specification. This page does not publish prices, duty rates or transit-time averages, and it does not comment on other factories.
 
-PowerBaseFit manufactures free weights in Shandong, China, and has done so since 2008. Confirmed PowerBaseFit factory facts are listed later on this page. They are not a ranking of China against other origins.
+PowerBaseFit manufactures free weights in Shandong, China, and has done so since 2008. The PowerBaseFit details are listed later on this page. They are not a ranking of China against other origins.
 
 ## Compare origins on the same specification
 
@@ -66,9 +66,9 @@ A visit or a third-party audit remains useful at any origin. It does not replace
 
 ## Where PowerBaseFit sits in this comparison
 
-The points below are confirmed factory facts. They are not a claim that China is the right origin for every buyer, and they are not a comment on factories in Vietnam, India, Taiwan or Europe.
+The points below describe PowerBaseFit. They are not a claim that China is the right origin for every buyer, and they are not a comment on factories in Vietnam, India, Taiwan or Europe.
 
-The description below covers PowerBaseFit's confirmed Shandong, China factory only. It does not claim that this is the only plant, and it does not name any other production country.
+PowerBaseFit manufactures in Shandong, China.
 
 - PowerBaseFit is a free-weight factory for commercial buyers in Shandong, China, manufacturing since 2008.
 - 7829+ cooperative clients.
