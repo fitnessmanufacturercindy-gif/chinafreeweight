@@ -50,7 +50,7 @@ Ask what the model is designed for, how it is tested, and what conditions apply.
 
 ## Typical Competition-Style Priorities
 
-Competition-style plates generally target buyers who value precise presentation, controlled dimensions, consistent colors, large metal hubs, thinner profiles, and closer weight control. They may be used in weightlifting clubs, premium strength facilities, events, athlete training centers, or higher-positioned retail programs.
+Competition-style plates generally target buyers who value precise presentation, controlled dimensions, consistent colors, large metal hubs, thinner profiles, and closer weight control. They may be used in weightlifting clubs, premium strength facilities, events, athlete training centers, or higher-positioned retail programs. For a model with a defined diameter and weight tolerance, see [our 450 mm rubber competition plates](/products/weight-plates/rubber-competition-bumper-plate).
 
 “Competition-style” and “certified for a specific federation event” are not identical. Certification or conformity claims require current supporting evidence for the exact model. A buyer should not infer approval from color or hub appearance.
 

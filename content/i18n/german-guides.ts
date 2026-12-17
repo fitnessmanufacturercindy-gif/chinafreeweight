@@ -2,6 +2,7 @@ import type { LocalizedContentVersion, LocalizedImage } from "../../lib/content/
 import { answerBlock, checklistBlock, definitionBlock, germanEditorialAuthor, germanImagePath, germanTechnicalReviewer, specTable, textBlock } from "./de-content-helpers";
 
 export type GermanGuideProfile = {
+  bumperExample?: string;
   id: string;
   enPath: string;
   dePath: string;
@@ -137,6 +138,7 @@ export const germanGuideProfiles: GermanGuideProfile[] = [
   },
   {
     id: "custom-logo-free-weights", enPath: "/resources/custom-logo-options-dumbbells-weight-plates", dePath: "/de/blog/logo-kurzhanteln-gewichtsscheiben-private-label",
+    bumperExample: "Wie die Position und Größe vor dem Formenbau abgestimmt werden, zeigen die [Bumper Plates mit freigegebener Logoansicht](/de/produkte/gewichtsscheiben/gummi-competition-bumper-plate).",
     title: "Logo auf Kurzhanteln & Gewichtsscheiben: OEM-Optionen", description: "Logo- und Private-Label-Optionen für Kurzhanteln und Gewichtsscheiben: Prägung, Einlage, Druck, Laser, Farbe, Muster, MOQ, Verpackung und QC.", h1: "Logo-Optionen für Kurzhanteln und Gewichtsscheiben", keyword: "Kurzhanteln mit Logo Private Label", intent: "OEM-Branding und Musterfreigabe",
     direct: "Logos können je nach Material und Werkzeug geprägt, vertieft, eingelegt, gedruckt, gelasert, auf einer Platte angebracht oder über Etikett und Verpackung umgesetzt werden. Die beste Methode hängt von Oberfläche, Gewichtsspanne, Design, Menge, Haltbarkeit und Budget ab.",
     definition: "Logoanpassung ist die kontrollierte Übertragung einer Marke auf Produkt oder Verpackung. Sie umfasst Verfahren, Position, Größe, Farbe, Kontrast, Mindestlinien, Freigabedatei und Qualitätskriterien. Ein Logo-Wunsch ohne diese Angaben ist kein fertiges OEM-Briefing.",
@@ -242,6 +244,7 @@ export const germanGuideProfiles: GermanGuideProfile[] = [
   },
   {
     id: "training-vs-competition-bumper-plates", enPath: "/resources/training-vs-competition-bumper-plates", dePath: "/de/blog/training-vs-competition-bumper-plates",
+    bumperExample: "Wenn für Ihre Freigabe Durchmesser, Aufnahme und Gewichtstoleranz maßgeblich sind, finden Sie diese Angaben bei den [Vollgummi-Wettkampfscheiben mit Ø 450 mm](/de/produkte/gewichtsscheiben/gummi-competition-bumper-plate).",
     title: "Training vs. Competition Bumper Plates: B2B-Vergleich", description: "Training oder Competition Bumper Plates? Vergleich nach Präzision, Dicke, Einsatz, Farbe, Nutzung, Studioziel, QC, Preis und Beschaffungsrisiko.", h1: "Training und Competition Bumper Plates vergleichen", keyword: "Training vs Competition Bumper Plates", intent: "Produktauswahl für Studio und Handel",
     direct: "Training Bumper Plates sind für den regulären Studio- und Trainingsbetrieb ausgelegt und meist wirtschaftlicher. Competition-Ausführungen zielen auf engere Spezifikationen, definierte Farb- und Konstruktionsmerkmale und ein hochwertigeres Präsentationsniveau. Ein Studio braucht Competition Plates nur, wenn Nutzer, Positionierung und Budget den Mehrwert rechtfertigen.",
     definition: "Training und Competition sind Markt- und Spezifikationskategorien für Bumper Plates. Der Name allein garantiert keine Normkonformität. Gewichtstoleranz, Abmessungen, Einsatz, Material und Prüfung müssen im Datenblatt des konkreten Modells stehen.",
@@ -301,7 +304,7 @@ function guideDecisionWorkbook(profile: GermanGuideProfile) {
 }
 
 export function germanGuideVersion(profile: GermanGuideProfile): LocalizedContentVersion {
-  return {
+  const version: LocalizedContentVersion = {
     locale: "de", translationStatus: "localized", reviewStatus: "approved", publishStatus: "published",
     slug: profile.dePath.split("/").at(-1) ?? profile.id, publicPath: profile.dePath, title: profile.title, description: profile.description, h1: profile.h1,
     body: [
@@ -325,4 +328,7 @@ export function germanGuideVersion(profile: GermanGuideProfile): LocalizedConten
     internalLinks: profile.links.map(([targetContentId, label]) => ({ targetContentId, label })),
     canonicalData: { mode: "self" }, hreflangData: { include: true }, updatedAt: "2026-07-19T08:00:00.000Z", publishedAt: "2026-07-19T08:00:00.000Z", version: 1
   };
+  const decision = version.body.find((block) => block.id === "kaufberatung");
+  if (decision && profile.bumperExample) decision.data = { markdown: profile.bumperExample };
+  return version;
 }

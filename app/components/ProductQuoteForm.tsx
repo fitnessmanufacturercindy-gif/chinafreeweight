@@ -73,19 +73,21 @@ export function ProductQuoteLink({
 }
 
 export default function ProductQuoteForm({
-  name, canonical, locale = "en"
+  name, canonical, locale = "en", headingLevel = "h2"
 }: {
   name: string;
   canonical: string;
+  headingLevel?: "h2" | "h3";
   locale?: InternalLocale;
 }) {
   const copy = quoteCopy(locale);
+  const Heading = headingLevel;
   const formLocale = locale === "ja" || locale === "ru" ? "en" : locale;
   const { status, activationReason, clearStatus, handleInquirySubmit } = useInquirySubmit();
 
   return (
     <section className="product-inquiry" id={inquiryId} tabIndex={-1} aria-labelledby="product-inquiry-title">
-      <h2 id="product-inquiry-title">{copy.submit}</h2>
+      <Heading id="product-inquiry-title">{copy.submit}</Heading>
       <InquiryStatus
         locale={formLocale}
         status={status}

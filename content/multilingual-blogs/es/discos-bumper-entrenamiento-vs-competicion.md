@@ -54,6 +54,8 @@ Estilo competición y homologación no son sinónimos. Si la comercialización d
 
 El centro grande implica más mecanizado, montaje y puntos de control. Revise material, recubrimiento, fijación, corrosión, aristas y movimiento entre buje y cuerpo.
 
+Si necesita una referencia para cotejar medidas y tolerancias, consulte estos [discos de competición de 450 mm en goma](/es/productos/discos-de-peso/disco-bumper-competicion).
+
 ## Construcción y ajuste del buje
 
 Un disco de entrenamiento puede llevar un inserto compacto; uno de competición suele usar un conjunto central de varias piezas. En ambos casos, el orificio debe ajustarse a la manga de la barra sin holgura excesiva ni carga difícil.

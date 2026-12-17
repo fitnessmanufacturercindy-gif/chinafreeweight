@@ -1,3 +1,6 @@
+import { renderLocalizedInlineMarkdown } from "./renderLocalizedMarkdown";
+import { getBumperOverride } from "../../../content/i18n/rubber-competition-bumper";
+import BumperProductSections from "../BumperProductSections";
 import ProductQuoteForm, { ProductQuoteLink } from "../ProductQuoteForm";
 import TrustStrip from "../TrustStrip";
 import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
@@ -96,7 +99,7 @@ function paragraphs(content?: string) {
   return (content ?? "").split("\n\n").filter(Boolean).map((item) => <p key={item}>{item}</p>);
 }
 
-function markdownContent(content: string) {
+function markdownContent(content: string, publicPath: string) {
   return content.split(/\n\n+/u).filter(Boolean).map((group, index) => {
     if (group.startsWith("### ")) return <h3 key={`${group}-${index}`}>{group.slice(4)}</h3>;
     const lines = group.split("\n").filter(Boolean);
@@ -111,7 +114,7 @@ function markdownContent(content: string) {
         </ul>
       );
     }
-    return <p key={`${group}-${index}`}>{group}</p>;
+    return <p key={`${group}-${index}`}>{renderLocalizedInlineMarkdown(group, publicPath)}</p>;
   });
 }
 
@@ -131,7 +134,7 @@ function dataItems(block: ContentBlock) {
   return Array.isArray(block.data?.items) ? block.data.items as string[] : [];
 }
 
-function EditorialBlock({ block }: { block: ContentBlock }) {
+function EditorialBlock({ block, publicPath }: { block: ContentBlock; publicPath: string }) {
   const columns = dataColumns(block);
   const rows = dataRows(block);
   const items = dataItems(block);
@@ -140,7 +143,7 @@ function EditorialBlock({ block }: { block: ContentBlock }) {
       {block.heading ? <h2>{block.heading}</h2> : null}
       {block.data?.component === "definition" && typeof block.data.term === "string" ? <strong className={styles.term}>{block.data.term}</strong> : null}
       {paragraphs(block.content)}
-      {typeof block.data?.markdown === "string" ? markdownContent(block.data.markdown) : null}
+      {typeof block.data?.markdown === "string" ? markdownContent(block.data.markdown, publicPath) : null}
       {columns.length && rows.length ? (
         <div className={styles.tableWrap}>
           <table><thead><tr>{columns.map((column) => <th key={column}>{column}</th>)}</tr></thead>
@@ -165,7 +168,7 @@ function EditorialGrid({
     <div className={styles.editorialGrid}>
       {version.body.slice(start, end).map((block, index) => (
         <Fragment key={block.id}>
-          <EditorialBlock block={block} />
+          <EditorialBlock block={block} publicPath={version.publicPath} />
           {insert?.after === start + index ? insert.content : null}
         </Fragment>
       ))}
@@ -256,6 +259,7 @@ function ContactMirror({ version }: { version: Version }) {
 function ProductMirror({ content }: { content: PublishedContent }) {
   const { version } = content;
   const locale = mirrorLocale(version);
+  const override = getBumperOverride(englishPath(content), version.locale);
   const source = productData(content);
   const images = source?.gallery?.length ? source.gallery : [source?.image ?? version.images[0]?.src, ...version.images.slice(1).map((image) => image.src)].filter(Boolean) as string[];
   const featureItems = version.body.flatMap(dataItems).slice(0, 6);
@@ -276,12 +280,22 @@ function ProductMirror({ content }: { content: PublishedContent }) {
   );
   const quoteInsert = { after: specsIndex, content: quoteSection };
   return (
-    <main className={`${styles.page} ${styles.productPage}`} data-page-family="product-detail">
+    <main className={`${styles.page} ${styles.productPage}`} data-page-family="product-detail" data-bumper-page={override ? locale : undefined}>
       <section className={styles.productHero}>
-        <div className={styles.productCopy}><a href={version.schemaData.breadcrumbs?.at(-2)?.path ?? tr(locale, "/id/produk", "/pl/produkty", "/nl/producten")}>← {tr(locale, "Kembali ke kategori", "Wróć do kategorii", "Terug naar de categorie")}</a><span>{productType}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.specRail}><div><small>{tr(locale, "Rentang", "Zakres", "Bereik")}</small><strong>{productRange ?? tr(locale, "Sesuai konfigurasi", "Według zatwierdzonej konfiguracji", "Volgens goedgekeurde configuratie")}</strong></div><div><small>{tr(locale, "Jenis produk", "Rodzaj produktu", "Producttype")}</small><strong>{productType}</strong></div><div><small>{tr(locale, "Sasaran pembeli", "Odbiorcy", "Doelgroep")}</small><strong>{tr(locale, "Gym, distributor, dan merek OEM", "Siłownie, dystrybutorzy i marki OEM", "Sportscholen, distributeurs en OEM-merken")}</strong></div></div><ProductQuoteLink name={version.h1} locale={locale} className={styles.primaryButton} showLeadTime /></div>
-        <div className={styles.productMainImage}><img src={images[0]} alt={version.images[0]?.alt ?? version.h1} /></div>
+        <div className={styles.productCopy}><a href={version.schemaData.breadcrumbs?.at(-2)?.path ?? tr(locale, "/id/produk", "/pl/produkty", "/nl/producten")}>← {tr(locale, "Kembali ke kategori", "Wróć do kategorii", "Terug naar de categorie")}</a><span>{productType}</span><h1>{version.h1}</h1><p>{override?.intro ?? version.description}</p>{override ? null : <div className={styles.specRail}><div><small>{tr(locale, "Rentang", "Zakres", "Bereik")}</small><strong>{productRange ?? tr(locale, "Sesuai konfigurasi", "Według zatwierdzonej konfiguracji", "Volgens goedgekeurde configuratie")}</strong></div><div><small>{tr(locale, "Jenis produk", "Rodzaj produktu", "Producttype")}</small><strong>{productType}</strong></div><div><small>{tr(locale, "Sasaran pembeli", "Odbiorcy", "Doelgroep")}</small><strong>{tr(locale, "Gym, distributor, dan merek OEM", "Siłownie, dystrybutorzy i marki OEM", "Sportscholen, distributeurs en OEM-merken")}</strong></div></div>}<ProductQuoteLink name={version.h1} locale={locale} className={styles.primaryButton} showLeadTime /></div>
+        <div className={styles.productMainImage}><img src={override?.hero.src ?? images[0]} alt={override?.hero.alt ?? version.images[0]?.alt ?? version.h1} width={override?.hero.width} height={override?.hero.height} /></div>
       </section>
       <TrustStrip locale={locale} />
+      {override ? <>
+        <div className={styles.infoSection}>
+          <BumperProductSections override={override} path={version.publicPath} inquiry={
+            <div className="mirror-product-quote">
+              <ProductQuoteForm name={version.h1} canonical={sitemapPageUrl(version.publicPath, siteUrl)} locale={locale} headingLevel="h3" />
+            </div>
+          } />
+          <InternalLinkList heading={relatedProductHeading(locale)} links={relatedProductLinks(content)} headingLevel="h3" />
+        </div>
+      </> : <>
       {images.length > 1 ? <section className={styles.gallery}>{images.slice(0, 5).map((image, index) => <img key={image} src={image} alt={`${version.h1} — ${tr(locale, "tampilan", "widok", "beeld")} ${index + 1}`} loading={index ? "lazy" : "eager"} />)}</section> : null}
       <section className={styles.productOverview}><div className={styles.sectionHeading}><span>{tr(locale, "Ikhtisar produk", "Przegląd produktu", "Productoverzicht")}</span><h2>{tr(locale, `Spesifikasi dan keputusan pembelian ${version.h1}`, `Specyfikacja i decyzje zakupowe — ${version.h1}`, `Specificatie en inkoopbeslissingen — ${version.h1}`)}</h2><p>{textBlock(version.body[0], version.description)}</p></div><EditorialGrid version={version} start={1} end={5} insert={quoteInsert} />{specsIndex === 0 ? quoteSection : null}</section>
       <section className={styles.darkBand}><div><span>{tr(locale, "Fitur utama", "Najważniejsze punkty", "Belangrijkste punten")}</span><h2>{tr(locale, "Hal yang perlu dikonfirmasi sebelum sampel dan produksi", "Co potwierdzić przed próbką i produkcją", "Wat u vóór monster en productie bevestigt")}</h2></div><ul>{featureItems.map((item) => <li key={item}><CheckCircle2 />{item}</li>)}</ul></section>
@@ -291,6 +305,7 @@ function ProductMirror({ content }: { content: PublishedContent }) {
         <InternalLinkList heading={relatedProductHeading(locale)} links={relatedProductLinks(content)} />
       </div>
       <FinalCta locale={locale} />
+      </>}
     </main>
   );
 }
@@ -304,7 +319,7 @@ function ArticleMirror({ content }: { content: PublishedContent }) {
   return (
     <main className={`${styles.page} ${styles.articlePage}`} data-page-family="article">
       <section className={styles.articleHero}><div><a href={tr(locale, "/id/blog", "/pl/blog", "/nl/blog")}>← {tr(locale, "Semua panduan", "Wszystkie poradniki", "Alle inkoopgidsen")}</a><span>{tr(locale, "Panduan teknis untuk pembeli Indonesia", "Poradnik techniczny dla polskich buyerów", "Technische gids voor Nederlandse B2B-inkopers")}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.articleMeta}>{tr(locale, "Ditulis oleh", "Autor", "Auteur")} {version.author?.name} · {tr(locale, "Ditinjau oleh", "Weryfikacja", "Technische controle")} {version.reviewedBy?.name}</div></div>{hero ? <picture>{avifSibling(hero) ? <source srcSet={avifSibling(hero)} type="image/avif" sizes="(max-width: 900px) 100vw, 52vw" /> : null}<img src={hero} alt={version.images[0]?.alt ?? version.h1} width={version.images[0]?.width} height={version.images[0]?.height} fetchPriority="high" decoding="async" sizes="(max-width: 900px) 100vw, 52vw" /></picture> : null}</section>
-      <div className={styles.articleLayout}><aside><strong>{tr(locale, "Dalam panduan ini", "W tym poradniku", "In deze gids")}</strong>{version.body.slice(0, 12).map((block) => block.heading ? <a key={block.id} href={`#${block.id}`}>{block.heading}</a> : null)}</aside><article className={styles.articleBody}>{version.body.map((block, index) => { const image = version.images[inlineImagePositions.indexOf(index) + 1]; return <div id={block.id} key={block.id}><EditorialBlock block={block} />{inlineImagePositions.includes(index) && image ? <figure><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure> : null}</div>; })}</article></div>
+      <div className={styles.articleLayout}><aside><strong>{tr(locale, "Dalam panduan ini", "W tym poradniku", "In deze gids")}</strong>{version.body.slice(0, 12).map((block) => block.heading ? <a key={block.id} href={`#${block.id}`}>{block.heading}</a> : null)}</aside><article className={styles.articleBody}>{version.body.map((block, index) => { const image = version.images[inlineImagePositions.indexOf(index) + 1]; return <div id={block.id} key={block.id}><EditorialBlock block={block} publicPath={version.publicPath} />{inlineImagePositions.includes(index) && image ? <figure><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure> : null}</div>; })}</article></div>
       <BlogRelatedLinks locale={locale} entity={content.entity} className={styles.infoSection} />
       <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{item.answer}</p></article>)}</div></section>
       <FinalCta locale={locale} />
@@ -322,7 +337,26 @@ function CategoryMirror({ content }: { content: PublishedContent }) {
       <section className={styles.categoryHero}><div><span>{tr(locale, "Katalog peralatan gym PowerBaseFit", "Katalog sprzętu fitness PowerBaseFit", "Catalogus fitnessapparatuur van PowerBaseFit")}</span><h1>{version.h1}</h1><p>{version.description}</p><a className={styles.primaryButton} href="#producten">{tr(locale, "Lihat produk", "Zobacz produkty", "Bekijk producten")} <ArrowRight size={20} /></a></div><img src={hero} alt={version.h1} /></section>
       <TrustStrip locale={locale} />
       <section className={styles.capabilityStrip}><div><ShieldCheck />{tr(locale, "Kontrol mutu batch", "Kontrola jakości partii", "Kwaliteitscontrole per partij")}</div><div><Factory />{tr(locale, "Pasokan langsung pabrik", "Dostawa bezpośrednio z fabryki", "Rechtstreeks vanuit de fabriek")}</div><div><PackageCheck />{tr(locale, "Kemasan ekspor dan OEM", "Opakowanie eksportowe i OEM", "Exportverpakking en OEM")}</div></section>
-      <section className={styles.catalogSection} id="producten"><div className={styles.sectionHeading}><span>{tr(locale, "Pilih produk", "Wybierz produkt", "Kies een product")}</span><h2>{tr(locale, "Model untuk proyek, distribusi, dan merek sendiri", "Modele dla projektów, dystrybucji i marek własnych", "Modellen voor projecten, distributie en private labels")}</h2></div><div className={styles.productGrid}>{allProducts.map((item) => { const data = productData(item); const display = locale === "nl" ? item.version.h1.replace(" voor professionele sportscholen en B2B-inkoop", "") : locale === "pl" ? item.version.h1.replace(" do profesjonalnych siłowni i zakupów B2B", "") : item.version.h1.replace(" untuk gym profesional dan pengadaan B2B", ""); return <article key={item.entity.id}><a href={item.version.publicPath}><img src={data?.image ?? item.version.images[0]?.src} alt={item.version.images[0]?.alt ?? item.version.h1} /><div><span>{item.version.schemaData.category}</span><h3>{display}</h3><p>{item.version.description}</p><strong>{tr(locale, "Lihat detail", "Zobacz szczegóły", "Bekijk details")} <ArrowRight size={17} /></strong></div></a></article>; })}</div></section>
+      <section className={styles.catalogSection} id="producten"><div className={styles.sectionHeading}><span>{tr(locale, "Pilih produk", "Wybierz produkt", "Kies een product")}</span><h2>{tr(locale, "Model untuk proyek, distribusi, dan merek sendiri", "Modele dla projektów, dystrybucji i marek własnych", "Modellen voor projecten, distributie en private labels")}</h2></div><div className={styles.productGrid}>{allProducts.map((item) => {
+        const data = productData(item);
+        const summary = entity.id === "weight-plates-category"
+          ? getBumperOverride(englishPath(item), locale)?.categorySummary
+          : undefined;
+        const display = locale === "nl" ? item.version.h1.replace(" voor professionele sportscholen en B2B-inkoop", "") : locale === "pl" ? item.version.h1.replace(" do profesjonalnych siłowni i zakupów B2B", "") : item.version.h1.replace(" untuk gym profesional dan pengadaan B2B", "");
+        return (
+          <article key={item.entity.id}>
+            <a href={item.version.publicPath}>
+              <img src={data?.image ?? item.version.images[0]?.src} alt={item.version.images[0]?.alt ?? item.version.h1} />
+              <div>
+                <span>{item.version.schemaData.category}</span>
+                <h3>{display}</h3>
+                <p>{summary ?? item.version.description}</p>
+                <strong>{tr(locale, "Lihat detail", "Zobacz szczegóły", "Bekijk details")} <ArrowRight size={17} /></strong>
+              </div>
+            </a>
+          </article>
+        );
+      })}</div></section>
       <section className={styles.infoSection}><EditorialGrid version={version} start={0} end={10} /></section>
       <FinalCta locale={locale} />
     </main>

@@ -52,7 +52,7 @@ The buyer should also define cleaning products, indoor environment, expected abr
 
 A molded logo forms during the manufacturing process. It may be raised, recessed, integrated into a colored area, or combined with a separate fill or insert depending on construction. Molded marks can create a durable, product-integrated appearance and consistent placement.
 
-The trade-off is tooling. A new logo insert or mold may require setup cost, minimum quantity, longer sample preparation, and separate tooling across different head or plate sizes. A logo that fits a large bumper plate may need redesign for a small dumbbell head. Fine lines and tiny text may not reproduce well.
+The trade-off is tooling. A new logo insert or mold may require setup cost, minimum quantity, longer sample preparation, and separate tooling across different head or plate sizes. A logo that fits a large bumper plate may need redesign for a small dumbbell head. Fine lines and tiny text may not reproduce well. For [logo bumper plates made from an approved proof](/products/weight-plates/rubber-competition-bumper-plate), the proof shows the logo position and size before the factory opens the mold.
 
 Before ordering tooling, approve a dimensioned placement drawing. Confirm who owns and stores the tool, how it is identified, expected maintenance, and whether a new tool is required for each nominal weight. Review how a future logo update would be managed.
 

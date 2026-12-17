@@ -395,6 +395,15 @@ function guideVersion(entity: ContentEntity, profile: GuideProfile): LocalizedCo
     koText("reorder", "재주문과 배치 일관성", "승인 사양, 샘플, artwork, 검사 보고서, 포장 지시와 첫 로트의 실제 측정값을 보관합니다. 판매 후 발견된 손상, 조립 시간, 표면 변화, 회원 피드백과 교체 사유를 SKU와 배치에 연결합니다.", "재주문 전에 소재, 금형, 부품, 색상, 외주 공정과 포장이 변경되었는지 확인합니다. 새 로트의 첫 제품을 허용 범위뿐 아니라 이전 로트 데이터와도 비교하면 허용 범위 안에서 진행되는 장기적인 변화를 발견할 수 있습니다."),
     koText("conclusion", "실행 결론", `${profile.outcome} 이를 위해 오늘 할 일은 요구사항 표를 만들고 가장 큰 미확정 위험 세 가지를 질문으로 바꾸는 것입니다. 모든 문제를 한 번에 해결하려 하지 말고 다음 의사결정을 내리는 데 필요한 증거부터 요청합니다.`, "PowerBaseFit에 문의할 때 제품 또는 참고 링크, SKU별 수량, 사용 환경, 맞춤 범위, 한국 도착지와 일정을 보내면 제조 가능성, 샘플, MOQ, QC와 포장에 영향을 주는 항목을 구분해 검토할 수 있습니다.")
   ];
+  const bumperSentence = entity.id === "training-vs-competition-bumper-plates"
+    ? "컴피티션용 원판의 규격을 비교하실 때는 [바깥지름 450mm의 고무 범퍼 원판](/ko/products/weight-plates/competition-bumper-plate)을 참고하실 수 있습니다."
+    : entity.id === "custom-logo-free-weights"
+      ? "금형 제작 전에 로고 배치를 확정하려면 [승인한 시안으로 제작하는 범퍼 플레이트](/ko/products/weight-plates/competition-bumper-plate)의 절차를 참고하십시오."
+      : undefined;
+  if (bumperSentence) {
+    const block = body.find((block) => block.id === "topic-deep-dive")!;
+    block.data = { ...block.data, markdown: bumperSentence };
+  }
   return base({
     slug: profile.slug,
     publicPath: path,

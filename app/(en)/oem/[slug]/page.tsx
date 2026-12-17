@@ -180,6 +180,30 @@ function renderMarkdown(body: string, publicPath: string) {
     const text = line.trim();
     if (!text || text === "---") continue;
     if (text.startsWith("## ") && hiddenHeadingLabels.has(text.slice(3))) continue;
+    const logoExample = (line: string | undefined) => (line?.trim().match(/^!\[(.*?)\]\((.*?custom-logo-bumper-plate-[^)]*)\)$/) ?? null);
+    if (logoExample(text)) {
+      const group: { alt: string; src: string }[] = [];
+      const start = index;
+      while (index < lines.length) {
+        let look = index;
+        while (look < lines.length && !lines[look].trim()) look += 1;
+        const match = logoExample(lines[look]);
+        if (!match) break;
+        group.push({ alt: match[1], src: match[2] });
+        index = look + 1;
+      }
+      index -= 1;
+      elements.push(
+        <div className="oem-logo-examples" key={`logo-examples-${start}`}>
+          {group.map(({ alt, src }) => (
+            <figure key={src}>
+              <img src={src} alt={alt} width={900} height={1195} loading="lazy" decoding="async" />
+            </figure>
+          ))}
+        </div>
+      );
+      continue;
+    }
     const image = text.match(/^!\[(.*?)\]\((.*?)\)$/);
     if (image) {
       const [, alt, src] = image;

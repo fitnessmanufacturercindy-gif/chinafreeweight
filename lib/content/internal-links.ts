@@ -5,6 +5,7 @@ import { dumbbellProducts } from "../../app/products/dumbbells/productData";
 import { gymAccessoryProducts } from "../../app/products/gym-accessories/productData";
 import { weightPlateProducts } from "../../app/products/weight-plates/productData";
 import { getPostBySlug } from "../../app/resources/blogData";
+import { getBumperOverride } from "../../content/i18n/rubber-competition-bumper";
 import type { InternalLocale } from "../../i18n/locale-registry";
 import { contentRepository, type ContentRepository } from "./repository";
 import type { ContentEntity, ContentType, PublishedContent } from "./types";
@@ -36,7 +37,7 @@ const standaloneEnglishGuides = new Set([
   "/resources/can-i-build-muscle-with-only-dumbbells"
 ]);
 
-export type InternalLink = { href: string; label: string };
+export type InternalLink = { href: string; label: string; description?: string };
 
 function asLink({ version }: PublishedContent): InternalLink {
   return { href: version.publicPath, label: version.h1 };
@@ -96,7 +97,11 @@ export function listCategoryProducts(
 }
 
 export function categoryProductLinks({ version }: PublishedContent): InternalLink[] {
-  return listCategoryProducts(version.locale, version.publicPath).map(asLink);
+  return listCategoryProducts(version.locale, version.publicPath).map((product) => {
+    const link = asLink(product);
+    const description = getBumperOverride(product.entity.versions.en?.publicPath, version.locale)?.categorySummary;
+    return description ? { ...link, description } : link;
+  });
 }
 
 export function relatedProductLinks(product: PublishedContent): InternalLink[] {

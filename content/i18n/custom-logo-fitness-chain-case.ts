@@ -469,6 +469,20 @@ const copies: CaseCopy[] = [
   }
 ];
 
+const bumperClosing: Partial<Record<CaseLocale, string>> = {
+  ko: "역도 구역을 함께 구성하신다면 [중량별로 색상을 구분한 컴피티션 원판](/ko/products/weight-plates/competition-bumper-plate)도 검토하실 수 있습니다.",
+  id: "Untuk melengkapi area angkat beban, Anda dapat memilih [piringan competition dengan warna penanda berat](/id/produk/piring-beban/bumper-plate-competition-karet).",
+  vi: "Với khu vực tập nâng tạ, quý khách có thể bổ sung [bánh tạ thi đấu phân màu theo khối lượng](/vi/san-pham/banh-ta/banh-ta-bumper-cao-su-thi-dau) vào danh mục thiết bị.",
+  it: "Per un allestimento che comprende una pedana di pesistica, potete completare la dotazione con [dischi competition distinti per colore](/it/prodotti/dischi-pesi/disco-bumper-competition-in-gomma).",
+  nl: "Voor een gewichthefzone bij een vergelijkbare inrichting kunt u de uitrusting aanvullen met [competition-schijven met een vaste kleur per gewicht](/nl/producten/halterschijven/rubberen-competition-bumper-schijf).",
+  sv: "Om anläggningen också har lyftplattformar kan ni komplettera utrustningen med [tävlingsinriktade viktskivor med färgkod för varje vikt](/sv/produkter/viktskivor/gummi-competition-bumperviktskiva).",
+  pl: "Jeśli projekt obejmuje także stanowiska do podnoszenia ciężarów, wyposażenie można uzupełnić o [talerze competition oznaczone kolorem według masy](/pl/produkty/obciazenia/gumowy-talerz-bumper-competition).",
+  de: "Für einen Gewichtheberbereich können Sie das Sortiment um [farblich abgestufte Bumper Plates aus Vollgummi](/de/produkte/gewichtsscheiben/gummi-competition-bumper-plate) ergänzen.",
+  fr: "Si votre projet comprend un plateau d’haltérophilie, vous pouvez compléter l’équipement avec des [disques de compétition repérés par couleur](/fr/produits/disques-musculation/disque-bumper-competition-caoutchouc).",
+  es: "Para completar un proyecto con una zona de halterofilia, puede incorporar [discos de competición identificados por color](/es/productos/discos-de-peso/disco-bumper-competicion).",
+  "pt-BR": "Para projetos com área de levantamento de peso, o conjunto pode incluir [anilhas de competição com uma cor por peso](/pt/produtos/anilhas/anilha-bumper-competicao).",
+};
+
 function makeBlocks(copy: CaseCopy): ContentBlock[] {
   return copy.sections.map((content, index) => {
     const block: ContentBlock = {
@@ -482,10 +496,21 @@ function makeBlocks(copy: CaseCopy): ContentBlock[] {
       block.content = undefined;
       block.data = { markdown: copy.midCta };
     }
+    if (index === 11 && copy.locale === "en") {
+      block.content = undefined;
+      block.data = {
+        markdown: `${content} For lifting areas, see our [colour-coded competition bumper plates](/products/weight-plates/rubber-competition-bumper-plate).`
+      };
+    }
+    const bumperSentence = bumperClosing[copy.locale];
+    if (index === 11 && bumperSentence) {
+      block.content = undefined;
+      block.data = { markdown: `${content} ${bumperSentence}` };
+    }
     if (index === 11 && copy.locale === "ar") {
       block.content = undefined;
       block.data = {
-        markdown: `${content}\n\n[${copy.linkLabels[0]}](/products/dumbbells) · [${copy.linkLabels[1]}](/products/weight-plates) · [${copy.linkLabels[2]}](/factory) · [${copy.linkLabels[3]}](/projects) · [${copy.linkLabels[4]}](/contact)`
+        markdown: `${content} ولتجهيز منطقة رفع الأثقال في مشروع مماثل، يمكنكم الرجوع إلى [دليل اختيار أقراص البمبر المطاطية للصالات والموزعين](/ar/blog/aqras-awzan-olimbia-mattat-shiar-khas).\n\n[${copy.linkLabels[0]}](/products/dumbbells) · [${copy.linkLabels[1]}](/products/weight-plates) · [${copy.linkLabels[2]}](/factory) · [${copy.linkLabels[3]}](/projects) · [${copy.linkLabels[4]}](/contact)`
       };
     }
     return block;

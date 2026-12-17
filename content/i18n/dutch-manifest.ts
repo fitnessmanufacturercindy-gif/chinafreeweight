@@ -172,7 +172,22 @@ function productVersion(entity: ContentEntity) {
 
 function guideVersion(entity: ContentEntity, p: Guide) {
   const path = `/nl/blog/${p.slug}`, focus = `${p.angle} De gids ondersteunt een ${p.intent} en vervangt geen productspecificatie, actuele overheidsinformatie of individueel importadvies.`;
-  return base({ slug: p.slug, publicPath: path, title: p.title, description: `Nederlandstalige B2B-gids over ${p.keyword}: vergelijkingsmethode, beslismatrix, checklist, monster, QC, verpakking en leveranciersvragen.`, h1: p.h1, body: [...decisionBlocks(p.keyword, focus, entity.id), ...guideExtra(p, entity.id)], faq: faq(p.keyword), author: dutchEditorialAuthor, reviewedBy: dutchTechnicalReviewer, schemaData: { brand: "PowerBaseFit", manufacturer: "PowerBaseFit", category: "B2B-inkoopgids", specifications: [{ name: "Onderwerp", value: p.keyword }, { name: "Intentie", value: p.intent }], breadcrumbs: [{ name: "Home", path: "/nl" }, { name: "Inkoopgidsen", path: "/nl/blog" }, { name: p.h1, path }], extra: { primaryKeyword: p.keyword, searchIntent: p.intent } }, images: imagesFor(entity, p.h1), internalLinks: [{ targetContentId: "products-hub", label: "Bekijk de productcatalogus" }, { targetContentId: "factory", label: "Bekijk het productieproces" }, { targetContentId: "oem-private-label", label: "Ontdek OEM en private label" }, { targetContentId: "contact", label: "Stuur een B2B-aanvraag" }] });
+  const body = [...decisionBlocks(p.keyword, focus, entity.id), ...guideExtra(p, entity.id)];
+  const bumperLinks: Partial<Record<string, { blockId: string; sentence: string }>> = {
+    "training-vs-competition-bumper-plates": {
+      blockId: "scope-training-vs-competition-bumper-plates",
+      sentence: "Wilt u een vaste buitendiameter in uw wedstrijdgerichte assortiment, vergelijk dan de maten van deze [bumper plates van rubber met een diameter van 450 mm](/nl/producten/halterschijven/rubberen-competition-bumper-schijf) met die van uw trainingsschijven.",
+    },
+    "custom-logo-free-weights": {
+      blockId: "oem-custom-logo-free-weights",
+      sentence: "Bij deze [halterschijven met een vooraf goedgekeurde logoproef](/nl/producten/halterschijven/rubberen-competition-bumper-schijf) ziet u op de proef waar het logo komt en hoe groot het op de schijf wordt.",
+    },
+  };
+  const bumperLink = bumperLinks[entity.id];
+  const block = bumperLink && body.find((item) => item.id === bumperLink.blockId);
+  if (block) block.data = { ...block.data, markdown: bumperLink.sentence };
+
+  return base({ slug: p.slug, publicPath: path, title: p.title, description: `Nederlandstalige B2B-gids over ${p.keyword}: vergelijkingsmethode, beslismatrix, checklist, monster, QC, verpakking en leveranciersvragen.`, h1: p.h1, body, faq: faq(p.keyword), author: dutchEditorialAuthor, reviewedBy: dutchTechnicalReviewer, schemaData: { brand: "PowerBaseFit", manufacturer: "PowerBaseFit", category: "B2B-inkoopgids", specifications: [{ name: "Onderwerp", value: p.keyword }, { name: "Intentie", value: p.intent }], breadcrumbs: [{ name: "Home", path: "/nl" }, { name: "Inkoopgidsen", path: "/nl/blog" }, { name: p.h1, path }], extra: { primaryKeyword: p.keyword, searchIntent: p.intent } }, images: imagesFor(entity, p.h1), internalLinks: [{ targetContentId: "products-hub", label: "Bekijk de productcatalogus" }, { targetContentId: "factory", label: "Bekijk het productieproces" }, { targetContentId: "oem-private-label", label: "Ontdek OEM en private label" }, { targetContentId: "contact", label: "Stuur een B2B-aanvraag" }] });
 }
 
 function versionFor(entity: ContentEntity): LocalizedContentVersion {

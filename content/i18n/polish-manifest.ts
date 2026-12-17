@@ -172,7 +172,22 @@ function productVersion(entity: ContentEntity): LocalizedContentVersion {
 function guideVersion(entity: ContentEntity, profile: Guide): LocalizedContentVersion {
   const path = `/pl/blog/${profile.slug}`;
   const focus = `${profile.angle} Artykuł prowadzi do decyzji w obszarze „${profile.intent}” i nie zastępuje specyfikacji produktu, aktualnej informacji urzędowej ani indywidualnej porady importowej.`;
-  return base({ slug: profile.slug, publicPath: path, title: `${profile.title} | PowerBaseFit`, description: `Polski poradnik B2B: ${profile.keyword}, metoda porównania, tabela decyzji, checklista, próbka, QC, opakowanie i pytania do dostawcy.`, h1: profile.h1, body: [...decisionBlocks(profile.keyword, focus, entity.id), ...guideDecisionBlocks(profile, entity.id)], faq: commonFaq(profile.keyword), author: polishEditorialAuthor, reviewedBy: polishTechnicalReviewer, schemaData: { brand: "PowerBaseFit", manufacturer: "PowerBaseFit", category: "Poradnik zakupowy B2B", specifications: [{ name: "Temat", value: profile.keyword }, { name: "Intencja", value: profile.intent }], breadcrumbs: [{ name: "Strona główna", path: "/pl" }, { name: "Poradniki", path: "/pl/blog" }, { name: profile.h1, path }], extra: { primaryKeyword: profile.keyword, searchIntent: profile.intent } }, images: imagesFor(entity, profile.h1), internalLinks: [{ targetContentId: "products-hub", label: "Przejdź do katalogu produktów" }, { targetContentId: "factory", label: "Sprawdź proces produkcji" }, { targetContentId: "oem-private-label", label: "Poznaj OEM i markę własną" }, { targetContentId: "contact", label: "Wyślij zapytanie B2B" }] });
+  const body = [...decisionBlocks(profile.keyword, focus, entity.id), ...guideDecisionBlocks(profile, entity.id)];
+  const bumperLinks: Partial<Record<string, { blockId: string; sentence: string }>> = {
+    "training-vs-competition-bumper-plates": {
+      blockId: "zakres-training-vs-competition-bumper-plates",
+      sentence: "Przy porównywaniu serii treningowej z modelem typu competition mogą Państwo sprawdzić parametry [gumowych talerzy o średnicy 450 mm](/pl/produkty/obciazenia/gumowy-talerz-bumper-competition).",
+    },
+    "custom-logo-free-weights": {
+      blockId: "oem-custom-logo-free-weights",
+      sentence: "W przypadku [talerzy bumper z logo wykonanym według zatwierdzonego projektu](/pl/produkty/obciazenia/gumowy-talerz-bumper-competition) wizualizacja do akceptacji pokazuje, gdzie znajdzie się znak i jaką będzie miał wielkość.",
+    },
+  };
+  const bumperLink = bumperLinks[entity.id];
+  const block = bumperLink && body.find((item) => item.id === bumperLink.blockId);
+  if (block) block.data = { ...block.data, markdown: bumperLink.sentence };
+
+  return base({ slug: profile.slug, publicPath: path, title: `${profile.title} | PowerBaseFit`, description: `Polski poradnik B2B: ${profile.keyword}, metoda porównania, tabela decyzji, checklista, próbka, QC, opakowanie i pytania do dostawcy.`, h1: profile.h1, body, faq: commonFaq(profile.keyword), author: polishEditorialAuthor, reviewedBy: polishTechnicalReviewer, schemaData: { brand: "PowerBaseFit", manufacturer: "PowerBaseFit", category: "Poradnik zakupowy B2B", specifications: [{ name: "Temat", value: profile.keyword }, { name: "Intencja", value: profile.intent }], breadcrumbs: [{ name: "Strona główna", path: "/pl" }, { name: "Poradniki", path: "/pl/blog" }, { name: profile.h1, path }], extra: { primaryKeyword: profile.keyword, searchIntent: profile.intent } }, images: imagesFor(entity, profile.h1), internalLinks: [{ targetContentId: "products-hub", label: "Przejdź do katalogu produktów" }, { targetContentId: "factory", label: "Sprawdź proces produkcji" }, { targetContentId: "oem-private-label", label: "Poznaj OEM i markę własną" }, { targetContentId: "contact", label: "Wyślij zapytanie B2B" }] });
 }
 
 function versionFor(entity: ContentEntity): LocalizedContentVersion {

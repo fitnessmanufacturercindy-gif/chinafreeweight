@@ -1,3 +1,4 @@
+import { withBumperOverride } from "../../../content/i18n/rubber-competition-bumper";
 import WhatsAppButton from "../../components/WhatsAppButton";
 import { catalogWhatsAppMessage, localizedWhatsAppLabels, localizedWhatsAppMessages } from "../../../lib/whatsapp";
 import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
@@ -39,7 +40,8 @@ async function resolveContent(params: LocalizedPageProps["params"]) {
   const { locale, segments } = await params;
   const definition = getLocaleByRouteLocale(locale);
   if (!definition || definition.default || !definition.public) return undefined;
-  return contentRepository.resolvePublishedPath(definition.internalLocale, pathFromParams(locale, segments));
+  const content = contentRepository.resolvePublishedPath(definition.internalLocale, pathFromParams(locale, segments));
+  return content && withBumperOverride(content);
 }
 
 export async function generateMetadata({ params }: LocalizedPageProps): Promise<Metadata> {
