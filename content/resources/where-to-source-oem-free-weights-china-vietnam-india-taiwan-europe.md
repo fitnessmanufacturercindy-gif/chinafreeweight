@@ -12,14 +12,14 @@ secondary_keywords:
   - China vs Vietnam free weights
 search_intent: "B2B buyers comparing China, Vietnam, India, Taiwan and Europe as OEM free-weight origins using the same specification, without country rankings."
 published_at: "2026-12-16"
-updated_at: "2026-12-16"
+updated_at: "2026-12-17"
 ---
 
 # Where to Source OEM Free Weights: China, Vietnam, India, Taiwan and Europe (2026)
 
-**Last updated:** 16 December 2026 (Asia/Shanghai)
+**Last updated:** 17 December 2026 (Asia/Shanghai)
 
-**Short answer:** There is no single “best” country from which to source OEM dumbbells, weight plates or kettlebells. China, Vietnam, India, Taiwan and Europe can all appear on a buyer’s request-for-quotation, but the useful comparison is not a country ranking. It is the same written specification, compared across origin, trade term, duty and origin rules, transit, samples, inspection and documents. Unit headlines are not enough. Build a landed-cost and risk view from dated official tariff data and a dated forwarder quote, then verify the plant the same way regardless of the country on the letterhead. MOQ is confirmed per product and specification. This page does not publish prices, duty rates or transit-time averages, and it does not comment on other factories.
+**Short answer:** There is no single “best” country from which to source OEM dumbbells, weight plates or kettlebells. China, Vietnam, India, Taiwan and Europe can all appear on a buyer’s request-for-quotation, but the useful comparison is not a country ranking. It is the same written specification, compared across origin, trade term, duty and origin rules, transit, samples, inspection and documents. Unit headlines are not enough. Build a landed-cost and risk view from dated official tariff data and a dated forwarder quote, then verify the plant the same way regardless of the country on the letterhead. MOQ is confirmed per product and specification. Duty rates and transit times vary by destination and shipment date, and this guide does not comment on other factories.
 
 PowerBaseFit manufactures free weights in Shandong, China, and has done so since 2008. The PowerBaseFit details are listed later on this page. They are not a ranking of China against other origins.
 
@@ -39,7 +39,7 @@ Send one request, with the same model, construction, weight range, logo method, 
 | Documents and intellectual property | Commercial documents the seller will issue; who owns molds, artwork and tooling; and what happens to them after the order. | Written ownership and document lists in the purchase file, not a website claim. |
 | Communication and follow-up | Language for technical and commercial points, time-zone overlap, and who answers after the deposit. | A written sample revision or a specification change is a better test than a brochure. |
 
-Do not compare unit amounts until those lines are in writing. After the factory handoff, add freight, insurance, duty, tax and inland delivery with the [landed-cost guide](https://www.chinafreeweight.com/resources/landed-cost-wholesale-free-weights). That page, and this one, do not publish prices.
+Do not compare unit amounts until those lines are in writing. After the factory handoff, add freight, insurance, duty, tax and inland delivery with the [landed-cost guide](https://www.chinafreeweight.com/resources/landed-cost-wholesale-free-weights).
 
 ## Duty and origin: use official schedules, not a country stereotype
 
@@ -83,7 +83,7 @@ Review current [dumbbell](https://www.chinafreeweight.com/products/dumbbells), [
 
 ### Is China always the cheapest origin for OEM free weights?
 
-No, and this page does not publish prices that would let anyone treat that as a rule. Factory amounts, freight, duty, tax, sample timing, inspection and packing all move the landed result. Compare a China quote with any other origin on the same specification, the same trade term and a dated official duty check.
+No. Factory quotes, freight, duty, tax, sample timing, inspection and packing all move the landed result. Compare a China quote with any other origin on the same specification, the same trade term and a dated official duty check.
 
 ### Should a buyer split an OEM free-weight program across more than one country?
 
@@ -99,11 +99,11 @@ Hold the product, packing and quantity constant. Align the Incoterms® 2020 rule
 
 ### Does this article rank countries or factories?
 
-No. It is a buyer-side method. It does not rank China, Vietnam, India, Taiwan or Europe, and it does not name or score other factories. PowerBaseFit is described only with confirmed facts, as one China-origin option you can inquire with.
+No. It is a buyer-side method. It does not rank China, Vietnam, India, Taiwan or Europe, and it does not name or score other factories. PowerBaseFit is included as one China-origin manufacturer you can inquire with.
 
 ## Request a same-specification quotation
 
-Send the construction, weight range, logo and color intent, packing, destination country, and the Incoterms® 2020 rule you want quoted. If you are comparing more than one origin, say so, so the reply can follow the same specification. MOQ is confirmed per product and specification. This page does not publish prices.
+Send the construction, weight range, logo and color intent, packing, destination country, and the Incoterms® 2020 rule you want quoted. If you are comparing more than one origin, say so, so the reply can follow the same specification. MOQ is confirmed per product and specification.
 
 [Request a quotation](https://www.chinafreeweight.com/contact)
 
