@@ -67,6 +67,7 @@ import { bumperPlateHubCorrosionEnglishPost } from "../../content/i18n/bumper-pl
 import { freeWeightIncotermsEnglishPost } from "../../content/i18n/free-weight-incoterms-guide";
 import { freeWeightPaymentTermsEnglishPost } from "../../content/i18n/free-weight-payment-terms-guide";
 import { freeWeightLotTraceabilityEnglishPost } from "../../content/i18n/free-weight-lot-traceability-guide";
+import { privateLabelFreeWeightsOemGuideEnglishPost } from "../../content/i18n/private-label-free-weights-oem-guide";
 import fs from "fs";
 import path from "path";
 import { getMultilingualBlogDocuments } from "../../lib/content/multilingual-blog-files";
@@ -2106,7 +2107,27 @@ function readPosts(): ResourcePost[] {
     updatedAt: freeWeightLotTraceabilityEnglishPost.updatedAt
   };
 
-  return [...legacyPosts, ...expansionPosts, ...commercialGrowthPosts, steelDumbbellPost, cableAttachmentPost, weightPlateTolerancePost, commercialOlympicBarbellPost, dumbbellHeadRetentionPost, kgLbFreeWeightPost, fixedVsAdjustablePost, barbellFinishPost, plateBarFitPost, barbellKnurlingPost, bumperPlateLoadingPost, barbellStraightnessPost, bumperPlateBouncePost, cableAttachmentLoadPost, dumbbellHandlePost, plateDiameterPost, rubberCoatingAdhesionPost, barbellShaftStrengthPost, cableAttachmentGripPost, bumperPlateHubPost, barbellSleeveRetentionPost, barbellCollarPost, barbellSleeveRotationPost, plateGripOpeningsPost, tricepsRopePost, latPulldownBarPost, barbellWhipPost, castIronPlateFinishPost, barbellSleeveSurfacePost, customColorFreeWeightsPost, barbellMassPost, weightPlateFlatnessPost, changePlatesPost, dumbbellRackPost, barbellShaftDiameterPost, rubberOdorPost, weightPlateMarkingsPost, hexDumbbellAlignmentPost, cableAttachmentSwivelPost, castIronPlateManufacturingPost, weightPlateEdgePost, rubberDumbbellHardnessPost, rubberDumbbellSurfacePost, cableAttachmentFinishPost, dumbbellEndCapPost, barbellPackagingPost, barbellMaintenancePost, urethaneDumbbellSurfacePost, neopreneVinylDumbbellPost, weightPlateStoragePost, privateLabelGtinPost, freeWeightAqlPost, freeWeightMoqPost, freeWeightProductionLeadTimePost, fixedVsRotatingDumbbellHandlePost, cableAttachmentWeldInspectionPost, fixedDumbbellImpactValidationPost, freeWeightTestReportVerificationPost, freeWeightToolingAgreementPost, freeWeightCorrectiveActionPost, freeWeightWarrantyClaimsPost, freeWeightContainerLoadingPost, freeWeightQualityAgreementPost, bumperPlateCrackPost, cableAttachmentBrandingPost, rubberDumbbellMoldDefectPost, bumperPlateHubCorrosionPost, freeWeightIncotermsPost, freeWeightPaymentTermsPost, freeWeightLotTraceabilityPost].sort((a, b) => {
+  const privateLabelFreeWeightsOemGuidePost: ResourcePost = {
+    slug: privateLabelFreeWeightsOemGuideEnglishPost.publicPath.split("/").filter(Boolean).at(-1) ?? privateLabelFreeWeightsOemGuideEnglishPost.entityId,
+    title: privateLabelFreeWeightsOemGuideEnglishPost.h1,
+    seoTitle: privateLabelFreeWeightsOemGuideEnglishPost.title,
+    metaDescription: privateLabelFreeWeightsOemGuideEnglishPost.description,
+    primaryKeyword: privateLabelFreeWeightsOemGuideEnglishPost.primaryKeyword,
+    secondaryKeywords: privateLabelFreeWeightsOemGuideEnglishPost.secondaryKeywords,
+    searchIntent: privateLabelFreeWeightsOemGuideEnglishPost.searchIntent,
+    content: privateLabelFreeWeightsOemGuideEnglishPost.content,
+    excerpt: getExcerpt(privateLabelFreeWeightsOemGuideEnglishPost.content),
+    readingTime: getReadingTime(privateLabelFreeWeightsOemGuideEnglishPost.content),
+    coverImage: privateLabelFreeWeightsOemGuideEnglishPost.images[0].src,
+    coverAlt: privateLabelFreeWeightsOemGuideEnglishPost.images[0].alt,
+    coverWidth: privateLabelFreeWeightsOemGuideEnglishPost.images[0].width,
+    coverHeight: privateLabelFreeWeightsOemGuideEnglishPost.images[0].height,
+    articleImages: privateLabelFreeWeightsOemGuideEnglishPost.images.slice(1).map((image) => ({ src: image.src, alt: image.alt, caption: image.caption ?? image.alt, width: image.width, height: image.height })),
+    publishedAt: privateLabelFreeWeightsOemGuideEnglishPost.publishedAt,
+    updatedAt: privateLabelFreeWeightsOemGuideEnglishPost.updatedAt
+  };
+
+  return [...legacyPosts, ...expansionPosts, ...commercialGrowthPosts, steelDumbbellPost, cableAttachmentPost, weightPlateTolerancePost, commercialOlympicBarbellPost, dumbbellHeadRetentionPost, kgLbFreeWeightPost, fixedVsAdjustablePost, barbellFinishPost, plateBarFitPost, barbellKnurlingPost, bumperPlateLoadingPost, barbellStraightnessPost, bumperPlateBouncePost, cableAttachmentLoadPost, dumbbellHandlePost, plateDiameterPost, rubberCoatingAdhesionPost, barbellShaftStrengthPost, cableAttachmentGripPost, bumperPlateHubPost, barbellSleeveRetentionPost, barbellCollarPost, barbellSleeveRotationPost, plateGripOpeningsPost, tricepsRopePost, latPulldownBarPost, barbellWhipPost, castIronPlateFinishPost, barbellSleeveSurfacePost, customColorFreeWeightsPost, barbellMassPost, weightPlateFlatnessPost, changePlatesPost, dumbbellRackPost, barbellShaftDiameterPost, rubberOdorPost, weightPlateMarkingsPost, hexDumbbellAlignmentPost, cableAttachmentSwivelPost, castIronPlateManufacturingPost, weightPlateEdgePost, rubberDumbbellHardnessPost, rubberDumbbellSurfacePost, cableAttachmentFinishPost, dumbbellEndCapPost, barbellPackagingPost, barbellMaintenancePost, urethaneDumbbellSurfacePost, neopreneVinylDumbbellPost, weightPlateStoragePost, privateLabelGtinPost, freeWeightAqlPost, freeWeightMoqPost, freeWeightProductionLeadTimePost, fixedVsRotatingDumbbellHandlePost, cableAttachmentWeldInspectionPost, fixedDumbbellImpactValidationPost, freeWeightTestReportVerificationPost, freeWeightToolingAgreementPost, freeWeightCorrectiveActionPost, freeWeightWarrantyClaimsPost, freeWeightContainerLoadingPost, freeWeightQualityAgreementPost, bumperPlateCrackPost, cableAttachmentBrandingPost, rubberDumbbellMoldDefectPost, bumperPlateHubCorrosionPost, freeWeightIncotermsPost, freeWeightPaymentTermsPost, freeWeightLotTraceabilityPost, privateLabelFreeWeightsOemGuidePost].sort((a, b) => {
       const priority = [
         "do-dumbbells-help-with-bone-density",
         "why-is-it-called-a-dumbbell",
