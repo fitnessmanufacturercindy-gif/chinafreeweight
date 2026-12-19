@@ -94,6 +94,7 @@ import { withBumperPlateHubCorrosionGuide } from "./bumper-plate-hub-corrosion-g
 import { withFreeWeightIncotermsGuide } from "./free-weight-incoterms-guide";
 import { withFreeWeightPaymentTermsGuide } from "./free-weight-payment-terms-guide";
 import { withFreeWeightLotTraceabilityGuide } from "./free-weight-lot-traceability-guide";
+import { withPrivateLabelFreeWeightsOemGuide } from "./private-label-free-weights-oem-guide";
 import { withArabicRubberBumperGuide } from "./arabic-rubber-bumper-guide";
 import { withArabicBlogIndex } from "./arabic-blog-index";
 import { withArabicHomepage } from "./arabic-homepage";
@@ -250,6 +251,7 @@ const bumperPlateHubCorrosionManifest = withBumperPlateHubCorrosionGuide(rubberD
 const freeWeightIncotermsManifest = withFreeWeightIncotermsGuide(bumperPlateHubCorrosionManifest);
 const freeWeightPaymentTermsManifest = withFreeWeightPaymentTermsGuide(freeWeightIncotermsManifest);
 const freeWeightLotTraceabilityManifest = withFreeWeightLotTraceabilityGuide(freeWeightPaymentTermsManifest);
+const privateLabelFreeWeightsOemGuideManifest = withPrivateLabelFreeWeightsOemGuide(freeWeightLotTraceabilityManifest);
 
 function withEnglishOlympicGuide(manifest: ContentManifest): ContentManifest {
   const slug = "olympic-vs-standard-weight-plates";
@@ -291,5 +293,5 @@ function withEnglishOlympicGuide(manifest: ContentManifest): ContentManifest {
 }
 
 export const multilingualManifest: ContentManifest = withBumperUpdateDates(withArabicBlogIndex(
-  withArabicRubberBumperGuide(withArabicHomepage(withoutRetiredRacksBenches(withEnglishOlympicGuide(freeWeightLotTraceabilityManifest))))
+  withArabicRubberBumperGuide(withArabicHomepage(withoutRetiredRacksBenches(withEnglishOlympicGuide(privateLabelFreeWeightsOemGuideManifest))))
 ));
