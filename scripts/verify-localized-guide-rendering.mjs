@@ -1,3 +1,4 @@
+import { expectedDefault } from "./verify-built-hreflang.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "@playwright/test";
@@ -21,7 +22,7 @@ export async function verifyLocalizedGuideRendering(config) {
   const routes = copies.map(({ locale, path: route }) => [locale, route]);
   const expectedAlternates = Object.fromEntries([
     ...routes.map(([locale, route]) => [hreflangByLocale[locale], `${siteUrl}${route}`]),
-    ["x-default", `${siteUrl}${routes.find(([locale]) => locale === "en")[1]}`]
+    ["x-default", `${siteUrl}${expectedDefault(routes)}`]
   ]);
   const artifactDirectory = path.join(process.cwd(), ".artifacts", config.artifactDirectory);
   const failures = [];

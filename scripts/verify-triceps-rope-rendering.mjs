@@ -1,3 +1,4 @@
+import { expectedDefault } from "./verify-built-hreflang.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "@playwright/test";
@@ -7,7 +8,7 @@ const { ropeCopies } = await import("../content/i18n/triceps-rope-guide-copy.ts"
 const routes = ropeCopies.map(({ locale, path: route }) => [locale, route]);
 const hreflangByLocale = { en: "en", "pt-BR": "pt-BR", es: "es", de: "de", fr: "fr", vi: "vi", sv: "sv", it: "it", nl: "nl", ar: "ar", ko: "ko", id: "id", pl: "pl" };
 const expectedHreflang = [...Object.values(hreflangByLocale), "x-default"];
-const expectedAlternates = Object.fromEntries([...routes.map(([locale, route]) => [hreflangByLocale[locale], `https://www.chinafreeweight.com${route}`]), ["x-default", `https://www.chinafreeweight.com${routes[0][1]}`]]);
+const expectedAlternates = Object.fromEntries([...routes.map(([locale, route]) => [hreflangByLocale[locale], `https://www.chinafreeweight.com${route}`]), ["x-default", `https://www.chinafreeweight.com${expectedDefault(routes)}`]]);
 const imageFragment = "/assets/resources/triceps-rope/";
 const artifactDirectory = path.join(process.cwd(), ".artifacts", "triceps-rope-2026-09-22");
 const banned = /(?<![\p{L}\p{N}])(?:SEO|GEO|AIO|AI|AI-generated|draft|TBD|placeholder|uncertain|pending|target keyword|search intent|rascunho|borrador|entwurf|brouillon|nháp|utkast|bozza|conceptversie|مسودة|초안|draf|szkic)(?![\p{L}\p{N}])/giu;

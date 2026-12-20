@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 
 import { legacyAssetRedirects, legacyRedirects } from "../lib/seo/legacy-redirects.mjs";
-import { alternates, attributes, decodeEntities, sortedLinks } from "./verify-built-hreflang.mjs";
+import { alternates, attributes, decodeEntities, expectedDefault, sortedLinks } from "./verify-built-hreflang.mjs";
 
 const PUBLIC_ORIGIN = "https://www.chinafreeweight.com";
 const RETIRED_SITEMAPS = ["/sitemap-index.xml", "/sitemaps/languages.xml"];
@@ -252,9 +252,9 @@ export async function validateSitemap({
           const extra = meta.alternates.filter((link) => !expected.has(JSON.stringify(link)));
           errors.push(`HTML hreflang differs from sitemap (missing ${JSON.stringify(missing)}, extra ${JSON.stringify(extra)}, sitemap/HTML counts ${links.length}/${meta.alternates.length})`);
         }
-        const english = new Set(links.filter(([lang, href]) => /^en(?:-|$)/i.test(lang) && href).map(([, href]) => href));
-        if (links.some(([lang, href]) => lang === "x-default" && !english.has(href))) {
-          errors.push("x-default does not match an English alternate");
+        const defaults = links.filter(([lang]) => lang === "x-default");
+        if (links.length && (defaults.length !== 1 || defaults[0][1] !== expectedDefault(links))) {
+          errors.push("Expected one x-default matching en or, without en, the alphabetically first locale");
         }
       }
       requireCheck(!errors.length, errors.join(". "));

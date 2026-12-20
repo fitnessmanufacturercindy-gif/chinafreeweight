@@ -18,7 +18,7 @@ export default function LocalizedInquirySubmit({
 }) {
   const { status, activationReason, handleInquirySubmit } = useInquirySubmit();
   return (
-    <form className="quote-form" action={action} method={method} onSubmit={(event) => void handleInquirySubmit(event)}>
+    <form className="quote-form" data-localized-inquiry="" action={action} method={method} onSubmit={(event) => void handleInquirySubmit(event)}>
       {children}
       <button type="submit" disabled={status === "submitting"}>
         {status === "submitting" ? inquiryCopy[locale].sending : submitLabel}

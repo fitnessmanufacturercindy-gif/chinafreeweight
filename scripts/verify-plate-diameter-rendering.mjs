@@ -1,3 +1,4 @@
+import { expectedDefault } from "./verify-built-hreflang.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "@playwright/test";
@@ -19,7 +20,7 @@ const routes = [
   ["pl", "/pl/blog/srednica-zewnetrzna-talerzy-profil-kontrola"],
 ];
 const expectedHreflang = [...routes.map(([locale]) => locale), "x-default"];
-const expectedAlternates = Object.fromEntries([...routes.map(([locale, route]) => [locale, `https://www.chinafreeweight.com${route}`]), ["x-default", `https://www.chinafreeweight.com${routes[0][1]}`]]);
+const expectedAlternates = Object.fromEntries([...routes.map(([locale, route]) => [locale, `https://www.chinafreeweight.com${route}`]), ["x-default", `https://www.chinafreeweight.com${expectedDefault(routes)}`]]);
 const imageFragment = "/assets/resources/weight-plate-diameter/";
 const artifactDirectory = path.join(process.cwd(), ".artifacts", "weight-plate-diameter-2026-09-13");
 const bannedVisibleTerms = /(?<![\p{L}\p{N}])(?:SEO|GEO|AIO|AI|AI-generated|draft|TBD|placeholder|uncertain|pending|target keyword|search intent|rascunho|borrador|entwurf|brouillon|nháp|utkast|bozza|conceptversie|مسودة|초안|draf|szkic)(?![\p{L}\p{N}])/giu;

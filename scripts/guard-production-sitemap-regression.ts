@@ -57,7 +57,8 @@ async function checkCandidate() {
     assert.equal(entry.images, undefined, entry.url);
     const languages = entry.alternates?.languages ?? {};
     assert.ok(Object.entries(languages).some(([lang, href]) => lang !== "x-default" && href === entry.url), entry.url);
-    assert.equal(languages["x-default"], languages.en, entry.url);
+    const firstLocale = Object.keys(languages).filter((key) => key !== "x-default").sort()[0];
+    assert.equal(languages["x-default"], languages.en ?? languages[firstLocale], entry.url);
     for (const href of Object.values(languages)) assert.ok(urls.has(String(href)), String(href));
   }
 

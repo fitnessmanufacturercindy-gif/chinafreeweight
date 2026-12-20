@@ -4032,7 +4032,7 @@ html[lang="nl"] .main-nav {
 
 @media (max-width: 700px) { .localized-page article { padding: 24px 18px 52px; } .localized-hero > p:not(.eyebrow), .localized-content p { font-size: 17px; } .localized-final-cta { padding: 26px 20px; } }
 
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form {
+.quote-form:where([data-localized-inquiry]) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
@@ -4042,7 +4042,7 @@ html[lang="nl"] .main-nav {
   background: #fff;
 }
 
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form label {
+.quote-form:where([data-localized-inquiry]) label {
   display: grid;
   gap: 8px;
   color: #25282d;
@@ -4050,14 +4050,14 @@ html[lang="nl"] .main-nav {
   font-weight: 750;
 }
 
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form label.full,
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form button {
+.quote-form:where([data-localized-inquiry]) label.full,
+.quote-form:where([data-localized-inquiry]) button {
   grid-column: 1 / -1;
 }
 
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form input,
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form select,
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form textarea {
+.quote-form:where([data-localized-inquiry]) input,
+.quote-form:where([data-localized-inquiry]) select,
+.quote-form:where([data-localized-inquiry]) textarea {
   width: 100%;
   min-height: 48px;
   padding: 12px 14px;
@@ -4068,9 +4068,9 @@ html[lang="nl"] .main-nav {
   font: inherit;
 }
 
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form textarea { min-height: 132px; resize: vertical; }
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form .spam-field { position: absolute; left: -10000px; }
-:is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form button {
+.quote-form:where([data-localized-inquiry]) textarea { min-height: 132px; resize: vertical; }
+.quote-form:where([data-localized-inquiry]) .spam-field { position: absolute; inset-inline-start: -10000px; }
+.quote-form:where([data-localized-inquiry]) button {
   min-height: 50px;
   border: 0;
   border-radius: 8px;
@@ -4082,9 +4082,9 @@ html[lang="nl"] .main-nav {
 }
 
 @media (max-width: 700px) {
-  :is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form { grid-template-columns: 1fr; padding: 20px 16px; }
-  :is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form label.full,
-  :is(html[lang="sv"], html[lang="ko"]) .localized-content .quote-form button { grid-column: auto; }
+  .quote-form:where([data-localized-inquiry]) { grid-template-columns: 1fr; padding: 20px 16px; }
+  .quote-form:where([data-localized-inquiry]) label.full,
+  .quote-form:where([data-localized-inquiry]) button { grid-column: auto; }
 }
 
 :is(html[lang="pt-BR"], html[lang="es"], html[lang="ko"]) .localized-hero-actions nav {
@@ -5654,7 +5654,7 @@ body {
 }
 
 .product-inquiry .quote-form .spam-field {
-  display: none;
+  display: none !important;
 }
 
 .product-inquiry .quote-form .full {
@@ -5871,4 +5871,25 @@ body {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* Reserve the physical right edge for the fixed chat link, including in RTL. */
+body:has(.quote-form, #oem-rfq-form) .whatsapp-button {
+  width: 44px !important;
+  height: 44px !important;
+  right: 8px !important;
+  box-shadow: 0 4px 12px rgba(31, 191, 85, 0.32) !important;
+}
+
+/* Wider screens have room for the button outside the centered forms. */
+@media (max-width: 1264px) {
+  body:has(.whatsapp-button) :is(.quote-form, #oem-rfq-form) {
+    padding-right: 52px;
+  }
+}
+
+:is(.quote-form, #oem-rfq-form),
+:is(.quote-form, #oem-rfq-form) :is(label, fieldset, input, select, textarea, button) {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }

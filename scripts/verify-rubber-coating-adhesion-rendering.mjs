@@ -1,3 +1,4 @@
+import { expectedDefault } from "./verify-built-hreflang.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "@playwright/test";
@@ -36,7 +37,7 @@ const hreflangByLocale = {
 const expectedHreflang = [...Object.values(hreflangByLocale), "x-default"];
 const expectedAlternates = Object.fromEntries([
   ...routes.map(([locale, route]) => [hreflangByLocale[locale], `https://www.chinafreeweight.com${route}`]),
-  ["x-default", `https://www.chinafreeweight.com${routes[0][1]}`],
+  ["x-default", `https://www.chinafreeweight.com${expectedDefault(routes)}`],
 ]);
 const imageFragment = "/assets/resources/rubber-coating-adhesion/";
 const artifactDirectory = path.join(process.cwd(), ".artifacts", "rubber-coating-adhesion-2026-09-14");

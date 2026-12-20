@@ -1,3 +1,4 @@
+import { expectedDefault } from "./verify-built-hreflang.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "@playwright/test";
@@ -21,7 +22,7 @@ const routes = [
 const expectedHreflang = [...routes.map(([locale]) => locale), "x-default"];
 const expectedAlternates = Object.fromEntries([
   ...routes.map(([locale, route]) => [locale, `https://www.chinafreeweight.com${route}`]),
-  ["x-default", `https://www.chinafreeweight.com${routes[0][1]}`],
+  ["x-default", `https://www.chinafreeweight.com${expectedDefault(routes)}`],
 ]);
 const imageFragment = "/assets/resources/cable-attachment-load/";
 const artifactDirectory = path.join(process.cwd(), ".artifacts", "cable-attachment-load-2026-09-11");

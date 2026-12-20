@@ -313,7 +313,10 @@ test("the Arabic bumper guide is published independently and links to the projec
   const props = (path: string) => ({ params: Promise.resolve({ locale: "ar", segments: path.split("/").slice(2) }) });
   const render = async (path: string) => renderToStaticMarkup(await localized.default(props(path)));
   const metadata = await localized.generateMetadata(props(guidePath));
-  assert.deepEqual(metadata.alternates?.languages, { ar: `${siteUrl}${guidePath}` });
+  assert.deepEqual(metadata.alternates?.languages, {
+    ar: `${siteUrl}${guidePath}`,
+    "x-default": `${siteUrl}${guidePath}`
+  });
   assert.ok(localized.generateStaticParams().some(({ locale, segments }) => `/${locale}/${segments.join("/")}` === guidePath));
   const { default: sitemap } = await import("../../app/sitemap");
   assert.ok(sitemap().some(({ url }) => url === `${siteUrl}${guidePath}`));
