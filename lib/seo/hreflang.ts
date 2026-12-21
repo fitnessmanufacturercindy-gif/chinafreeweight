@@ -18,7 +18,8 @@ export function buildLanguageCluster(
     languages[locale.hreflang] = url;
   }
 
-  if (languages.en) languages["x-default"] = languages.en;
+  const fallback = languages.en ?? languages[Object.keys(languages).sort()[0]];
+  if (fallback) languages["x-default"] = fallback;
   return languages;
 }
 

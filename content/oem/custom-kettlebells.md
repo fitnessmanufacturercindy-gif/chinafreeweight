@@ -14,21 +14,21 @@ This page is the OEM inquiry landing page for **custom kettlebells**. It is not 
 
 ![Showroom rack of colour and cast-iron kettlebells with kilogram marks only](/assets/oem/custom-kettlebells/a11-1-kettlebell-display-rack.webp)
 
-## Where to go on this site (so this page does not repeat other URLs)
+## Product options and ordering guides
 
-| If you need… | Use this URL |
+| If you need… | Explore |
 |---|---|
 | The overall OEM / private-label program | [OEM](/oem) |
-| The accessory catalog that currently lists kettlebells | [Gym accessories](/products/gym-accessories) |
+| The kettlebell catalog | [Gym accessories](/products/gym-accessories) |
 | A specific construction already listed | [Cast iron kettlebell](/products/gym-accessories/cast-iron-kettlebell) · [Competition kettlebell](/products/gym-accessories/competition-kettlebell) · [Vinyl kettlebell](/products/gym-accessories/vinyl-kettlebell) |
 | How to choose among those constructions | [Commercial kettlebell buying guide](/resources/commercial-kettlebell-buying-guide) |
 | How logo methods are chosen | [Custom logo options](/resources/custom-logo-options-dumbbells-weight-plates) |
 
-Kettlebells are listed under gym accessories. This page does not present a separate kettlebell category URL.
+Kettlebells are listed under gym accessories.
 
 ## Constructions to specify on the RFQ
 
-Only the three constructions above are listed as live kettlebell products on this site. This page does not add other types. If you need a construction that is not on those pages, ask whether it is current before you treat it as available.
+Our catalog includes cast iron, competition and vinyl kettlebells. For other constructions, contact us to check availability.
 
 On a quote request, name at least:
 
@@ -67,13 +67,13 @@ Send the same list whether you are asking for an OEM program or for a bulk facto
 - Sample and inspection requirements
 - Whether later reorders should repeat the same specification
 
-A general template is in the [commercial RFQ checklist](/resources/commercial-free-weight-rfq-checklist). We will confirm the MOQ per product and specification, the sample route and the lead time, and we will quote the project. No prices are listed here.
+A general template is in the [commercial RFQ checklist](/resources/commercial-free-weight-rfq-checklist). Send your specifications and quantities for a factory quotation. We’ll confirm the MOQ per product and specification, sample arrangements and lead time.
 
 ## What PowerBaseFit can confirm today
 
 PowerBaseFit has manufactured free weights in Shandong, China, since 2008 and works with 7829+ cooperative clients. Kettlebell OEM, private-label and bulk supply are part of that work, alongside [dumbbells](/products/dumbbells), [weight plates](/products/weight-plates) and other [gym accessories](/products/gym-accessories). See also the [OEM program](/oem) and the [factory page](/factory).
 
-The facts we will put on a quotation are the construction and customization that apply to your list, the MOQ per product and specification, the sample terms and the lead time. We do not publish prices, a typical MOQ figure, or a kettlebell dimension or color table on this page.
+Your quotation will cover construction, customization, MOQ per product and specification, sample terms and lead time. Include any specific dimensions and colors in your inquiry.
 
 ## OEM customization overview
 

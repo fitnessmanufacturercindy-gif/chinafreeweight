@@ -256,7 +256,8 @@
   .splitHero, .productHero, .coreHero, .categoryHero, .articleHero { min-height: auto; padding: 46px 0 38px; gap: 30px; }
   .heroMedia, .productMainImage { min-height: 330px; }
   .heroMedia > img, .productMainImage > img, .categoryHero > img, .coreHero > img, .coreHero > .caseImage img, .articleHero > img { height: 360px; }
-  .trustBar, .capabilityStrip, .editorialGrid, .faqGrid, .twoColumn, .productGrid, .postGrid, .categoryGrid, .proofGrid, .mediaBand { grid-template-columns: 1fr; }
+  .trustBar, .capabilityStrip, .faqGrid, .twoColumn, .productGrid, .postGrid, .categoryGrid, .proofGrid, .mediaBand { grid-template-columns: 1fr; }
+  .editorialGrid { grid-template-columns: minmax(0,1fr); }
   .formSection { padding-inline: 0; }
   .formSection :global(.quote-form) { grid-template-columns: 1fr; padding: 20px; }
   .formSection :global(.quote-form label) { grid-column: 1/-1; }

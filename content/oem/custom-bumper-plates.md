@@ -14,9 +14,9 @@ This page is the OEM inquiry landing page for **bumper plates**. It is not the g
 
 ![IWF-colour bumper plates in 5, 10, 15, 20 and 25 kg, with stacked kilogram marks and steel inserts and no brand](/assets/oem/custom-bumper-plates/a08-1-iwf-bumper-plates-5-10-15-20-25kg.webp)
 
-## Where to go on this site (so this page does not repeat other URLs)
+## Product options and ordering guides
 
-| If you need… | Use this URL |
+| If you need… | Explore |
 |---|---|
 | The overall OEM / private-label program | [OEM](/oem) |
 | The full weight-plate catalog | [Weight plates](/products/weight-plates) |
@@ -84,13 +84,13 @@ Send the same list whether you are asking for an OEM program or for a bulk facto
 - Sample and inspection requirements
 - Whether later reorders should repeat the same specification
 
-A general template is in the [commercial RFQ checklist](/resources/commercial-free-weight-rfq-checklist). We will confirm the MOQ per product and specification, the sample route and the lead time, and we will quote the project. No prices are listed here.
+A general template is in the [commercial RFQ checklist](/resources/commercial-free-weight-rfq-checklist). Send your specifications and quantities for a factory quotation. We’ll confirm the MOQ per product and specification, sample arrangements and lead time.
 
 ## What PowerBaseFit can confirm today
 
 PowerBaseFit has manufactured free weights in Shandong, China, since 2008 and works with 7829+ cooperative clients. Bumper-plate OEM, private-label and bulk supply are part of that work, alongside [dumbbells](/products/dumbbells), other [weight plates](/products/weight-plates) and [gym accessories](/products/gym-accessories). See also the [OEM program](/oem) and the [factory page](/factory).
 
-The facts we will put on a quotation are the construction and customization that apply to your list, the MOQ per product and specification, the sample terms and the lead time. We do not publish prices, a typical MOQ figure, or a standard bumper-plate test table on this page.
+Your quotation will cover construction, customization, MOQ per product and specification, sample terms and lead time. Include any specific testing requirements in your inquiry.
 
 ## OEM customization overview
 

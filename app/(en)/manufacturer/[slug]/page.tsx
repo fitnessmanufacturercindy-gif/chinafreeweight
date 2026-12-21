@@ -277,7 +277,7 @@ export default async function LandingPage({ params }: PageProps) {
     inLanguage: "en",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
-      { "@type": "ListItem", position: 2, name: "Manufacturer", item: absoluteUrl("/manufacturer") },
+      { "@type": "ListItem", position: 2, name: "Our Factory", item: absoluteUrl("/factory") },
       { "@type": "ListItem", position: 3, name: page.data.title || "Rubber Hex Dumbbell Manufacturer", item: pageUrl }
     ]
   };

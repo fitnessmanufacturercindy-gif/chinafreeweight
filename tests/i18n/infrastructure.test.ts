@@ -407,7 +407,8 @@ test("multilingual commercial expansion: six active A-grade pages are deep, uniq
     const alternates = buildLocalizedMetadata(content, contentRepository, siteUrl, "PowerBaseFit").alternates?.languages;
     const hasEnglishEquivalent = Boolean(contentRepository.getPublishedVersion(content.entity.id, "en"));
     assert.ok(alternates && alternates["pt-BR"] && alternates.es, `${content.version.publicPath}: hreflang cluster`);
-    assert.equal(alternates?.["x-default"], alternates?.en, `${content.version.publicPath}: only English is x-default`);
+    const fallback = Object.entries(alternates).filter(([key]) => key !== "x-default").sort()[0][1];
+    assert.equal(alternates["x-default"], alternates.en ?? fallback, content.version.publicPath);
     assert.equal(Boolean(alternates?.en), hasEnglishEquivalent, `${content.version.publicPath}: English hreflang only when an English equivalent exists`);
     const inbound = contentRepository.listPublished({ locale: content.version.locale })
       .some(({ entity, version }) => entity.id !== content.entity.id && version.internalLinks.some((link) => link.targetContentId === content.entity.id));

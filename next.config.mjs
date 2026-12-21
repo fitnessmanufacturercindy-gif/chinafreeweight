@@ -19,6 +19,7 @@ function redirectFromApex({ source, destination }) {
 
 /** @type {import("next").NextConfig} */
 const nextConfig = {
+  poweredByHeader: false,
   skipTrailingSlashRedirect: true,
   experimental: {
     globalNotFound: true,
@@ -36,6 +37,20 @@ const nextConfig = {
       {
         source: "/:path*",
         headers: [
+          { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
+          {
+            key: "Content-Security-Policy-Report-Only",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' https://googletagmanager.com https://*.googletagmanager.com https://google-analytics.com https://*.google-analytics.com",
+              "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+              "font-src 'self' data: https://fonts.gstatic.com",
+              "img-src 'self' data: blob: https:",
+              "connect-src 'self' https://formsubmit.co https://googletagmanager.com https://*.googletagmanager.com https://google-analytics.com https://*.google-analytics.com https://*.analytics.google.com",
+              "frame-src 'self' https://www.googletagmanager.com https://www.openstreetmap.org",
+              "form-action 'self' https://formsubmit.co"
+            ].join("; ")
+          },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
