@@ -2,6 +2,12 @@ import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
+export function expectedDefault(links) {
+  const cluster = new Map(links);
+  cluster.delete("x-default");
+  return cluster.get("en") ?? cluster.get([...cluster.keys()].sort()[0]);
+}
+
 export function decodeEntities(value) {
   const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
   return value.replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi, (entity, code) => {
@@ -64,8 +70,8 @@ export function verifyBuiltHreflang(buildDir = ".next") {
     if (!links.some(([code, href]) => code !== "x-default" && href === url)) {
       errors.push("Missing self hreflang");
     }
-    if (cluster.get("x-default") !== cluster.get("en")) {
-      errors.push("x-default must equal English or be absent with English");
+    if (cluster.get("x-default") !== expectedDefault(links)) {
+      errors.push("x-default must match en or, without en, the alphabetically first locale");
     }
     for (const [code, href] of links) {
       if (code !== "x-default") languageCodes.add(code);

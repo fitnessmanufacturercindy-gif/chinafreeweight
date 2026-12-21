@@ -24,7 +24,7 @@ This English guide is the recommended material-comparison page for CPU, TPU and 
 - **CPU = Cast Polyurethane.** Liquid polyurethane is mixed, poured into a mold around the steel head and chemically cured as a thermoset coating. **PowerBaseFit's CPU dumbbells are made this way: cast (poured) polyurethane, not a TPU or other thermoplastic process.**
 - **TPU = thermoplastic polyurethane.** It is also a polyurethane family, but it is thermoplastic. The process used on a PowerBaseFit TPU model is confirmed with the quotation; this page does not state a single factory-wide molding method for that line.
 - **PU / "urethane"** is an umbrella term. Some sellers use it loosely for CPU, some for TPU. If a quotation says only "PU", ask which process is used. In the PowerBaseFit catalog, CPU, TPU and PU dumbbells are listed as separate lines; the **PU Dumbbell** line is also **cast (poured) polyurethane**.
-- **Rubber** means a vulcanized rubber coating on the head. Compound, odor and wear vary by formulation. This page does not state whether a given PowerBaseFit rubber model uses a virgin or recycled compound; that is confirmed per product and specification if it needs to be written on the order.
+- **Rubber** means a vulcanized rubber coating on the head. Compound, odor and wear vary by formulation.
 
 ## CPU vs TPU vs rubber: side-by-side comparison
 
@@ -74,7 +74,7 @@ Certificates and audit reports can be reviewed after an inquiry or during a fact
 
 ## What PowerBaseFit can confirm today
 
-PowerBaseFit has manufactured free weights in Shandong, China, since 2008 and works with 7829+ cooperative clients. CPU (cast polyurethane), PU (also cast polyurethane), TPU and rubber dumbbells are part of the live catalog. The facts we will put on a quotation are the construction that applies to your list, the MOQ per product and specification, the sample terms and the lead time. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors or packing can take longer. Free samples are available; sample terms are confirmed with the inquiry. We do not publish prices, a typical MOQ figure, hardness, coating thickness or a rubber-compound recipe on this page.
+PowerBaseFit has manufactured free weights in Shandong, China, since 2008 and works with 7829+ cooperative clients. CPU (cast polyurethane), PU (also cast polyurethane), TPU and rubber dumbbells are part of the live catalog. The facts we will put on a quotation are the construction that applies to your list, the MOQ per product and specification, the sample terms and the lead time. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors or packing can take longer. Free samples are available; sample terms are confirmed with the inquiry. For a tailored quotation, include any requirements for hardness, coating thickness or rubber formulation.
 
 ## FAQ
 
@@ -112,7 +112,7 @@ Ask for the process in writing (cast / poured polyurethane versus a thermoplasti
 
 ## Request an OEM quote
 
-Send the target material (CPU, TPU or rubber), the closest live models, the weight list, quantities, logo and color intent, packing, destination, and the Incoterms® 2020 rule you want quoted, if you have one. MOQ is confirmed per product and specification. This page does not publish prices.
+For a factory quotation, send the target material (CPU, TPU or rubber), the catalog models closest to your requirements, the weight list, quantities, logo and color intent, packing, destination, and the Incoterms® 2020 rule you want quoted, if you have one. MOQ is confirmed per product and specification.
 
 [Request a quotation](/contact)
 
