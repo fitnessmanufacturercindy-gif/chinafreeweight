@@ -123,7 +123,7 @@ export default function ContactPage() {
 
       <section className="form-section" id="inquiry">
         <div className="form-intro">
-          <span>High-Conversion Inquiry Form</span>
+          <span>Direct B2B Inquiry Form</span>
           <h2>Tell us what you need. We will prepare a clear quotation.</h2>
           <p>
             The more details you share, the faster we can estimate product
@@ -137,7 +137,7 @@ export default function ContactPage() {
           <div className="contact-direct">
             <strong>Kloe Du</strong>
             <a href="tel:+8618963018533">+86 18963018533</a>
-            <InquiryDirectContact />
+            <InquiryDirectContact wrapEmail />
           </div>
         </div>
 
@@ -495,9 +495,11 @@ export default function ContactPage() {
         }
 
         .contact-direct a[href^="mailto:"] {
-          font-size: clamp(12px, 3.5vw, 16px);
-          font-size: min(6.5cqi, 16px);
-          white-space: nowrap;
+          font-size: clamp(14px, 6.5cqi, 16px);
+          text-transform: none;
+          letter-spacing: normal;
+          white-space: normal;
+          overflow-wrap: normal;
         }
 
         .quote-form {

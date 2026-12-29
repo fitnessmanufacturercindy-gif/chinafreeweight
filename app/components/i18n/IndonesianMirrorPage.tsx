@@ -8,7 +8,6 @@ import { siteUrl } from "../../site";
 import { Fragment, type ReactNode } from "react";
 import { groupedBlogPosts, relatedProductLinks } from "../../../lib/content/internal-links";
 import { BlogRelatedLinks, InternalLinkList, ProjectHomeBreadcrumb, ProjectLinkList, relatedProductHeading } from "./InternalLinkLists";
-import { canLinkToBlogPath } from "../../resources/blog-links";
 import {
   ArrowRight,
   CheckCircle2,
@@ -95,22 +94,18 @@ function productData(content: PublishedContent): ProductData | undefined {
   return product && { ...product, gallery: undefined };
 }
 
-function paragraphs(content?: string) {
-  return (content ?? "").split("\n\n").filter(Boolean).map((item) => <p key={item}>{item}</p>);
+function paragraphs(content: string | undefined, publicPath: string) {
+  return (content ?? "").split("\n\n").filter(Boolean).map((item) => <p key={item}>{renderLocalizedInlineMarkdown(item, publicPath)}</p>);
 }
 
 function markdownContent(content: string, publicPath: string) {
   return content.split(/\n\n+/u).filter(Boolean).map((group, index) => {
-    if (group.startsWith("### ")) return <h3 key={`${group}-${index}`}>{group.slice(4)}</h3>;
+    if (group.startsWith("### ")) return <h3 key={`${group}-${index}`}>{renderLocalizedInlineMarkdown(group.slice(4), publicPath)}</h3>;
     const lines = group.split("\n").filter(Boolean);
     if (lines.every((line) => line.startsWith("- "))) {
       return (
         <ul key={`${group}-${index}`}>
-          {lines.map((line) => {
-            const value = line.slice(2);
-            const link = value.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/u);
-            return <li key={line}>{link && canLinkToBlogPath(link[2]) ? <a href={link[2]}>{link[1]}</a> : link?.[1] ?? value}</li>;
-          })}
+          {lines.map((line) => <li key={line}>{renderLocalizedInlineMarkdown(line.slice(2), publicPath)}</li>)}
         </ul>
       );
     }
@@ -142,16 +137,16 @@ function EditorialBlock({ block, publicPath }: { block: ContentBlock; publicPath
     <article className={styles.editorialBlock}>
       {block.heading ? <h2>{block.heading}</h2> : null}
       {block.data?.component === "definition" && typeof block.data.term === "string" ? <strong className={styles.term}>{block.data.term}</strong> : null}
-      {paragraphs(block.content)}
+      {paragraphs(block.content, publicPath)}
       {typeof block.data?.markdown === "string" ? markdownContent(block.data.markdown, publicPath) : null}
       {columns.length && rows.length ? (
         <div className={styles.tableWrap}>
           <table><thead><tr>{columns.map((column) => <th key={column}>{column}</th>)}</tr></thead>
-            <tbody>{rows.map((row, index) => <tr key={index}>{row.map((cell, cellIndex) => <td key={`${index}-${cellIndex}`}>{cell}</td>)}</tr>)}</tbody>
+            <tbody>{rows.map((row, index) => <tr key={index}>{row.map((cell, cellIndex) => <td key={`${index}-${cellIndex}`}>{renderLocalizedInlineMarkdown(cell, publicPath)}</td>)}</tr>)}</tbody>
           </table>
         </div>
       ) : null}
-      {items.length ? <ul>{items.map((item) => <li key={item}><CheckCircle2 size={18} />{item}</li>)}</ul> : null}
+      {items.length ? <ul>{items.map((item) => <li key={item}><CheckCircle2 size={18} />{renderLocalizedInlineMarkdown(item, publicPath)}</li>)}</ul> : null}
     </article>
   );
 }
@@ -250,7 +245,7 @@ function ContactMirror({ version }: { version: Version }) {
       </section>
       <section className={styles.infoSection}><div className={styles.sectionHeading}><span>{tr(locale, "Informasi pabrik", "Informacje o fabryce", "Fabrieksinformatie")}</span><h2>{tr(locale, "Basis manufaktur dan ekspor", "Baza produkcyjna i eksportowa", "Productie- en exportbasis")}</h2><p>{tr(locale, "Produsen beban bebas untuk pembeli B2B yang memerlukan komunikasi jelas, produksi stabil, dan dukungan produk siap ekspor.", "Producent wolnych ciężarów dla buyerów B2B wymagających jasnej komunikacji, stabilnej produkcji i wsparcia eksportowego.", "Fabrikant van vrije gewichten voor B2B-inkopers die heldere communicatie, stabiele productie en exportondersteuning nodig hebben.")}</p></div><div className={styles.editorialGrid}>{factoryFacts.map(([heading, copy]) => <article className={styles.editorialBlock} key={heading}><h3>{heading}</h3><p>{copy}</p></article>)}</div></section>
       <section className={styles.mapSection}><div><span>{tr(locale, "Lokasi basis produksi", "Lokalizacja produkcji", "Productielocatie")}</span><h2>Dezhou, Shandong, China</h2><p>North Head of Sunguan Road, Ningjin County, Dezhou City, Shandong Province, China.</p></div><iframe title={tr(locale, "Lokasi PowerBaseFit di OpenStreetMap", "Lokalizacja PowerBaseFit w OpenStreetMap", "Locatie van PowerBaseFit op OpenStreetMap")} src="https://www.openstreetmap.org/export/embed.html?bbox=116.775%2C37.618%2C116.825%2C37.655&layer=mapnik&marker=37.631564%2C116.790819" loading="lazy" /></section>
-      <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, "Pertanyaan sebelum meminta penawaran", "Najczęstsze pytania przed wysłaniem zapytania", "Veelgestelde vragen vóór een offerteaanvraag")}</h2></div><div className={styles.faqGrid}>{contactFaq.map(([question, answer]) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}</div></section>
+      <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, "Pertanyaan sebelum meminta penawaran", "Najczęstsze pytania przed wysłaniem zapytania", "Veelgestelde vragen vóór een offerteaanvraag")}</h2></div><div className={styles.faqGrid}>{contactFaq.map(([question, answer]) => <article key={question}><h3>{question}</h3><p>{renderLocalizedInlineMarkdown(answer, version.publicPath)}</p></article>)}</div></section>
       <FinalCta locale={locale} href={`#${sectionId}`} />
     </main>
   );
@@ -298,8 +293,8 @@ function ProductMirror({ content }: { content: PublishedContent }) {
       </> : <>
       {images.length > 1 ? <section className={styles.gallery}>{images.slice(0, 5).map((image, index) => <img key={image} src={image} alt={`${version.h1} — ${tr(locale, "tampilan", "widok", "beeld")} ${index + 1}`} loading={index ? "lazy" : "eager"} />)}</section> : null}
       <section className={styles.productOverview}><div className={styles.sectionHeading}><span>{tr(locale, "Ikhtisar produk", "Przegląd produktu", "Productoverzicht")}</span><h2>{tr(locale, `Spesifikasi dan keputusan pembelian ${version.h1}`, `Specyfikacja i decyzje zakupowe — ${version.h1}`, `Specificatie en inkoopbeslissingen — ${version.h1}`)}</h2><p>{textBlock(version.body[0], version.description)}</p></div><EditorialGrid version={version} start={1} end={5} insert={quoteInsert} />{specsIndex === 0 ? quoteSection : null}</section>
-      <section className={styles.darkBand}><div><span>{tr(locale, "Fitur utama", "Najważniejsze punkty", "Belangrijkste punten")}</span><h2>{tr(locale, "Hal yang perlu dikonfirmasi sebelum sampel dan produksi", "Co potwierdzić przed próbką i produkcją", "Wat u vóór monster en productie bevestigt")}</h2></div><ul>{featureItems.map((item) => <li key={item}><CheckCircle2 />{item}</li>)}</ul></section>
-      <section className={styles.twoColumn}><div><span>{tr(locale, "Aplikasi", "Zastosowanie", "Toepassing")}</span><h2>{tr(locale, "Penggunaan dan posisi produk", "Sposób użycia i pozycjonowanie produktu", "Gebruik en positionering van het product")}</h2><p>{textBlock(version.body[5], version.description)}</p><ul>{(locale === "nl" ? ["Commerciële sportscholen", "Distributeurs en importeurs", "Private-labelprojecten"] : locale === "pl" ? ["Siłownie komercyjne", "Dystrybutorzy i importerzy", "Projekty marki własnej"] : ["Gym komersial", "Distributor dan importir", "Proyek merek sendiri"]).map((item) => <li key={item}>{item}</li>)}</ul></div><div><span>{tr(locale, "OEM dan merek sendiri", "OEM i marka własna", "OEM en private label")}</span><h2>{tr(locale, "Opsi merek untuk pasar Indonesia", "Opcje marki dla rynku polskiego", "Merkopties voor de Nederlandse markt")}</h2><ul>{oemItems.map((item) => <li key={item}><ShieldCheck />{item}</li>)}</ul></div></section>
+      <section className={styles.darkBand}><div><span>{tr(locale, "Fitur utama", "Najważniejsze punkty", "Belangrijkste punten")}</span><h2>{tr(locale, "Hal yang perlu dikonfirmasi sebelum sampel dan produksi", "Co potwierdzić przed próbką i produkcją", "Wat u vóór monster en productie bevestigt")}</h2></div><ul>{featureItems.map((item) => <li key={item}><CheckCircle2 />{renderLocalizedInlineMarkdown(item, version.publicPath)}</li>)}</ul></section>
+      <section className={styles.twoColumn}><div><span>{tr(locale, "Aplikasi", "Zastosowanie", "Toepassing")}</span><h2>{tr(locale, "Penggunaan dan posisi produk", "Sposób użycia i pozycjonowanie produktu", "Gebruik en positionering van het product")}</h2><p>{textBlock(version.body[5], version.description)}</p><ul>{(locale === "nl" ? ["Commerciële sportscholen", "Distributeurs en importeurs", "Private-labelprojecten"] : locale === "pl" ? ["Siłownie komercyjne", "Dystrybutorzy i importerzy", "Projekty marki własnej"] : ["Gym komersial", "Distributor dan importir", "Proyek merek sendiri"]).map((item) => <li key={item}>{item}</li>)}</ul></div><div><span>{tr(locale, "OEM dan merek sendiri", "OEM i marka własna", "OEM en private label")}</span><h2>{tr(locale, "Opsi merek untuk pasar Indonesia", "Opcje marki dla rynku polskiego", "Merkopties voor de Nederlandse markt")}</h2><ul>{oemItems.map((item) => <li key={item}><ShieldCheck />{renderLocalizedInlineMarkdown(item, version.publicPath)}</li>)}</ul></div></section>
       <section className={styles.infoSection}><EditorialGrid version={version} start={5} end={12} insert={quoteInsert} /></section>
       <div className={styles.infoSection}>
         <InternalLinkList heading={relatedProductHeading(locale)} links={relatedProductLinks(content)} />
@@ -321,7 +316,7 @@ function ArticleMirror({ content }: { content: PublishedContent }) {
       <section className={styles.articleHero}><div><a href={tr(locale, "/id/blog", "/pl/blog", "/nl/blog")}>← {tr(locale, "Semua panduan", "Wszystkie poradniki", "Alle inkoopgidsen")}</a><span>{tr(locale, "Panduan teknis untuk pembeli Indonesia", "Poradnik techniczny dla polskich buyerów", "Technische gids voor Nederlandse B2B-inkopers")}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.articleMeta}>{tr(locale, "Ditulis oleh", "Autor", "Auteur")} {version.author?.name} · {tr(locale, "Ditinjau oleh", "Weryfikacja", "Technische controle")} {version.reviewedBy?.name}</div></div>{hero ? <picture>{avifSibling(hero) ? <source srcSet={avifSibling(hero)} type="image/avif" sizes="(max-width: 900px) 100vw, 52vw" /> : null}<img src={hero} alt={version.images[0]?.alt ?? version.h1} width={version.images[0]?.width} height={version.images[0]?.height} fetchPriority="high" decoding="async" sizes="(max-width: 900px) 100vw, 52vw" /></picture> : null}</section>
       <div className={styles.articleLayout}><aside><strong>{tr(locale, "Dalam panduan ini", "W tym poradniku", "In deze gids")}</strong>{version.body.slice(0, 12).map((block) => block.heading ? <a key={block.id} href={`#${block.id}`}>{block.heading}</a> : null)}</aside><article className={styles.articleBody}>{version.body.map((block, index) => { const image = version.images[inlineImagePositions.indexOf(index) + 1]; return <div id={block.id} key={block.id}><EditorialBlock block={block} publicPath={version.publicPath} />{inlineImagePositions.includes(index) && image ? <figure><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure> : null}</div>; })}</article></div>
       <BlogRelatedLinks locale={locale} entity={content.entity} className={styles.infoSection} />
-      <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{item.answer}</p></article>)}</div></section>
+      <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{renderLocalizedInlineMarkdown(item.answer, version.publicPath)}</p></article>)}</div></section>
       <FinalCta locale={locale} />
     </main>
   );
@@ -416,7 +411,7 @@ function CoreMirror({ content }: { content: PublishedContent }) {
   return (
     <main className={`${styles.page} ${styles.corePage}`} data-page-family="core">
       {entity.type === "projects" ? <div className={styles.infoSection}><ProjectHomeBreadcrumb version={version} /></div> : null}
-      <section className={styles.coreHero}><div><span>PowerBaseFit · {tr(locale, "Pasokan B2B", "Dostawy B2B", "B2B-levering")}</span><h1>{version.h1}</h1><p>{version.description}</p><a className={styles.primaryButton} href={tr(locale, "/id/kontak", "/pl/kontakt", "/nl/contact")}>{tr(locale, "Diskusikan proyek", "Omów projekt", "Bespreek uw project")} <ArrowRight size={20} /></a></div>{usesLocalizedCaseImages && heroImage ? <figure className={styles.caseImage}><picture>{avifSibling(heroImage.src) ? <source srcSet={avifSibling(heroImage.src)} type="image/avif" /> : null}<img src={heroImage.src} alt={heroImage.alt} width={heroImage.width} height={heroImage.height} /></picture>{heroImage.caption ? <figcaption>{heroImage.caption}</figcaption> : null}</figure> : images[0] ? <img src={images[0]} alt={version.h1} /> : null}</section><section className={styles.capabilityStrip}><div><Factory />{tr(locale, "Produksi terkontrol", "Kontrolowana produkcja", "Gecontroleerde productie")}</div><div><ShieldCheck />{tr(locale, "Spesifikasi dan QC", "Specyfikacja i QC", "Specificatie en QC")}</div><div><Globe2 />{tr(locale, "Ekspor ke pasar global", "Eksport na rynki międzynarodowe", "Export naar internationale markten")}</div></section><section className={styles.infoSection}><EditorialGrid version={version} start={0} end={5} /></section>{usesLocalizedCaseImages && detailImages.length > 0 ? <section className={styles.mediaBand}>{detailImages.map((image) => <figure className={styles.caseImage} key={image.id}><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure>)}</section> : images.length > 1 ? <section className={styles.mediaBand}>{images.slice(1).map((image, index) => <img key={image} src={image} alt={`${version.h1} ${index + 2}`} />)}</section> : null}<section className={styles.infoSection}><EditorialGrid version={version} start={5} /></section>{usesLocalizedCaseImages && version.faq.length > 0 ? <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{item.answer}</p></article>)}</div></section> : null}
+      <section className={styles.coreHero}><div><span>PowerBaseFit · {tr(locale, "Pasokan B2B", "Dostawy B2B", "B2B-levering")}</span><h1>{version.h1}</h1><p>{version.description}</p><a className={styles.primaryButton} href={tr(locale, "/id/kontak", "/pl/kontakt", "/nl/contact")}>{tr(locale, "Diskusikan proyek", "Omów projekt", "Bespreek uw project")} <ArrowRight size={20} /></a></div>{usesLocalizedCaseImages && heroImage ? <figure className={styles.caseImage}><picture>{avifSibling(heroImage.src) ? <source srcSet={avifSibling(heroImage.src)} type="image/avif" /> : null}<img src={heroImage.src} alt={heroImage.alt} width={heroImage.width} height={heroImage.height} /></picture>{heroImage.caption ? <figcaption>{heroImage.caption}</figcaption> : null}</figure> : images[0] ? <img src={images[0]} alt={version.h1} /> : null}</section><section className={styles.capabilityStrip}><div><Factory />{tr(locale, "Produksi terkontrol", "Kontrolowana produkcja", "Gecontroleerde productie")}</div><div><ShieldCheck />{tr(locale, "Spesifikasi dan QC", "Specyfikacja i QC", "Specificatie en QC")}</div><div><Globe2 />{tr(locale, "Ekspor ke pasar global", "Eksport na rynki międzynarodowe", "Export naar internationale markten")}</div></section><section className={styles.infoSection}><EditorialGrid version={version} start={0} end={5} /></section>{usesLocalizedCaseImages && detailImages.length > 0 ? <section className={styles.mediaBand}>{detailImages.map((image) => <figure className={styles.caseImage} key={image.id}><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure>)}</section> : images.length > 1 ? <section className={styles.mediaBand}>{images.slice(1).map((image, index) => <img key={image} src={image} alt={`${version.h1} ${index + 2}`} />)}</section> : null}<section className={styles.infoSection}><EditorialGrid version={version} start={5} /></section>{usesLocalizedCaseImages && version.faq.length > 0 ? <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{renderLocalizedInlineMarkdown(item.answer, version.publicPath)}</p></article>)}</div></section> : null}
       {["projects", "case", "factory", "oem"].includes(entity.type) ? (
         <div className={styles.infoSection}><ProjectLinkList content={content} /></div>
       ) : null}
