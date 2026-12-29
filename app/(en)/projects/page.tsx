@@ -1,3 +1,4 @@
+import { CatalogLinks } from "../../components/i18n/InternalLinkLists";
 ﻿import type { Metadata } from "next";
 import {
   ArrowRight,
@@ -296,9 +297,9 @@ export default function ProjectsPage() {
         </div>
 
         <div className="featured-project">
-          <a className="featured-image" href="/contact" aria-label="Request a similar commercial free weight setup">
+          <div className="featured-image">
             <img src="/assets/projects/commercial-dumbbell-rack-zone.avif" alt="Commercial dumbbell rack application example" width={1200} height={800} loading="lazy" decoding="async" />
-          </a>
+          </div>
           <div className="featured-copy">
             <span>Project Example</span>
             <h2>Commercial Free Weight Zone for Gym Opening</h2>
@@ -332,25 +333,27 @@ export default function ProjectsPage() {
         </div>
 
         <div className="case-grid" aria-label="Application example cards">
-          {projects.map((project) => (
-            <article className="case-card" key={project.title}>
-              <a href={project.href ?? "/contact"} aria-label={project.href ? `View ${project.title}` : `Request quote for ${project.title}`}>
-                <img src={project.image} alt={project.title} loading="lazy" decoding="async" />
-              </a>
-              <div>
-                <span>{project.category}</span>
-                <h3>{project.title}</h3>
-                <p>{project.copy}</p>
-                <small>{project.scope}</small>
-                <a href={project.href ?? "/contact"}>
-                  {project.cta} <ArrowRight size={16} />
-                </a>
-              </div>
-            </article>
-          ))}
+          {projects.map((project) => {
+            const image = <img src={project.image} alt={project.title} loading="lazy" decoding="async" />;
+            return (
+              <article className="case-card" key={project.title}>
+                {project.href ? <a href={project.href} aria-label={`View ${project.title}`}>{image}</a> : <picture>{image}</picture>}
+                <div>
+                  <span>{project.category}</span>
+                  <h3>{project.title}</h3>
+                  <p>{project.copy}</p>
+                  <small>{project.scope}</small>
+                  <a href={project.href ?? "/contact"}>
+                    {project.cta} <ArrowRight size={16} />
+                  </a>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
 
+      <CatalogLinks locale="en" />
       <section className="projects-section buyer-section">
         <div className="buyer-copy">
           <span>Buyer matching</span>
@@ -799,7 +802,7 @@ export default function ProjectsPage() {
           flex-direction: column;
         }
 
-        .case-card > a {
+        .case-card > :is(a, picture) {
           display: block;
           overflow: hidden;
           background: #111;

@@ -14,7 +14,7 @@ const categoryHeading = "Gym Accessories Manufacturer for Global Fitness Project
 export const metadata: Metadata = {
   title: "Gym Accessories Manufacturer | Fitness Accessories Supplier China",
   description:
-    "PBF supplies gym accessories including gym handles, cable attachments, kettlebells, yoga mats, balance trainers, aerobic steps, and OEM fitness accessories for global distributors and gym projects.",
+    "PowerBaseFit supplies gym accessories including gym handles, cable attachments, kettlebells, yoga mats, balance trainers, aerobic steps, and OEM fitness accessories for global distributors and gym projects.",
   ...getEnglishPageMetadata("/products/gym-accessories")
 };
 
@@ -104,7 +104,7 @@ export default function GymAccessoriesPage() {
           <span>Gym Accessories Hub</span>
           <h1>{categoryHeading}</h1>
           <p>
-            PBF supplies gym handles, cable attachments, kettlebells, yoga
+            PowerBaseFit supplies gym handles, cable attachments, kettlebells, yoga
             mats, balance trainers, step platforms, and OEM fitness accessories for
             commercial gyms, distributors, and private label brands.
           </p>
@@ -180,7 +180,7 @@ export default function GymAccessoriesPage() {
           <p>
             Buyers can combine gym handles, cable attachments, kettlebells,
             mats, balance trainers, and step platforms with dumbbells, plates,
-            racks, and benches. PBF supports gym accessories supplier programs
+            racks, and benches. PowerBaseFit supports gym accessories supplier programs
             for mixed containers, private label packaging, and commercial gym
             projects. Review the <a href="/resources/commercial-kettlebell-buying-guide">commercial kettlebell buying guide</a> before defining the weight range and quantities. See <a href="/oem/custom-kettlebells">custom kettlebells</a> for OEM options.
           </p>
@@ -214,9 +214,9 @@ export default function GymAccessoriesPage() {
         <div className="dumbbell-grid">
           {gymAccessoryProducts.map((product) => (
             <article className="dumbbell-card" key={product.slug}>
-              <a href={`/products/gym-accessories/${product.slug}`} aria-label={`View details for ${product.name}`}>
-                <img src={product.image} alt={`${product.name} from PBF gym accessories manufacturer`} loading="lazy" decoding="async" />
-              </a>
+              <picture>
+                <img src={product.image} alt={`${product.name} from PowerBaseFit gym accessories manufacturer`} loading="lazy" decoding="async" />
+              </picture>
               <div>
                 <span>{product.type}</span>
                 <h3>
@@ -224,9 +224,6 @@ export default function GymAccessoriesPage() {
                 </h3>
                 <strong>{product.range}</strong>
                 <p>{product.copy}</p>
-                <a href={`/products/gym-accessories/${product.slug}`}>
-                  View details <ArrowRight size={16} />
-                </a>
               </div>
             </article>
           ))}
@@ -238,7 +235,7 @@ export default function GymAccessoriesPage() {
         <h2>Need factory pricing for gym accessories?</h2>
         <p>
           Send your accessory list, target market, logo needs, packaging
-          requirements, and estimated quantity. PBF can support global
+          requirements, and estimated quantity. PowerBaseFit can support global
           fitness accessories supply for commercial gyms, dealers, and OEM
           brands.
         </p>

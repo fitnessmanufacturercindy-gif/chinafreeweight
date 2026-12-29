@@ -126,13 +126,13 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     faq: copy.faq.map(([question, answer], index) => ({ id: `rubber-dumbbell-surface-faq-${index + 1}`, question, answer })),
     author: {
       id: `chinafreeweight-rubber-dumbbell-surface-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.eyebrow
     },
     reviewedBy: {
       id: `chinafreeweight-rubber-dumbbell-surface-review-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.checklist.heading
     },

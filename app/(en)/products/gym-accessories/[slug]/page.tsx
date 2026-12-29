@@ -39,13 +39,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const entry = await findCmsEntry("products", slug, "gym-accessories");
     if (entry) return cmsMetadata(entry);
     return {
-      title: "Gym Accessories Manufacturer | PBF"
+      title: "Gym Accessories Manufacturer | PowerBaseFit"
     };
   }
 
   return {
     title: `Gym Accessories Manufacturer | ${product.name}`,
-    description: `${product.name} from PBF fitness accessories supplier in China. OEM gym accessories for distributors, commercial gym projects, and global fitness brands.`,
+    description: `${product.name} from PowerBaseFit fitness accessories supplier in China. OEM gym accessories for distributors, commercial gym projects, and global fitness brands.`,
     ...getEnglishPageMetadata(`/products/gym-accessories/${product.slug}`)
   };
 }
@@ -221,7 +221,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
           <h2>Built for practical training use and export supply</h2>
           <p>{product.material}</p>
           <p>
-            As a fitness accessories supplier, PBF focuses on consistent
+            As a fitness accessories supplier, PowerBaseFit focuses on consistent
             product appearance, usable training design, packing protection, and
             clear communication for repeat B2B orders.
           </p>
@@ -240,7 +240,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
           <span>Global Shipping & Supply</span>
           <h2>Accessory supply for Europe, USA, Middle East, and South America</h2>
           <p>
-            PBF supports export fitness equipment manufacturer projects for
+            PowerBaseFit supports export fitness equipment manufacturer projects for
             Europe, USA, Middle East, and South America supply. Buyers can
             combine this product with other gym accessories, free weights, and
             private label packaging in one quotation.
@@ -277,7 +277,7 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
           <span>OEM Customization Options</span>
           <h2>Customize {product.name} for your market</h2>
           <p>
-            PBF can support OEM gym accessories for distributors, commercial
+            PowerBaseFit can support OEM gym accessories for distributors, commercial
             gym chains, retail fitness brands, and project buyers who need
             stable product quality and export-ready packaging.
           </p>
@@ -330,18 +330,15 @@ export default async function GymAccessoryProductPage({ params }: PageProps) {
         <div className="dumbbell-grid compact-related-grid">
           {relatedProducts.map((item) => (
             <article className="dumbbell-card" key={item.slug}>
-              <a href={`/products/gym-accessories/${item.slug}`}>
+              <picture>
                 <img src={item.image} alt={`${item.name} gym accessory product`} loading="lazy" decoding="async" />
-              </a>
+              </picture>
               <div>
                 <span>{item.type}</span>
                 <h3>
                   <a href={`/products/gym-accessories/${item.slug}`}>{item.name}</a>
                 </h3>
                 <p>{item.copy}</p>
-                <a href={`/products/gym-accessories/${item.slug}`}>
-                  View details <ArrowRight size={16} />
-                </a>
               </div>
             </article>
           ))}

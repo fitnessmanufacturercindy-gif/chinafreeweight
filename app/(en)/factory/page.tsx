@@ -1,3 +1,4 @@
+import { CatalogLinks } from "../../components/i18n/InternalLinkLists";
 import type { Metadata } from "next";
 import {
   ArrowRight,
@@ -33,7 +34,7 @@ const trustStats = [
   {
     label: "Main Categories",
     value: "Free Weights",
-    copy: "Dumbbells, hex dumbbells, rubber dumbbells, weight plates, bumper plates, racks, benches, and gym accessories."
+    copy: "We make dumbbells, weight plates, bumper plates and rubber gym flooring in-house. We coordinate supply of matching racks, benches, barbells and cable attachments."
   },
   {
     label: "Quality System",
@@ -292,7 +293,7 @@ export default function FactoryPage() {
         </div>
         <div className="oem-image">
           <div className="image-shell">
-            <img src="/assets/factory-cases/pbf-squat-rack-chrome-plates.avif" alt="Commercial gym squat racks with PBF chrome electroplated weight plates" loading="lazy" decoding="async" />
+            <img src="/assets/factory-cases/pbf-squat-rack-chrome-plates.avif" alt="Commercial gym squat racks with PowerBaseFit chrome electroplated weight plates" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -321,6 +322,7 @@ export default function FactoryPage() {
         </div>
       </section>
 
+      <CatalogLinks locale="en" />
       <section className="semantic-section faq-section">
         <div className="section-heading">
           <span>FAQ</span>

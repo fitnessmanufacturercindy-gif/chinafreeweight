@@ -1,3 +1,4 @@
+import { EnglishProjectLinks } from "../../components/i18n/InternalLinkLists";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowRight, Box, Check, CircleDot, ClipboardCheck, Factory, Layers3, PackageCheck, Palette, PenTool, Scale, Ship, Stamp, Tags } from "lucide-react";
@@ -161,6 +162,7 @@ export default function OemPage() {
       </section>
 
       <section className={`${styles.section} ${styles.faqSection}`} aria-labelledby="faq-title"><div className={styles.sectionLead}><h2 id="faq-title">OEM & Private Label FAQ</h2><p>Answers to the purchasing questions buyers ask before starting a custom free weight project.</p></div><div className={styles.faqList}>{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div></section>
+      <EnglishProjectLinks pink chrome oem />
     </main>
   );
 }

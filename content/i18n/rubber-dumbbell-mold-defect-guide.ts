@@ -132,8 +132,8 @@ function versionFor(copy: RubberDumbbellMoldDefectGuideCopy, manifest: ContentMa
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `rubber-dumbbell-mold-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-rubber-mold-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-rubber-mold-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
+    author: { id: `chinafreeweight-rubber-mold-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-rubber-mold-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.checklist.heading },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [

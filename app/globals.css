@@ -331,7 +331,7 @@ a {
   box-shadow: 0 22px 58px rgba(0, 0, 0, 0.28);
 }
 
-.dumbbell-card > a {
+.dumbbell-card > :is(a, picture) {
   height: 260px;
   display: block;
   background: #f6f4ef;
@@ -357,7 +357,7 @@ a {
   background: #f8f7f3;
 }
 
-.racks-benches-page .dumbbell-card > a {
+.racks-benches-page .dumbbell-card > :is(a, picture) {
   height: 430px;
   background: #f8f7f3;
 }
@@ -833,7 +833,7 @@ a {
   line-height: 1.65;
 }
 
-.compact-related-grid .dumbbell-card > a {
+.compact-related-grid .dumbbell-card > :is(a, picture) {
   height: 210px;
 }
 
@@ -3816,11 +3816,11 @@ html[lang="nl"] .main-nav {
     border-bottom: 0;
   }
 
-  .dumbbell-card > a {
+  .dumbbell-card > :is(a, picture) {
     height: 240px;
   }
 
-  .racks-benches-page .dumbbell-card > a {
+  .racks-benches-page .dumbbell-card > :is(a, picture) {
     height: 360px;
   }
 
@@ -4859,7 +4859,7 @@ body {
   .featured-project img,
   .case-card img,
   .dumbbell-card,
-  .dumbbell-card > a {
+  .dumbbell-card > :is(a, picture) {
     max-width: 100%;
   }
 
@@ -4875,7 +4875,7 @@ body {
 }
 
 @media (max-width: 520px) {
-  .racks-benches-page .dumbbell-card > a {
+  .racks-benches-page .dumbbell-card > :is(a, picture) {
     height: 430px;
     aspect-ratio: 4 / 5;
     display: flex;
@@ -5892,4 +5892,21 @@ body:has(.quote-form, #oem-rfq-form) .whatsapp-button {
 :is(.quote-form, #oem-rfq-form) :is(label, fieldset, input, select, textarea, button) {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.catalog-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  width: min(92%, 1180px);
+  margin: 1.5rem auto;
+  padding: 0;
+  list-style: none;
+  line-height: 1.5;
+}
+
+.catalog-link-row a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }

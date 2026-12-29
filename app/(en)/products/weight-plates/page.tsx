@@ -15,7 +15,7 @@ const categoryHeading = "Weight Plates Manufacturer for Global Gym Projects";
 export const metadata: Metadata = {
   title: "Weight Plates Manufacturer | Gym Weight Plates Supplier & Bumper Plates Factory China",
   description:
-    "PBF is a weight plates manufacturer and gym weight plates supplier for commercial gyms, distributors, and OEM brands. Browse bumper plates, rubber plates, PU plates, TPU plates, and custom weight plate programs from China.",
+    "PowerBaseFit is a weight plates manufacturer and gym weight plates supplier for commercial gyms, distributors, and OEM brands. Browse bumper plates, rubber plates, PU plates, TPU plates, and custom weight plate programs from China.",
   ...getEnglishPageMetadata("/products/weight-plates")
 };
 
@@ -60,7 +60,7 @@ export default function WeightPlatesPage() {
           <span>Weight Plates Hub</span>
           <h1>{categoryHeading}</h1>
           <p>
-            PBF supplies bumper plates, rubber plates, PU plates, TPU plates,
+            PowerBaseFit supplies bumper plates, rubber plates, PU plates, TPU plates,
             Olympic grip plates, and OEM plate sets for commercial gyms,
             distributors, and private label fitness brands.
           </p>
@@ -111,7 +111,7 @@ export default function WeightPlatesPage() {
             inspection.
           </p>
           <p>
-            PBF positions this category for importers, commercial gym projects,
+            PowerBaseFit positions this category for importers, commercial gym projects,
             distributors, and OEM brands that need stable plate production from
             a bumper plates factory China source.
           </p>
@@ -137,7 +137,7 @@ export default function WeightPlatesPage() {
           <p>
             Buyers can prepare custom logo weight plates, private label bumper
             plates, color-coded gym plates, KG or LB ranges, and export-ready
-            packaging. PBF supports commercial gym plates for mixed container
+            packaging. PowerBaseFit supports commercial gym plates for mixed container
             projects and distributor programs.
           </p>
           <p>
@@ -173,9 +173,9 @@ export default function WeightPlatesPage() {
         <div className="dumbbell-grid">
           {weightPlateProducts.map((product) => (
             <article className="dumbbell-card" key={product.slug}>
-              <a href={`/products/weight-plates/${product.slug}`} aria-label={`View details for ${product.name}`}>
-                <img src={product.image} alt={`${product.name} from PBF weight plates manufacturer`} loading="lazy" decoding="async" />
-              </a>
+              <picture>
+                <img src={product.image} alt={`${product.name} from PowerBaseFit weight plates manufacturer`} loading="lazy" decoding="async" />
+              </picture>
               <div>
                 <span>{product.type}</span>
                 <h3>
@@ -183,9 +183,6 @@ export default function WeightPlatesPage() {
                 </h3>
                 <strong>{product.range}</strong>
                 <p>{product.slug === bumperSlug ? "Colour-coded rubber competition plates with a 450 mm outer diameter, a 50 mm steel hub and weight deviation within 10 g." : product.copy}</p>
-                <a href={`/products/weight-plates/${product.slug}`}>
-                  View details <ArrowRight size={16} />
-                </a>
               </div>
             </article>
           ))}
@@ -197,7 +194,7 @@ export default function WeightPlatesPage() {
         <h2>Need factory pricing for weight plates?</h2>
         <p>
           Send plate style, material, target quantity, logo needs, and
-          destination market. PBF supports Europe, USA, Middle East, and South
+          destination market. PowerBaseFit supports Europe, USA, Middle East, and South
           America supply for commercial gyms, dealers, and OEM fitness brands.
         </p>
         <a className="primary-button" href="/contact">

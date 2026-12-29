@@ -158,8 +158,8 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `barbell-sleeve-retention-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-barbell-sleeve-retention-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-barbell-sleeve-retention-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
+    author: { id: `chinafreeweight-barbell-sleeve-retention-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-barbell-sleeve-retention-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.checklist.heading },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [

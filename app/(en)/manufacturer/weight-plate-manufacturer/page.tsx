@@ -323,8 +323,7 @@ export default function WeightPlateManufacturerPage() {
           <p>
             PowerBaseFit's trust value comes from clear manufacturing communication, practical free weight product
             knowledge, OEM discussion ability, quality control awareness, packaging planning, and export preparation
-            support. This page does not rely on unsupported customer names, certification claims, production
-            capacity numbers, or ranking statements.
+            support. Share your inspection requirements so we can confirm the checks and records for your order.
           </p>
         </article>
       </section>

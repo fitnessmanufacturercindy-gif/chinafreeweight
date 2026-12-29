@@ -109,8 +109,8 @@ function versionFor(copy: FreeWeightLotTraceabilityCopy, manifest: ContentManife
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `free-weight-lot-traceability-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-lot-traceability-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-lot-traceability-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
+    author: { id: `chinafreeweight-lot-traceability-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-lot-traceability-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.checklist.heading },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [{ name: copy.home, path: homePath }, { name: copy.library, path: libraryPath }, { name: copy.h1, path: copy.path }],

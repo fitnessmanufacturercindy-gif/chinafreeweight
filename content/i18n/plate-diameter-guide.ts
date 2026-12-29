@@ -137,13 +137,13 @@ function versionFor(copy: PlateDiameterGuideCopy, manifest: ContentManifest): Lo
     faq: copy.faq.map(([question, answer], index) => ({ id: `plate-diameter-faq-${index + 1}`, question, answer })),
     author: {
       id: `chinafreeweight-plate-diameter-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.eyebrow,
     },
     reviewedBy: {
       id: `chinafreeweight-plate-diameter-review-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.checklist.heading,
     },

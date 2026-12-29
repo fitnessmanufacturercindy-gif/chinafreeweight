@@ -126,13 +126,13 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     faq: copy.faq.map(([question, answer], index) => ({ id: `cable-attachment-finish-faq-${index + 1}`, question, answer })),
     author: {
       id: `chinafreeweight-cable-attachment-finish-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.eyebrow
     },
     reviewedBy: {
       id: `chinafreeweight-cable-attachment-finish-review-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.checklist.heading
     },

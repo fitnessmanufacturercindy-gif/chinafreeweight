@@ -138,8 +138,8 @@ function versionFor(copy: PrivateLabelOemGuideCopy, manifest: ContentManifest): 
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `${entityId}-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-private-label-oem-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-private-label-oem-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.launchChecklistTable.heading },
+    author: { id: `chinafreeweight-private-label-oem-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-private-label-oem-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.launchChecklistTable.heading },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [{ name: copy.home, path: homePath }, { name: copy.library, path: libraryPath }, { name: copy.h1, path: copy.path }],

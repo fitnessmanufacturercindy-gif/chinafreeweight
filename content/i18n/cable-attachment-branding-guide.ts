@@ -136,13 +136,13 @@ function versionFor(copy: CableAttachmentBrandingGuideCopy, manifest: ContentMan
     faq: copy.faq.map(([question, answer], index) => ({ id: `cable-attachment-branding-faq-${index + 1}`, question, answer })),
     author: {
       id: `chinafreeweight-cable-branding-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.eyebrow
     },
     reviewedBy: {
       id: `chinafreeweight-cable-branding-review-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.checklist.heading
     },
