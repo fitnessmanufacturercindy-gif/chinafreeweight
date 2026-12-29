@@ -9,7 +9,13 @@ import LocalizedSiteHeader from "../components/i18n/LocalizedSiteHeader";
 import RootDocument from "../components/RootDocument";
 import { siteUrl } from "../site";
 
-export const metadata: Metadata = { metadataBase: new URL(siteUrl) };
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  verification: {
+    yandex: "283b634bbcc24070",
+    other: { "msvalidate.01": "9DD5C963B19C60E48A52D85ECE7319D3" },
+  },
+};
 
 type LocaleLayoutProps = {
   children: React.ReactNode;

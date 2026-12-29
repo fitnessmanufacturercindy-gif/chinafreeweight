@@ -6,6 +6,10 @@ import { siteName, siteUrl } from "../site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  verification: {
+    yandex: "283b634bbcc24070",
+    other: { "msvalidate.01": "9DD5C963B19C60E48A52D85ECE7319D3" },
+  },
   applicationName: siteName,
   title: "PowerBaseFit | Free Weight Equipment Manufacturer",
   description:
