@@ -3,7 +3,7 @@ import TrustStrip from "../TrustStrip";
 import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
 import { siteUrl } from "../../site";
 import { categoryProductLinks, relatedProductLinks } from "../../../lib/content/internal-links";
-import { BlogIndexLinks, BlogRelatedLinks, InternalLinkList, ProjectLinkList } from "./InternalLinkLists";
+import { CatalogLinks, SupportingLinks, BlogIndexLinks, BlogRelatedLinks, InternalLinkList, ProjectLinkList } from "./InternalLinkLists";
 import { pageCopy } from "./localized-page-copy";
 import { renderLocalizedInlineMarkdown, renderLocalizedMarkdown } from "./renderLocalizedMarkdown";
 import { getBumperOverride } from "../../../content/i18n/rubber-competition-bumper";
@@ -121,6 +121,9 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
             } />
             <InternalLinkList heading={text.related} links={relatedProductLinks(content)} headingLevel="h3" />
           </> : <>
+          {entity.type === "blog" && <CatalogLinks locale={version.locale} article={entity} />}
+          {entity.type === "blog_index" && ["pt-BR", "es", "fr", "vi", "ar"].includes(version.locale) && <CatalogLinks locale={version.locale} />}
+          <SupportingLinks content={content} />
           {isProduct && specsIndex === -1 ? quoteSection : null}
           {version.body.map((block, blockIndex) => (
             <Fragment key={block.id}>

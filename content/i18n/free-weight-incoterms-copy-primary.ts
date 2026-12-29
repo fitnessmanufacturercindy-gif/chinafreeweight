@@ -18,7 +18,7 @@ The table below summarises the six rules buyers most often need to compare on a 
 
 CIF and CFR can look like “delivered to my port” because the seller pays freight that far. Risk still transfers when the goods are on board at origin, whether or not they arrive. Under CIF, the default insurance is limited cover (Institute Cargo Clauses (C) or similar), not all-risks cover. Review the insured value, exclusions, claims route and beneficiary, and agree a higher level if the cargo needs it. Dense free weights are often high in value by mass; do not assume minimum cover is enough.
 
-DDP places the maximum obligation on the seller, including import clearance and applicable duties and taxes at destination. Before accepting it, confirm that the structure is legal in the destination country, who acts as importer of record, and who receives customs entries and tax evidence. If the seller cannot obtain import clearance, DAP or DPU leaves delivery at destination but keeps import formalities with the buyer. This page does not claim that every destination charge is included in a DDP quotation.
+DDP places the maximum obligation on the seller, including import clearance and applicable duties and taxes at destination. Before accepting it, confirm that the structure is legal in the destination country, who acts as importer of record, and who receives customs entries and tax evidence. If the seller cannot obtain import clearance, DAP or DPU leaves delivery at destination but keeps import formalities with the buyer.
 
 Incoterms also do not set product quality, packing fitness, payment, title or MOQ. MOQ is confirmed per product and specification. For cost lines beyond the trade term, use the [landed-cost framework](/resources/landed-cost-wholesale-free-weights).` },
       { heading: "Normalize every supplier quote before you choose", text: `Build one comparison sheet with the same product specification, quantity unit, packing, origin, destination, currency and validity date. Separate product value, factory loading, export clearance, origin haulage, terminal charges, main freight, insurance, destination charges, brokerage, duties, taxes and final delivery. Mark every line as included, excluded, buyer-arranged or still to be confirmed.
@@ -29,7 +29,7 @@ Record the rule, the named place or port, the Incoterms® edition, and the point
 
 Quotations are most often issued under **FOB** or **EXW**, Incoterms® 2020. Shipments usually move via **Qingdao** or **Tianjin**. A buyer-nominated forwarder can be used. **DAP** and **DDP** can also be arranged; the named place, who acts as importer of record, and any destination limits are confirmed on the quotation. The exact rule, the named place or port, and the Incoterms® 2020 edition still belong on that order’s quotation. We can prepare product and packing information for the agreed route and coordinate the agreed handoff.
 
-MOQ is confirmed per product and specification. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors or packing can take longer. Free samples are available. Prices are quoted per project, not listed here.` }
+MOQ is confirmed per product and specification. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors or packing can take longer. Free samples are available.` }
     ],
     table: {
       heading: "EXW, FOB, CFR, CIF, DAP and DDP at a glance (Incoterms® 2020)",
@@ -62,7 +62,7 @@ MOQ is confirmed per product and specification. Standard orders can usually ship
     linkHeading: "Related pages", linkLabels: ["How to import dumbbells and weight plates from China", "landed cost", "contact"],
     imageAlt: "Unbranded dumbbells and weight plates beside a packed export pallet and blank freight documents",
     imageCaption: "A comparable quote fixes the product basis, named handoff, risk point and every included or excluded logistics line.",
-    cta: ["Request a quote with a named trade term", "Send your **product list, packing plan, destination, and the Incoterms® 2020 rule and named place or port you want to use.** We will confirm the handoff, the documents we issue, the sample route and the lead time. MOQ is confirmed per product and specification. Prices are quoted per project, not listed here.", "Request a quote / contact us"],
+    cta: ["Request a quote with a named trade term", "Send your **product list, packing plan, destination, and the Incoterms® 2020 rule and named place or port you want to use.** We will confirm the handoff, the documents we issue, the sample route and the lead time. MOQ is confirmed per product and specification.", "Request a quote / contact us"],
     ctaMarkdown: `- [Request a quote / contact us](/contact)
 - [OEM and private-label program](/oem)
 - [Dumbbells](/products/dumbbells) · [Weight plates](/products/weight-plates) · [Gym accessories](/products/gym-accessories)

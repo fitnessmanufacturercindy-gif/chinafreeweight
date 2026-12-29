@@ -93,7 +93,7 @@ export default function ContactPage() {
               Get Quote Now <ArrowRight size={20} />
             </a>
             <a href={whatsappHref} className="secondary-btn">
-              <MessageCircle size={20} /> WhatsApp Chat Button
+              <MessageCircle size={20} /> Chat on WhatsApp
             </a>
           </div>
         </div>
@@ -167,7 +167,7 @@ export default function ContactPage() {
           <article>
             <Factory size={26} />
             <h3>Main Products</h3>
-            <p>Free Weights: dumbbells, weight plates, bumper plates, racks, benches, and gym accessories.</p>
+            <p>We make dumbbells, weight plates, bumper plates and rubber gym flooring in-house. We coordinate supply of matching racks, benches, barbells and cable attachments.</p>
           </article>
           <article>
             <Globe2 size={26} />

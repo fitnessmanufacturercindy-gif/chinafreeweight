@@ -1,3 +1,4 @@
+import { EnglishProjectLinks } from "../../../components/i18n/InternalLinkLists";
 ﻿import fs from "fs";
 import path from "path";
 import type { Metadata } from "next";
@@ -357,6 +358,7 @@ export default async function LandingPage({ params }: PageProps) {
           />
         </section>
         <a className="article-inline-cta" href="/contact">Request OEM quotation</a>
+        <EnglishProjectLinks pink={slug === "custom-weight-plates"} oem />
       </article>
     </main>
   );

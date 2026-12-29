@@ -134,13 +134,13 @@ function versionFor(copy: BumperPlateCrackGuideCopy, manifest: ContentManifest):
     faq: copy.faq.map(([question, answer], index) => ({ id: `bumper-plate-crack-faq-${index + 1}`, question, answer })),
     author: {
       id: `chinafreeweight-bumper-crack-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.eyebrow
     },
     reviewedBy: {
       id: `chinafreeweight-bumper-crack-review-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.checklist.heading
     },

@@ -133,13 +133,13 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     })),
     author: {
       id: `chinafreeweight-rubber-dumbbell-hardness-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.eyebrow
     },
     reviewedBy: {
       id: `chinafreeweight-rubber-dumbbell-hardness-review-${copy.locale}`,
-      name: "ChinaFreeWeight Technical Editorial Team",
+      name: "PowerBaseFit",
       kind: "Organization",
       role: copy.checklist.heading
     },

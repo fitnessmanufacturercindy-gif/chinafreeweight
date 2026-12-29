@@ -1,3 +1,4 @@
+import { EnglishProjectLinks } from "../../../../components/i18n/InternalLinkLists";
 import ProductQuoteForm, { ProductQuoteLink } from "../../../../components/ProductQuoteForm";
 import TrustStrip from "../../../../components/TrustStrip";
 ﻿import WhatsAppButton from "../../../../components/WhatsAppButton";
@@ -33,8 +34,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: product.metaTitle ?? `${product.name} | ${product.range} | PBF Dumbbell Supplier`,
-    description: product.metaDescription ?? `${product.name} from PBF. ${product.copy} Weight range: ${product.range}. OEM dumbbell customization and export support for global gym equipment buyers.`,
+    title: product.metaTitle ?? `${product.name} | ${product.range} | PowerBaseFit Dumbbell Supplier`,
+    description: product.metaDescription ?? `${product.name} from PowerBaseFit. ${product.copy} Weight range: ${product.range}. OEM dumbbell customization and export support for global gym equipment buyers.`,
     keywords: product.seoKeywords ?? [product.seoKeyword, "commercial dumbbells", "OEM dumbbell supplier"],
     ...getEnglishPageMetadata(`/products/dumbbells/${product.slug}`),
     openGraph: {
@@ -74,7 +75,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
     },
     {
       question: "Is this suitable for commercial gym use?",
-      answer: "This depends on the selected material and use scenario. PBF can help match the dumbbell type with commercial gym, retail, or OEM requirements."
+      answer: "This depends on the selected material and use scenario. PowerBaseFit can help match the dumbbell type with commercial gym, retail, or OEM requirements."
     }
   ];
   const gallery = product.gallery?.map(productGallerySrc).filter((src) => src.trim());
@@ -267,6 +268,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
         </div>
       </section>
 
+      <EnglishProjectLinks pink={product.slug === "cpu-dumbbell-kg"} chrome={product.slug === "chrome-dumbbell"} />
       <section className="products-section related-products">
         <div className="section-heading-wide">
           <div>
@@ -277,18 +279,15 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
         <div className="dumbbell-grid compact-related-grid">
           {related.map((item) => (
             <article className="dumbbell-card" key={item.slug}>
-              <a href={`/products/dumbbells/${item.slug}`}>
+              <picture>
                 <img src={item.image} alt={`${item.name} - ${item.range}`} loading="lazy" decoding="async" />
-              </a>
+              </picture>
               <div>
                 <span>{item.type}</span>
                 <h3>
                   <a href={`/products/dumbbells/${item.slug}`}>{item.name}</a>
                 </h3>
                 <strong>{item.range}</strong>
-                <a href={`/products/dumbbells/${item.slug}`}>
-                  View details <ArrowRight size={16} />
-                </a>
               </div>
             </article>
           ))}
@@ -300,7 +299,7 @@ export default async function DumbbellDetailPage({ params }: PageProps) {
         <h2>Send requirements for {product.name}</h2>
         <p>
           Share your target range, quantity, destination country, logo needs,
-          and packing requirements. PBF will prepare a practical quotation for
+          and packing requirements. PowerBaseFit will prepare a practical quotation for
           your gym project, distributor order, or OEM product line.
         </p>
         <ProductQuoteLink name={product.name} />

@@ -19,12 +19,33 @@ export const dutchCatalogLabel = footerCopy.nl.links[0][1];
 export const dutchGuidesLabel = footerCopy.nl.links[3][1];
 
 export default function LocalizedSiteFooter({ locale }: { locale: InternalLocale }) {
+  const logo = <img className="footer-logo" src="/assets/logo-readable.webp" alt={company.brandName} />;
+  if (locale === "ar") {
+    return (
+      <footer className="footer global-footer" dir="rtl">
+        {logo}
+        <div>
+          <strong>{company.brandName}</strong>
+          <span>دتشو، شاندونغ، الصين</span>
+          <span>منذ {company.founded} · مساحة المصنع <bdi dir="ltr">15,000</bdi> م²</span>
+          <span>تواصل معنا عبر <a href={`mailto:${company.email}`}>البريد الإلكتروني <bdi>{company.email}</bdi></a></span>
+          <span><a href={`https://wa.me/${company.whatsapp.replace(/\D/g, "")}`}>واتساب <bdi dir="ltr">{company.whatsapp}</bdi></a></span>
+        </div>
+        <div className="footer-links">
+          <a href="/ar">الرئيسية</a>
+          <a href="/ar/blog">أدلة الشراء</a>
+          <a href="/ar/projects/compact-chrome-dumbbell-set">طقم دمبل كروم مع حامل</a>
+          <a href="/ar/projects/custom-dumbbells-weight-plates-fitness-chain">أوزان مخصصة لسلسلة صالات رياضية</a>
+        </div>
+      </footer>
+    );
+  }
   if (locale !== "pt-BR" && locale !== "es" && locale !== "de" && locale !== "fr" && locale !== "vi" && locale !== "sv" && locale !== "it" && locale !== "ko" && locale !== "id" && locale !== "pl" && locale !== "nl") return null;
   const copy = footerCopy[locale];
 
   return (
     <footer className="footer global-footer">
-      <img className="footer-logo" src="/assets/logo-readable.webp" alt="PowerBaseFit" />
+      {logo}
       <div>
         <strong>{company.legalName}</strong>
         <span>{company.address}</span>

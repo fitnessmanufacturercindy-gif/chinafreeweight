@@ -179,8 +179,8 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `hex-dumbbell-alignment-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-hex-dumbbell-alignment-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-hex-dumbbell-alignment-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
+    author: { id: `chinafreeweight-hex-dumbbell-alignment-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-hex-dumbbell-alignment-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.checklist.heading },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [
