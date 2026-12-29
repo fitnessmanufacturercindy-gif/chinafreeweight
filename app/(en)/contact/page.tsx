@@ -470,6 +470,7 @@ export default function ContactPage() {
         }
 
         .contact-direct {
+          container-type: inline-size;
           position: relative;
           z-index: 1;
           margin-top: 26px;
@@ -490,7 +491,13 @@ export default function ContactPage() {
           color: #f1c76b;
           font-size: 16px;
           font-weight: 800;
-          word-break: break-word;
+          word-break: normal;
+        }
+
+        .contact-direct a[href^="mailto:"] {
+          font-size: clamp(12px, 3.5vw, 16px);
+          font-size: min(6.5cqi, 16px);
+          white-space: nowrap;
         }
 
         .quote-form {

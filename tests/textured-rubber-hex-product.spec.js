@@ -43,15 +43,13 @@ test("textured rubber hex dumbbell page works on mobile", async ({ page }) => {
 
 test("product quote keeps failed input and records leads only after mocked AJAX delivery", async ({ page, baseURL }) => {
   const requests = [];
-  const ajaxPath = /^\/ajax\/kloe@powerbasefit\.com$/;
   await page.route("**/*", async (route) => {
     const request = route.request();
     const url = new URL(request.url());
-    if (url.hostname === "formsubmit.co") {
-      expect(url.pathname).toMatch(ajaxPath);
-      expect(request.method()).toBe("POST");
+    if (request.method() === "POST") {
+      expect(url.href).toBe(new URL("/api/inquiry", baseURL).href);
       requests.push(request.postData());
-      await route.fulfill({ json: { success: requests.length === 2 }, headers: { "Access-Control-Allow-Origin": "*" } });
+      await route.fulfill({ json: { success: requests.length === 2 } });
     } else if (url.origin === new URL(baseURL).origin) {
       await route.continue();
     } else {
@@ -87,8 +85,8 @@ test("product quote keeps failed input and records leads only after mocked AJAX 
   await expect(form.locator('[name="message"]')).toHaveValue("");
   expect(requests).toHaveLength(2);
   for (const body of requests) {
-    expect(body).toContain('name="_url"');
-    expect(body).toContain(`${baseURL}${productPath}#product-inquiry`);
+    expect(body).not.toContain('name="_url"');
+    expect(body).toContain('name="website_domain"');
     expect(body).toContain('name="product_name"');
     expect(body).toContain("Textured Rubber Hex Dumbbell");
     expect(body).not.toContain('name="_next"');
