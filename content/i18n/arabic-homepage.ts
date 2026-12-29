@@ -53,7 +53,7 @@ function checklist(id: string, heading: string, items: string[]): ContentBlock {
 const images: LocalizedImage[] = [
   {
     id: "ar-home-1",
-    src: "/assets/hero-poster.avif",
+    src: "/assets/resources/cpu-vs-tpu-vs-rubber-dumbbells/a01-4-cpu-tpu-pu-hex-dumbbell-strip.webp",
     alt: "منتجات أوزان حرة من PowerBaseFit للمشترين التجاريين",
     caption: "صورة قائمة من منتجات PowerBaseFit المستخدمة في مشاريع التوريد التجارية."
   },
