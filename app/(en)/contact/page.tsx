@@ -123,7 +123,7 @@ export default function ContactPage() {
 
       <section className="form-section" id="inquiry">
         <div className="form-intro">
-          <span>High-Conversion Inquiry Form</span>
+          <span>Direct B2B Inquiry Form</span>
           <h2>Tell us what you need. We will prepare a clear quotation.</h2>
           <p>
             The more details you share, the faster we can estimate product
