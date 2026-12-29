@@ -2,7 +2,8 @@ import { INQUIRY_CONTACT_EMAIL, INQUIRY_WHATSAPP_URL } from "../../../lib/forms/
 import { localizedWhatsAppMessages } from "../../../lib/whatsapp";
 import { inquiryCopy, type InquiryLocale } from "./inquiry-copy";
 
-export function InquiryContactLinks({ locale, prominent = false }: { locale: InquiryLocale; prominent?: boolean }) {
+export function InquiryContactLinks({ locale, prominent = false, wrapEmail = false }: { locale: InquiryLocale; prominent?: boolean; wrapEmail?: boolean }) {
+  const [local, domain] = INQUIRY_CONTACT_EMAIL.split("@");
   const text = inquiryCopy[locale];
   const message = localizedWhatsAppMessages[locale] ?? "Hello, I’d like product information and a B2B quote from PowerBaseFit.";
   return (
@@ -11,16 +12,16 @@ export function InquiryContactLinks({ locale, prominent = false }: { locale: Inq
         <bdi>{"whatsapp" in text ? text.whatsapp : "WhatsApp"}</bdi>
       </a>
       {!prominent && <span aria-hidden="true">·</span>}
-      <a href={`mailto:${INQUIRY_CONTACT_EMAIL}`}>{prominent ? <bdi>{INQUIRY_CONTACT_EMAIL}</bdi> : text.email}</a>
+      <a href={`mailto:${INQUIRY_CONTACT_EMAIL}`}>{prominent ? <bdi>{wrapEmail ? <>{local}@<wbr />{domain}</> : INQUIRY_CONTACT_EMAIL}</bdi> : text.email}</a>
     </span>
   );
 }
 
-export function InquiryDirectContact({ locale = "en" }: { locale?: InquiryLocale }) {
+export function InquiryDirectContact({ locale = "en", wrapEmail }: { locale?: InquiryLocale; wrapEmail?: boolean }) {
   return (
     <div className="inquiry-direct-contact">
       <strong>{inquiryCopy[locale].direct}</strong>
-      <InquiryContactLinks locale={locale} prominent />
+      <InquiryContactLinks locale={locale} prominent wrapEmail={wrapEmail} />
     </div>
   );
 }

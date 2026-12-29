@@ -137,7 +137,7 @@ export default function ContactPage() {
           <div className="contact-direct">
             <strong>Kloe Du</strong>
             <a href="tel:+8618963018533">+86 18963018533</a>
-            <InquiryDirectContact />
+            <InquiryDirectContact wrapEmail />
           </div>
         </div>
 
@@ -470,6 +470,7 @@ export default function ContactPage() {
         }
 
         .contact-direct {
+          container-type: inline-size;
           position: relative;
           z-index: 1;
           margin-top: 26px;
@@ -490,7 +491,15 @@ export default function ContactPage() {
           color: #f1c76b;
           font-size: 16px;
           font-weight: 800;
-          word-break: break-word;
+          word-break: normal;
+        }
+
+        .contact-direct a[href^="mailto:"] {
+          font-size: clamp(14px, 6.5cqi, 16px);
+          text-transform: none;
+          letter-spacing: normal;
+          white-space: normal;
+          overflow-wrap: normal;
         }
 
         .quote-form {

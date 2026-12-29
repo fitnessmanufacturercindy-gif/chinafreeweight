@@ -36,9 +36,9 @@ export function useInquirySubmit() {
   const pending = useRef(false);
 
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).get("inquiry") === "sent") {
-      setStatus("success");
-    }
+    const result = new URLSearchParams(window.location.search).get("inquiry");
+    if (result === "sent") setStatus("success");
+    if (result === "error") setStatus("error");
   }, []);
 
   function clearStatus() {
@@ -51,7 +51,7 @@ export function useInquirySubmit() {
 
     const form = event.currentTarget;
     const data = new FormData(form);
-    if (data.get("_honey")) return;
+    if (data.get("_honey") || data.get("website")) return;
 
     pending.current = true;
     setStatus("submitting");

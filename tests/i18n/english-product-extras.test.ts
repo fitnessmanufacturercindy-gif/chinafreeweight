@@ -132,7 +132,7 @@ test("English product routes render supplied extras and omit missing values", as
     }
     assert.doesNotMatch(markup, /<h3>What is the MOQ for|<h3>What is a textured rubber hex dumbbell\?/u);
     if (page === DumbbellPage) {
-      assert.equal(fingerprint(markup), "74dea769e951636ba8198b27d7872238391aa3a4f9a0dc9c3a64b52add6334f2");
+      assert.equal(fingerprint(markup), "61d2271782d48ae77a4c00b03041e27ee758841b4bf634810c75127e00a1154b");
     }
   }
 });

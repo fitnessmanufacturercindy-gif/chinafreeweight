@@ -10,7 +10,7 @@ import { inquiryCopy } from "../../app/components/forms/inquiry-copy";
 import { trackInquiryDelivery } from "../../app/components/forms/useInquirySubmit";
 import LocalizedInquiryForm from "../../app/components/i18n/LocalizedInquiryForm";
 
-test("all inquiry forms share the FormSubmit endpoint module", () => {
+test("all inquiry forms share the same-origin endpoint module", () => {
   const forms = [
     "app/contact/InquiryForm.tsx",
     "app/components/i18n/LocalizedInquiryForm.tsx",
@@ -27,7 +27,7 @@ test("all inquiry forms share the FormSubmit endpoint module", () => {
       if (!entry.isFile()) continue;
       const file = join(entry.parentPath, entry.name);
       if (!/\.[cm]?[jt]sx?$/.test(file)) continue;
-      if (file === "lib/forms/inquiry-endpoint.ts") continue;
+      if (file === "app/api/inquiry/delivery.ts") continue;
       assert.equal(readFileSync(file).includes("formsubmit.co" + "/"), false, file);
     }
   }
@@ -43,7 +43,7 @@ test("contact page renders direct links and retains the native POST fallback", (
   assert.ok(block);
   assert.match(block, /class="inquiry-whatsapp-cta" href="https:\/\/wa\.me\/8618963018533\?text=[^"]+"/);
   assert.match(block, /href="mailto:kloe@powerbasefit\.com"/);
-  assert.match(html, /<form[^>]*action="https:\/\/formsubmit\.co\/kloe@powerbasefit\.com"[^>]*method="POST"/);
+  assert.match(html, /<form[^>]*action="\/api\/inquiry"[^>]*method="POST"/);
   assert.match(html, /name="_next" value="https:\/\/www\.chinafreeweight\.com\/contact\?inquiry=sent#inquiry"/);
   assert.match(html, /class="inquiry-contact-line"/);
 });
@@ -62,7 +62,8 @@ test("all supported locales render distinct failure copy and both fallback links
     if (locale !== "en") {
       const form = renderToStaticMarkup(<LocalizedInquiryForm locale={locale} directContact />);
       assert.ok(form.includes(inquiryCopy[locale].direct), locale);
-      assert.match(form, /method="POST"/);
+      assert.match(form, /action="\/api\/inquiry" method="POST"/);
+      assert.match(form, /name="website_domain" value="chinafreeweight.com"/);
       assert.match(form, /name="_honey"/);
     }
   }
