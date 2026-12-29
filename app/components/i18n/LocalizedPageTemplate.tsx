@@ -5,7 +5,7 @@ import { siteUrl } from "../../site";
 import { categoryProductLinks, relatedProductLinks } from "../../../lib/content/internal-links";
 import { BlogIndexLinks, BlogRelatedLinks, InternalLinkList, ProjectLinkList } from "./InternalLinkLists";
 import { pageCopy } from "./localized-page-copy";
-import { renderLocalizedMarkdown } from "./renderLocalizedMarkdown";
+import { renderLocalizedInlineMarkdown, renderLocalizedMarkdown } from "./renderLocalizedMarkdown";
 import { getBumperOverride } from "../../../content/i18n/rubber-competition-bumper";
 import BumperProductSections from "../BumperProductSections";
 import { contentRepository } from "../../../lib/content/repository";
@@ -17,8 +17,8 @@ import LanguageSwitcher from "./LanguageSwitcher";
 import { InquiryDirectContact } from "../forms/InquiryContact";
 import LocalizedInquiryForm from "./LocalizedInquiryForm";
 
-function paragraphs(content: string) {
-  return content.split("\n\n").map((paragraph) => <p key={paragraph}>{paragraph}</p>);
+function paragraphs(content: string, publicPath: string) {
+  return content.split("\n\n").map((paragraph) => <p key={paragraph}>{renderLocalizedInlineMarkdown(paragraph, publicPath)}</p>);
 }
 
 function stringArray(value: unknown): string[] {
@@ -127,18 +127,18 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
             <section data-content-block={block.type} id={block.id}>
               {block.heading ? <h2>{block.heading}</h2> : null}
               {block.data?.component === "definition" && typeof block.data.term === "string" ? <p className="localized-definition-term">{block.data.term}</p> : null}
-              {block.content ? <div className={block.data?.component === "quick-answer" ? "localized-quick-answer" : block.data?.component === "definition" ? "localized-definition" : undefined}>{paragraphs(block.content)}</div> : null}
+              {block.content ? <div className={block.data?.component === "quick-answer" ? "localized-quick-answer" : block.data?.component === "definition" ? "localized-definition" : undefined}>{paragraphs(block.content, version.publicPath)}</div> : null}
               {typeof block.data?.markdown === "string" ? <div className={block.data?.component === "quick-answer" ? "localized-quick-answer" : block.data?.component === "definition" ? "localized-definition" : undefined}>{renderLocalizedMarkdown(block.data.markdown, version.publicPath)}</div> : null}
               {block.type === "specifications" && stringArray(block.data?.columns).length && tableRows(block.data?.rows).length ? (
                 <div className="localized-table-wrap">
                   <table>
                     {typeof block.data?.caption === "string" ? <caption>{block.data.caption}</caption> : null}
                     <thead><tr>{stringArray(block.data?.columns).map((column) => <th scope="col" key={column}>{column}</th>)}</tr></thead>
-                    <tbody>{tableRows(block.data?.rows).map((row, rowIndex) => <tr key={`${block.id}-${rowIndex}`}>{row.map((cell, cellIndex) => <td key={`${block.id}-${rowIndex}-${cellIndex}`}>{cell}</td>)}</tr>)}</tbody>
+                    <tbody>{tableRows(block.data?.rows).map((row, rowIndex) => <tr key={`${block.id}-${rowIndex}`}>{row.map((cell, cellIndex) => <td key={`${block.id}-${rowIndex}-${cellIndex}`}>{renderLocalizedInlineMarkdown(cell, version.publicPath)}</td>)}</tr>)}</tbody>
                   </table>
                 </div>
               ) : null}
-              {block.type === "features" && stringArray(block.data?.items).length ? <ul className="localized-checklist">{stringArray(block.data?.items).map((item) => <li key={item}>{item}</li>)}</ul> : null}
+              {block.type === "features" && stringArray(block.data?.items).length ? <ul className="localized-checklist">{stringArray(block.data?.items).map((item) => <li key={item}>{renderLocalizedInlineMarkdown(item, version.publicPath)}</li>)}</ul> : null}
               {block.data?.component === "inquiry-form" ? <>
                 {entity.type === "contact" && <InquiryDirectContact locale={formLocale} />}
                 <LocalizedInquiryForm locale={formLocale} directContact={entity.type === "contact"} />
@@ -176,7 +176,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
           {version.faq.length ? (
             <section className="localized-faq" aria-labelledby={`${entity.id}-faq`}>
               <h2 id={`${entity.id}-faq`}>{text.faq}</h2>
-              {version.faq.map((item) => <details key={item.id}><summary>{item.question}</summary><p>{item.answer}</p></details>)}
+              {version.faq.map((item) => <details key={item.id}><summary>{item.question}</summary><p>{renderLocalizedInlineMarkdown(item.answer, version.publicPath)}</p></details>)}
             </section>
           ) : null}
 
