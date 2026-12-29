@@ -71,8 +71,8 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     locale: copy.locale, translationStatus: copy.locale === "en" ? "published" : "localized", reviewStatus: "approved", publishStatus: "published",
     slug: parts.at(-1)!, publicPath: copy.path, title: copy.title, description: copy.description, h1: copy.h1, body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `dumbbell-handle-choice-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-dumbbell-handle-choice-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-dumbbell-handle-choice-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
+    author: { id: `chinafreeweight-dumbbell-handle-choice-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-dumbbell-handle-choice-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.checklist.heading },
     schemaData: { category: copy.keyword, breadcrumbs: [{ name: copy.home, path: homePath }, { name: copy.library, path: libraryPath }, { name: copy.h1, path: copy.path }], extra: { primaryKeyword: copy.keyword, useLocalizedHero: true, eyebrow: copy.eyebrow, contactPath: localizedPath(manifest, "contact", copy.locale, "/contact"), ctaTitle: copy.cta[0], ctaText: copy.cta[1], ctaLabel: copy.cta[2] } },
     images: [imageFor(copy)], internalLinks, canonicalData: { mode: "self" }, hreflangData: { include: true }, publishedAt, updatedAt: publishedAt, version: 1
   };

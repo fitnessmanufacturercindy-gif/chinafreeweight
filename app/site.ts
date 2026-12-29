@@ -14,13 +14,13 @@ export const company = {
   email: "kloe@powerbasefit.com",
   phone: "+86 18963018533",
   whatsapp: "+86 18963018533",
-  mainProducts: ["Dumbbells", "Weight Plates", "Barbell Plates", "Home Gym Functional Trainers"],
+  mainProducts: ["Dumbbells", "Weight Plates", "Bumper Plates", "Rubber Gym Flooring"],
   exportMarkets: ["Europe", "USA", "North America", "South America", "Middle East"]
 };
 
 export const sourcingFacts = {
   moq:
-    "MOQ depends on the product style, customization requirements, and order plan. PBF confirms the practical MOQ after reviewing the buyer's product list and market needs.",
+    "MOQ depends on the product style, customization requirements, and order plan. PowerBaseFit confirms the practical MOQ after reviewing the buyer's product list and market needs.",
   packaging:
     "Dumbbells, weight plates, and gym accessories are usually packed in cartons, or customized according to buyer requirements.",
   leadTime:

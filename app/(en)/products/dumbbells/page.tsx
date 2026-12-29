@@ -11,9 +11,9 @@ import { getEnglishPageMetadata } from "../../../../lib/seo/english-alternates";
 const categoryHeading = "Commercial Dumbbells for Gyms, Distributors, and OEM Brands";
 
 export const metadata: Metadata = {
-  title: "Dumbbells | PBF Free Weight Manufacturer",
+  title: "Dumbbells | PowerBaseFit Free Weight Manufacturer",
   description:
-    "Commercial dumbbells from PBF free weight manufacturer. CPU, TPU, PU, hex, neoprene, stainless steel, and adjustable dumbbells for gym projects, distributors, and OEM brands.",
+    "Commercial dumbbells from PowerBaseFit free weight manufacturer. CPU, TPU, PU, hex, neoprene, stainless steel, and adjustable dumbbells for gym projects, distributors, and OEM brands.",
   ...getEnglishPageMetadata("/products/dumbbells")
 };
 
@@ -28,7 +28,7 @@ const capabilities = [
 
 const faqs = [
   {
-    question: "Can PBF customize dumbbells with my logo?",
+    question: "Can PowerBaseFit customize dumbbells with my logo?",
     answer:
       "Yes. Logo, color details, weight markings, packaging, carton labels, and product finish can be discussed based on the dumbbell material and order quantity."
   },
@@ -71,10 +71,10 @@ export default function DumbbellsPage() {
 
       <section className="dumbbell-hero">
         <div className="dumbbell-hero-copy">
-          <span>PBF Dumbbells</span>
+          <span>PowerBaseFit Dumbbells</span>
           <h1>{categoryHeading}</h1>
           <p>
-            Browse the dumbbell products from the PBF catalog, including CPU,
+            Browse the dumbbell products from the PowerBaseFit catalog, including CPU,
             TPU, PU, hex, neoprene, stainless steel, and adjustable dumbbells.
             Send your target range and quantity for a factory quotation.
           </p>
@@ -117,7 +117,7 @@ export default function DumbbellsPage() {
         <div className="section-heading-wide">
           <div>
             <span>Catalog range</span>
-            <h2>Dumbbell products available from PBF</h2>
+            <h2>Dumbbell products available from PowerBaseFit</h2>
           </div>
           <p>
             Review material, weight range, and application notes before sending
@@ -128,9 +128,9 @@ export default function DumbbellsPage() {
         <div className="dumbbell-grid">
           {dumbbellProducts.map((product) => (
             <article className="dumbbell-card" key={product.slug}>
-              <a href={`/products/dumbbells/${product.slug}`} aria-label={`View details for ${product.name}`}>
+              <picture>
                 <img src={product.image} alt={`${product.name} - ${product.range}`} loading="lazy" decoding="async" />
-              </a>
+              </picture>
               <div>
                 <span>{product.type}</span>
                 <h3>
@@ -138,9 +138,6 @@ export default function DumbbellsPage() {
                 </h3>
                 <strong>{product.range}</strong>
                 <p>{product.copy}</p>
-                <a href={`/products/dumbbells/${product.slug}`}>
-                  View details <ArrowRight size={16} />
-                </a>
               </div>
             </article>
           ))}
@@ -200,7 +197,7 @@ export default function DumbbellsPage() {
         <h2>Need a dumbbell catalog quote?</h2>
         <p>
           Send your preferred dumbbell type, weight range, quantity, logo needs,
-          and destination country. PBF will help prepare a practical quotation
+          and destination country. PowerBaseFit will help prepare a practical quotation
           for your gym project or wholesale program.
         </p>
         <a className="primary-button" href="/contact">

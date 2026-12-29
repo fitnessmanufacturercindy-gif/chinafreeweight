@@ -181,8 +181,8 @@ function versionFor(copy: Copy, manifest: ContentManifest): LocalizedContentVers
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `plate-grip-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-plate-grip-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-plate-grip-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
+    author: { id: `chinafreeweight-plate-grip-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-plate-grip-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [

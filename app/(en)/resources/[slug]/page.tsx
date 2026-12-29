@@ -1,4 +1,5 @@
-import { BlogRelatedLinks } from "../../../components/i18n/InternalLinkLists";
+import { resolveBlogLinks } from "../../../../lib/content/internal-links";
+import { BlogRelatedLinks, CatalogLinks, EnglishProjectLinks } from "../../../components/i18n/InternalLinkLists";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { existsSync } from "node:fs";
@@ -8,7 +9,6 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
-  Box,
   CheckCircle2,
   Factory,
   FileText,
@@ -365,7 +365,12 @@ export default async function ResourceArticlePage({ params }: PageProps) {
   if (!post) notFound();
 
   const faqs = getFaqs(post.content);
-  const relatedPosts = getAllPosts().filter((item) => item.slug !== slug).slice(0, 4);
+  const inlineGuides = new Set(Array.from(post.content.matchAll(/\]\((?:https?:\/\/[^/]+)?(\/resources\/[^)#?]+)/g), ([, path]) => path));
+  const mapped = resolveBlogLinks(`/resources/${slug}`, "en");
+  const linkedGuides = new Set([...inlineGuides, ...mapped.guides.map(({ href }) => href)]);
+  const relatedPosts = getAllPosts().filter((item) =>
+    item.slug !== slug && !linkedGuides.has(`/resources/${item.slug}`)
+  ).slice(0, 4);
   const schemas = articleSchemas(post, faqs);
   const coverAvif = avifSibling(post.coverImage);
 
@@ -394,17 +399,16 @@ export default async function ResourceArticlePage({ params }: PageProps) {
         </figure>
       </section>
 
+      <CatalogLinks locale="en" article={`/resources/${slug}`} />
       <div className="article-layout">
         <article className="article-content">{renderMarkdown(post.content, post.articleImages, `/resources/${post.slug}`,
-          <BlogRelatedLinks key="mapped-related-links" locale="en" englishPath={`/resources/${slug}`} />
+          <BlogRelatedLinks key="mapped-related-links" exclude={inlineGuides} locale="en" englishPath={`/resources/${slug}`} />
         )}</article>
 
-        <aside className="article-sidebar" aria-label="Related products and enquiries">
+        <aside className="article-sidebar" aria-label="Factory and enquiries">
           <div className="sidebar-card sidebar-products">
-            <span>Related products</span>
+            <span>Manufacturing</span>
             <h2>Build the right free weight range</h2>
-            <a href="/products/dumbbells"><Box size={18} /> Commercial dumbbells <ArrowRight size={16} /></a>
-            <a href="/products/weight-plates"><Box size={18} /> Weight & bumper plates <ArrowRight size={16} /></a>
             <a href="/factory"><Factory size={18} /> Factory capabilities <ArrowRight size={16} /></a>
           </div>
           <div className="sidebar-card sidebar-cta">
@@ -424,6 +428,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
         </aside>
       </div>
 
+      <EnglishProjectLinks pink={slug === "cpu-vs-tpu-vs-rubber-dumbbells"} chrome={slug === "how-to-choose-commercial-dumbbells"} />
       <section className="related-section">
         <div className="related-heading">
           <span>Continue researching</span>
@@ -433,7 +438,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
           {relatedPosts.map((item) => (
             <a href={`/resources/${item.slug}`} key={item.slug}>
               <img src={item.coverImage} alt={item.coverAlt} loading="lazy" />
-              <div><strong>{item.title}</strong><small>{item.readingTime}</small></div>
+              <div><strong>{item.title}</strong></div>
             </a>
           ))}
         </div>

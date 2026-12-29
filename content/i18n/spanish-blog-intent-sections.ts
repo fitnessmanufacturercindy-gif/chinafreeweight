@@ -66,7 +66,7 @@ const sections: Record<string, IntentSection[]> = {
       "Defina el punto de reposición considerando producción, transporte y despacho. Los pesos populares pueden agotarse antes que el resto de la gama. Si el proveedor exige repetir un mínimo completo, la estrategia debe anticiparlo. Pregunte si existen pedidos de reposición por modelos seleccionados y cómo se conserva color, logo, marcado y caja."
     ]],
     ["briefing-moq", "Briefing para obtener un MOQ real", [
-      "Envíe una tabla con producto base, pesos, unidades, material, color, logo, kg o lb, embalaje y destino. Indique qué elementos son obligatorios y cuáles pueden adaptarse. PowerBaseFit confirma el MOQ después de revisar producto, proceso, personalización y composición; no publica una cifra universal porque el mínimo cambia con esas variables.",
+      "Envíe una tabla con producto base, pesos, unidades, material, color, logo, kg o lb, embalaje y destino. Indique qué elementos son obligatorios y cuáles pueden adaptarse. PowerBaseFit confirma el MOQ después de revisar producto, proceso, personalización y composición.",
       "La respuesta debe separar MOQ de muestra, MOQ de producción, mínimos de embalaje y costes de herramienta. Pida también plazo y condiciones de reposición. Con esa información, compras puede comparar un pedido estándar, un OEM visual y un desarrollo más complejo sin tratar las tres opciones como si tuvieran la misma estructura industrial."
     ]]
   ],

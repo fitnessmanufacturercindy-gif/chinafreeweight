@@ -77,7 +77,7 @@ const copies: CaseCopy[] = [
     eyebrow: "Real customer customization case · shipped in 15 days",
     sectionHeadings: ["Project overview", "The customer requirement", "Custom logo dumbbells", "Custom weight plates and storage racks", "A consistent brand and product specification", "Request a custom proposal", "Project execution", "15 days from final design approval to shipment", "Commercial-use construction and quality checks", "Project results", "Customer feedback summary", "Why the customer chose PowerBaseFit"],
     sections: [
-      "A fitness training chain needed a coordinated set of branded strength equipment for its training facilities. PowerBaseFit produced custom dumbbells, custom weight plates and matching storage racks. The product logo is shown with the customer's permission, while the legal name and location remain confidential. The confirmed project moved from final design approval to shipment in 15 days.",
+      "A fitness training chain needed a coordinated set of branded strength equipment for its training facilities. PowerBaseFit supplied custom dumbbells, custom weight plates and matching storage racks. The product logo is shown with the customer's permission, while the legal name and location remain confidential. The confirmed project moved from final design approval to shipment in 15 days.",
       "The buyer needed equipment that would present one consistent brand across multiple training locations and withstand frequent commercial use. Product appearance, logo treatment, user experience and storage all needed to work together rather than as unrelated items.",
       "The dumbbells were made with the customer's custom logo and a coordinated visual treatment. Aluminum-alloy handles help resist rust and suit a commercial training environment. The integrated, robust construction is designed to reduce the risk of breakage under frequent use.",
       "The supply also included custom barbell plates in coordinated colors and matching storage racks for the strength area. Treating dumbbells, plates and racks as one system helped align storage, floor presentation and the customer brand.",
@@ -87,7 +87,7 @@ const copies: CaseCopy[] = [
       "Once the design was finalized, production, inspection, packing and shipment preparation were completed within 15 days. This timing is a fact for this project, not a standard lead-time promise for every order; future schedules depend on the confirmed model, quantity and customization.",
       "The aluminum-alloy dumbbell handles are less prone to rust, and the solid integrated structure is suitable for high-frequency commercial training. Quality checks covered the approved appearance, logo application, product condition and packing before shipment.",
       "The completed range delivered a consistent branded appearance across dumbbells, weight plates and racks. It addressed the operating needs of a fitness training chain and provided a complete strength-equipment package rather than isolated products.",
-      "Customer feedback summary (not a direct quotation): the customer rated the delivery efficiency, product quality and final customized result highly. No customer name, location, order quantity, sales result or unverified performance figure is disclosed.",
+      "The customer rated the delivery efficiency, product quality and final customized result highly.",
       "The customer could source custom logo dumbbells, custom weight plates and racks through one supplier, with support spanning design confirmation, production, quality inspection, packaging and shipment. This integrated workflow reduced coordination across the branded equipment set. Explore our commercial dumbbells, weight plates, factory process and contact options below."
     ],
     midCta: "[Request a custom quote](/contact) with your logo, weight range, quantity and target delivery date.",
@@ -113,7 +113,7 @@ const copies: CaseCopy[] = [
     eyebrow: "Caso real de personalização · expedição em 15 dias",
     sectionHeadings: ["Visão geral do projeto", "Necessidade do cliente", "Halteres com logo personalizado", "Anilhas e racks coordenados", "Identidade e especificação consistentes", "Solicite uma proposta personalizada", "Execução do projeto", "15 dias da aprovação final à expedição", "Estrutura comercial e controle de qualidade", "Resultados do projeto", "Resumo do feedback do cliente", "Por que o cliente escolheu a PowerBaseFit"],
     sections: [
-      "Uma rede de centros de treinamento físico precisava de uma linha coordenada de equipamentos de força com sua marca. A PowerBaseFit produziu halteres personalizados, anilhas e racks compatíveis. O logo aparece com autorização do cliente; razão social e localização permanecem confidenciais. Da aprovação final do design à expedição, o projeto foi concluído em 15 dias.",
+      "Uma rede de centros de treinamento físico precisava de uma linha coordenada de equipamentos de força com sua marca. A PowerBaseFit forneceu halteres personalizados, anilhas e racks compatíveis. O logo aparece com autorização do cliente; razão social e localização permanecem confidenciais. Da aprovação final do design à expedição, o projeto foi concluído em 15 dias.",
       "O comprador precisava manter a mesma identidade visual em diferentes unidades e usar os produtos com alta frequência. Aparência, aplicação do logo, experiência de uso e organização no rack deveriam formar um conjunto coerente.",
       "Os halteres receberam o logo do cliente e acabamento visual coordenado. Os pegadores de liga de alumínio são menos sujeitos à ferrugem e adequados ao ambiente comercial. A estrutura integrada e robusta reduz o risco de quebra no uso frequente.",
       "O fornecimento incluiu anilhas personalizadas em cores coordenadas e racks para organizar a área de musculação. Planejar halteres, anilhas e armazenamento como um sistema alinhou apresentação, operação e marca.",
@@ -123,7 +123,7 @@ const copies: CaseCopy[] = [
       "Depois do design final aprovado, produção, inspeção, embalagem e preparação da expedição foram concluídas em 15 dias. Esse prazo pertence a este caso e não é promessa padrão para todo pedido.",
       "Os pegadores de liga de alumínio resistem melhor à oxidação, enquanto a construção integrada e sólida atende ao uso comercial frequente. A inspeção verificou aparência aprovada, aplicação do logo, condição dos produtos e embalagem.",
       "O resultado foi uma identidade uniforme em halteres, anilhas e racks, adequada às necessidades comerciais de uma rede de treinamento e apresentada como solução completa de força.",
-      "Resumo do feedback, não citação literal: o cliente avaliou muito bem a agilidade da entrega, a qualidade e o resultado final. Nome, local, volume e dados não autorizados permanecem confidenciais.",
+      "O cliente avaliou muito bem a agilidade da entrega, a qualidade e o resultado final.",
       "O cliente reuniu halteres, anilhas e racks personalizados em um único fornecedor, com suporte do design à expedição. Consulte abaixo nossos produtos, fábrica, referências e canal de cotação."
     ],
     midCta: "[Solicite uma cotação personalizada](/pt/contato) enviando logo, faixa de pesos, quantidade e prazo desejado.",
@@ -147,7 +147,7 @@ const copies: CaseCopy[] = [
     home: "Inicio", projects: "Proyectos", eyebrow: "Caso real de personalización · expedido en 15 días",
     sectionHeadings: ["Resumen del proyecto", "Necesidad del cliente", "Mancuernas con logo", "Discos y racks coordinados", "Marca y especificación coherentes", "Solicite una propuesta", "Ejecución del proyecto", "15 días desde la aprobación final hasta la expedición", "Construcción comercial y control de calidad", "Resultados", "Resumen de la opinión del cliente", "Por qué eligió PowerBaseFit"],
     sections: [
-      "Una cadena de centros de entrenamiento necesitaba una gama coordinada de equipos de fuerza con su propia marca. PowerBaseFit fabricó mancuernas personalizadas, discos y racks compatibles. El logo se muestra con autorización del cliente, mientras su razón social y ubicación permanecen confidenciales. Desde la aprobación final del diseño hasta la expedición transcurrieron 15 días.",
+      "Una cadena de centros de entrenamiento necesitaba una gama coordinada de equipos de fuerza con su propia marca. PowerBaseFit suministró mancuernas personalizadas, discos y racks compatibles. El logo se muestra con autorización del cliente, mientras su razón social y ubicación permanecen confidenciales. Desde la aprobación final del diseño hasta la expedición transcurrieron 15 días.",
       "El comprador buscaba una imagen uniforme en sus centros y equipos aptos para un uso comercial frecuente. Apariencia, logo, experiencia de uso y almacenamiento debían funcionar como un solo sistema.",
       "Las mancuernas incorporaron el logo del cliente y un tratamiento visual común. Los agarres de aleación de aluminio son menos propensos a oxidarse y adecuados para entornos comerciales. La construcción integrada y robusta reduce el riesgo de rotura con un uso frecuente.",
       "El suministro incluyó discos personalizados en colores coordinados y racks para la zona de fuerza. Planificar mancuernas, discos y almacenamiento en conjunto alineó la operativa con la identidad de marca.",
@@ -157,7 +157,7 @@ const copies: CaseCopy[] = [
       "Tras aprobar el diseño final, la producción, inspección, embalaje y preparación del envío se completaron en 15 días. Es el plazo real de este caso, no una promesa general.",
       "Los agarres de aluminio resisten mejor la oxidación y la estructura sólida integrada se adapta al uso comercial de alta frecuencia. El control verificó apariencia, logo, estado del producto y embalaje.",
       "La gama final unificó la imagen de mancuernas, discos y racks y cubrió una solución completa para los centros de la cadena.",
-      "Resumen, no cita literal: el cliente valoró muy positivamente la rapidez de entrega, la calidad y el resultado personalizado. No publicamos nombre, país, cantidad ni datos no autorizados.",
+      "El cliente valoró muy positivamente la rapidez de entrega, la calidad y el resultado personalizado.",
       "Un solo proveedor coordinó diseño, producción, inspección, embalaje y salida de mancuernas, discos y racks. Consulte productos, fábrica, proyectos y contacto a continuación."
     ],
     midCta: "[Solicite una cotización personalizada](/es/contacto) con su logo, pesos, cantidad y fecha objetivo.", midCtaLabel: "Solicitar cotización",
@@ -177,7 +177,7 @@ const copies: CaseCopy[] = [
     home: "Startseite", projects: "Projekte", eyebrow: "Reales Kundenprojekt · Versand in 15 Tagen",
     sectionHeadings: ["Projektüberblick", "Anforderung des Kunden", "Kurzhanteln mit Kundenlogo", "Hantelscheiben und Ablagen", "Einheitliche Marke und Spezifikation", "Individuelles Angebot anfordern", "Projektablauf", "15 Tage von der finalen Freigabe bis zum Versand", "Gewerbliche Konstruktion und Qualitätskontrolle", "Projektergebnis", "Zusammenfassung des Kundenfeedbacks", "Warum PowerBaseFit gewählt wurde"],
     sections: [
-      "Eine Kette von Athletik- und Trainingszentren benötigte eine abgestimmte Krafttrainingsserie mit eigener Marke. PowerBaseFit fertigte individuelle Kurzhanteln, Hantelscheiben und passende Ablagen. Das Logo wird mit Genehmigung des Kunden gezeigt; Firmenname und Standort bleiben vertraulich. Von der finalen Designfreigabe bis zum Versand vergingen 15 Tage.",
+      "Eine Kette von Athletik- und Trainingszentren benötigte eine abgestimmte Krafttrainingsserie mit eigener Marke. PowerBaseFit lieferte individuelle Kurzhanteln, Hantelscheiben und passende Ablagen. Das Logo wird mit Genehmigung des Kunden gezeigt; Firmenname und Standort bleiben vertraulich. Von der finalen Designfreigabe bis zum Versand vergingen 15 Tage.",
       "Gefordert waren ein einheitlicher Auftritt an mehreren Standorten und Produkte für häufige gewerbliche Nutzung. Optik, Logo, Nutzung und Aufbewahrung mussten als System geplant werden.",
       "Die Kurzhanteln erhielten das Kundenlogo und eine gemeinsame Gestaltung. Griffe aus Aluminiumlegierung sind weniger rostanfällig und für Studioumgebungen geeignet. Die robuste integrierte Bauweise verringert das Bruchrisiko bei häufiger Nutzung.",
       "Zum Umfang gehörten außerdem farblich abgestimmte Hantelscheiben und Ablagen. Die gemeinsame Planung verband Markenbild, Ordnung und Betriebsablauf.",
@@ -187,7 +187,7 @@ const copies: CaseCopy[] = [
       "Nach finaler Designfreigabe wurden Produktion, Kontrolle, Verpackung und Versandvorbereitung in 15 Tagen abgeschlossen. Dieser Projektwert ist keine pauschale Lieferzusage.",
       "Aluminiumgriffe sind weniger korrosionsanfällig; die feste integrierte Struktur eignet sich für häufiges Training. Geprüft wurden freigegebene Optik, Logoausführung, Produktzustand und Verpackung.",
       "Kurzhanteln, Scheiben und Ablagen erhielten ein einheitliches Markenbild und bildeten eine vollständige Lösung für die Trainingskette.",
-      "Zusammenfassung, kein wörtliches Zitat: Der Kunde bewertete Liefergeschwindigkeit, Qualität und Endergebnis sehr positiv. Name, Land, Menge und nicht freigegebene Daten bleiben vertraulich.",
+      "Der Kunde bewertete Liefergeschwindigkeit, Qualität und Endergebnis sehr positiv.",
       "Ein Lieferant koordinierte Design, Fertigung, Prüfung, Verpackung und Versand der gesamten Serie. Produktkategorien, Fabrik, Projekte und Kontakt finden Sie unten."
     ],
     midCta: "[Individuelles Angebot anfordern](/de/kontakt): Logo, Gewichte, Menge und Zieltermin senden.", midCtaLabel: "Angebot anfordern",
@@ -207,7 +207,7 @@ const copies: CaseCopy[] = [
     home: "Accueil", projects: "Projets", eyebrow: "Cas client réel · expédié en 15 jours",
     sectionHeadings: ["Vue d'ensemble", "Besoin du client", "Haltères avec logo", "Disques et racks assortis", "Identité et spécification cohérentes", "Demander une proposition", "Déroulement", "15 jours de la validation finale à l'expédition", "Construction professionnelle et contrôle qualité", "Résultats", "Synthèse du retour client", "Pourquoi le client a choisi PowerBaseFit"],
     sections: [
-      "Un réseau de centres de préparation physique recherchait une gamme coordonnée d'équipements de musculation à son image. PowerBaseFit a fabriqué des haltères personnalisés, des disques et des racks assortis. Le logo est présenté avec l'autorisation du client, tandis que sa raison sociale et sa localisation restent confidentielles. Le délai entre validation finale du design et expédition a été de 15 jours.",
+      "Un réseau de centres de préparation physique recherchait une gamme coordonnée d'équipements de musculation à son image. PowerBaseFit a fourni des haltères personnalisés, des disques et des racks assortis. Le logo est présenté avec l'autorisation du client, tandis que sa raison sociale et sa localisation restent confidentielles. Le délai entre validation finale du design et expédition a été de 15 jours.",
       "L'acheteur voulait une identité uniforme dans ses centres et du matériel adapté à une utilisation professionnelle fréquente. Aspect, logo, expérience d'usage et rangement devaient fonctionner ensemble.",
       "Les haltères ont reçu le logo du client et un traitement visuel commun. Les poignées en alliage d'aluminium sont peu sensibles à la rouille et adaptées aux salles commerciales. La structure intégrée et robuste limite le risque de rupture en usage fréquent.",
       "La fourniture comprenait aussi des disques personnalisés en couleurs coordonnées et des racks pour la zone de force. L'ensemble a aligné marque, rangement et exploitation.",
@@ -217,7 +217,7 @@ const copies: CaseCopy[] = [
       "Après validation finale du design, production, inspection, emballage et préparation de l'envoi ont été réalisés en 15 jours. Ce délai concerne ce cas et ne constitue pas une promesse générale.",
       "Les poignées aluminium résistent mieux à l'oxydation et la structure intégrée convient à un usage intensif. Les contrôles ont porté sur l'aspect validé, le logo, l'état des produits et l'emballage.",
       "Le résultat offre une identité homogène sur les haltères, disques et racks, avec une solution de musculation complète pour le réseau.",
-      "Synthèse, et non citation : le client a fortement apprécié la rapidité, la qualité et le rendu final. Nom, pays, quantité et données non autorisées restent confidentiels.",
+      "Le client a fortement apprécié la rapidité, la qualité et le rendu final.",
       "Un fournisseur unique a coordonné design, production, contrôle, emballage et expédition. Découvrez ci-dessous produits, usine, projets et contact."
     ],
     midCta: "[Demander un devis personnalisé](/fr/contact) avec logo, poids, quantité et date cible.", midCtaLabel: "Demander un devis",
@@ -237,7 +237,7 @@ const copies: CaseCopy[] = [
     home: "Trang chủ", projects: "Dự án", eyebrow: "Dự án khách hàng thực tế · xuất hàng trong 15 ngày",
     sectionHeadings: ["Tổng quan dự án", "Nhu cầu khách hàng", "Tạ tay in logo", "Bánh tạ và giá đỡ đồng bộ", "Đồng nhất thương hiệu và thông số", "Yêu cầu đề xuất tùy chỉnh", "Quy trình thực hiện", "15 ngày từ duyệt thiết kế đến xuất hàng", "Kết cấu thương mại và kiểm tra chất lượng", "Kết quả", "Tóm tắt phản hồi khách hàng", "Lý do chọn PowerBaseFit"],
     sections: [
-      "Một chuỗi trung tâm huấn luyện thể lực cần bộ thiết bị sức mạnh đồng bộ mang thương hiệu riêng. PowerBaseFit sản xuất tạ tay tùy chỉnh, bánh tạ và giá đỡ phù hợp. Logo được hiển thị với sự cho phép của khách hàng; tên pháp lý và địa điểm vẫn được bảo mật. Từ khi duyệt thiết kế cuối đến xuất hàng là 15 ngày.",
+      "Một chuỗi trung tâm huấn luyện thể lực cần bộ thiết bị sức mạnh đồng bộ mang thương hiệu riêng. PowerBaseFit cung cấp tạ tay tùy chỉnh, bánh tạ và giá đỡ phù hợp. Logo được hiển thị với sự cho phép của khách hàng; tên pháp lý và địa điểm vẫn được bảo mật. Từ khi duyệt thiết kế cuối đến xuất hàng là 15 ngày.",
       "Khách hàng cần hình ảnh nhất quán giữa các cơ sở và thiết bị chịu được tần suất sử dụng thương mại cao. Ngoại hình, logo, trải nghiệm sử dụng và lưu trữ phải là một hệ thống.",
       "Tạ tay được gắn logo khách hàng và phối thiết kế thống nhất. Tay cầm hợp kim nhôm ít bị gỉ hơn, phù hợp môi trường tập luyện thương mại. Kết cấu liền khối chắc chắn giảm nguy cơ gãy khi dùng thường xuyên.",
       "Phạm vi cung cấp còn có bánh tạ màu tùy chỉnh và giá đỡ cho khu tập sức mạnh. Lập kế hoạch chung giúp đồng bộ nhận diện, vị trí cất giữ và vận hành.",
@@ -247,7 +247,7 @@ const copies: CaseCopy[] = [
       "Sau khi thiết kế cuối được duyệt, sản xuất, kiểm tra, đóng gói và chuẩn bị xuất hàng hoàn tất trong 15 ngày. Đây là thời gian của dự án này, không phải cam kết chung.",
       "Tay cầm nhôm ít bị oxy hóa; kết cấu liền khối phù hợp sử dụng tần suất cao. QC kiểm tra ngoại hình đã duyệt, logo, tình trạng sản phẩm và bao bì.",
       "Bộ tạ tay, bánh tạ và giá đỡ có nhận diện thống nhất, đáp ứng nhu cầu thương mại và tạo thành giải pháp sức mạnh hoàn chỉnh.",
-      "Tóm tắt, không phải trích dẫn: khách hàng đánh giá cao tốc độ giao, chất lượng và hiệu quả tùy chỉnh. Tên, quốc gia, số lượng và dữ liệu chưa được phép không được công bố.",
+      "Khách hàng đánh giá cao tốc độ giao, chất lượng và hiệu quả tùy chỉnh.",
       "Một nhà cung cấp điều phối từ thiết kế, sản xuất, QC đến đóng gói và xuất hàng. Xem sản phẩm, nhà máy, dự án và liên hệ bên dưới."
     ],
     midCta: "[Yêu cầu báo giá tùy chỉnh](/vi/lien-he) với logo, mức tạ, số lượng và ngày mục tiêu.", midCtaLabel: "Yêu cầu báo giá",
@@ -267,7 +267,7 @@ const copies: CaseCopy[] = [
     home: "Start", projects: "Projekt", eyebrow: "Verkligt kundprojekt · skickat på 15 dagar",
     sectionHeadings: ["Projektöversikt", "Kundens behov", "Hantlar med egen logotyp", "Viktskivor och ställ", "Enhetligt varumärke och specifikation", "Begär ett anpassat förslag", "Projektgenomförande", "15 dagar från slutgodkännande till leverans", "Kommersiell konstruktion och kvalitetskontroll", "Resultat", "Sammanfattning av kundens återkoppling", "Varför kunden valde PowerBaseFit"],
     sections: [
-      "En kedja av träningsanläggningar behövde en samordnad serie styrkeutrustning med egen profil. PowerBaseFit tillverkade anpassade hantlar, viktskivor och matchande ställ. Logotypen visas med kundens tillstånd, medan juridiskt namn och plats hålls konfidentiella. Från slutligt designgodkännande till leverans tog projektet 15 dagar.",
+      "En kedja av träningsanläggningar behövde en samordnad serie styrkeutrustning med egen profil. PowerBaseFit levererade anpassade hantlar, viktskivor och matchande ställ. Logotypen visas med kundens tillstånd, medan juridiskt namn och plats hålls konfidentiella. Från slutligt designgodkännande till leverans tog projektet 15 dagar.",
       "Köparen behövde samma visuella identitet i flera anläggningar och utrustning för frekvent kommersiell användning. Utseende, logotyp, användning och förvaring skulle fungera tillsammans.",
       "Hantlarna fick kundens logotyp och gemensam formgivning. Handtag av aluminiumlegering är mindre rostbenägna och passar kommersiell träning. Den robusta integrerade konstruktionen minskar risken för brott vid hög användning.",
       "Leveransen omfattade även färganpassade viktskivor och ställ för styrkezonen. Gemensam planering samordnade profil, ordning och drift.",
@@ -277,7 +277,7 @@ const copies: CaseCopy[] = [
       "Efter slutgodkänd design slutfördes produktion, kontroll, packning och leveransförberedelse på 15 dagar. Tiden gäller detta projekt och är ingen generell garanti.",
       "Aluminiumhandtagen är mindre känsliga för rost och den integrerade strukturen lämpar sig för frekvent användning. Kontrollen omfattade godkänt utseende, logotyp, produktstatus och emballage.",
       "Hantlar, skivor och ställ fick en enhetlig profil och skapade en komplett lösning för kedjans kommersiella behov.",
-      "Sammanfattning, inte ordagrant citat: kunden uppskattade leveranshastigheten, kvaliteten och slutresultatet. Namn, land, mängd och ej godkända uppgifter publiceras inte.",
+      "Kunden uppskattade leveranshastigheten, kvaliteten och slutresultatet.",
       "En leverantör samordnade design, tillverkning, kontroll, packning och leverans. Se produkter, fabrik, projekt och kontakt nedan."
     ],
     midCta: "[Begär en anpassad offert](/sv/kontakt) med logotyp, vikter, antal och önskat datum.", midCtaLabel: "Begär offert",
@@ -297,7 +297,7 @@ const copies: CaseCopy[] = [
     home: "Home", projects: "Progetti", eyebrow: "Caso cliente reale · spedito in 15 giorni",
     sectionHeadings: ["Panoramica", "Esigenza del cliente", "Manubri con logo", "Dischi e rack coordinati", "Marchio e specifiche coerenti", "Richiedi una proposta", "Esecuzione", "15 giorni dall'approvazione finale alla spedizione", "Struttura commerciale e controllo qualità", "Risultati", "Sintesi del feedback cliente", "Perché il cliente ha scelto PowerBaseFit"],
     sections: [
-      "Una catena di centri per la preparazione fisica richiedeva una linea coordinata di attrezzature strength con il proprio marchio. PowerBaseFit ha realizzato manubri personalizzati, dischi e rack abbinati. Il logo è mostrato con autorizzazione del cliente, mentre ragione sociale e sede restano riservate. Dall'approvazione finale del design alla spedizione sono trascorsi 15 giorni.",
+      "Una catena di centri per la preparazione fisica richiedeva una linea coordinata di attrezzature strength con il proprio marchio. PowerBaseFit ha fornito manubri personalizzati, dischi e rack abbinati. Il logo è mostrato con autorizzazione del cliente, mentre ragione sociale e sede restano riservate. Dall'approvazione finale del design alla spedizione sono trascorsi 15 giorni.",
       "Il buyer cercava coerenza visiva tra le sedi e prodotti adatti a un uso commerciale frequente. Aspetto, logo, esperienza d'uso e stoccaggio dovevano funzionare come sistema.",
       "I manubri hanno ricevuto il logo cliente e una grafica coordinata. Le impugnature in lega di alluminio sono meno soggette alla ruggine e adatte alla palestra. La struttura robusta integrata riduce il rischio di rottura con uso frequente.",
       "La fornitura comprendeva dischi personalizzati in colori coordinati e rack per la zona pesi. La progettazione unitaria ha allineato immagine, ordine e operatività.",
@@ -307,7 +307,7 @@ const copies: CaseCopy[] = [
       "Dopo l'approvazione finale, produzione, ispezione, imballaggio e preparazione della spedizione sono stati completati in 15 giorni. È il dato di questo caso, non una promessa standard.",
       "Le impugnature in alluminio resistono meglio all'ossidazione e la struttura integrata è adatta all'uso frequente. Il controllo ha verificato aspetto, logo, condizioni e imballaggio.",
       "Manubri, dischi e rack hanno ottenuto un'identità uniforme e una soluzione completa per le esigenze commerciali della catena.",
-      "Sintesi, non citazione: il cliente ha valutato molto positivamente rapidità, qualità e risultato finale. Nome, Paese, quantità e dati non autorizzati restano riservati.",
+      "Il cliente ha valutato molto positivamente rapidità, qualità e risultato finale.",
       "Un solo fornitore ha coordinato design, produzione, controllo, imballaggio e spedizione. Scopri sotto prodotti, fabbrica, progetti e contatti."
     ],
     midCta: "[Richiedi un preventivo personalizzato](/it/contatti) con logo, pesi, quantità e data obiettivo.", midCtaLabel: "Richiedi preventivo",
@@ -327,7 +327,7 @@ const copies: CaseCopy[] = [
     home: "Home", projects: "Projecten", eyebrow: "Echt klantproject · verzonden in 15 dagen",
     sectionHeadings: ["Projectoverzicht", "Behoefte van de klant", "Halters met eigen logo", "Gewichtsschijven en rekken", "Consistent merk en specificatie", "Vraag een voorstel aan", "Projectuitvoering", "15 dagen van definitieve goedkeuring tot verzending", "Commerciële constructie en kwaliteitscontrole", "Resultaten", "Samenvatting klantfeedback", "Waarom de klant PowerBaseFit koos"],
     sections: [
-      "Een keten van fysieke trainingscentra zocht een samenhangende lijn krachtapparatuur met een eigen merkuitstraling. PowerBaseFit maakte halters op maat, gewichtsschijven en bijpassende rekken. Het logo wordt met toestemming van de klant getoond; de officiële bedrijfsnaam en locatie blijven vertrouwelijk. Van definitieve ontwerpgoedkeuring tot verzending duurde het project 15 dagen.",
+      "Een keten van fysieke trainingscentra zocht een samenhangende lijn krachtapparatuur met een eigen merkuitstraling. PowerBaseFit leverde halters op maat, gewichtsschijven en bijpassende rekken. Het logo wordt met toestemming van de klant getoond; de officiële bedrijfsnaam en locatie blijven vertrouwelijk. Van definitieve ontwerpgoedkeuring tot verzending duurde het project 15 dagen.",
       "De koper wilde dezelfde uitstraling op meerdere locaties en apparatuur voor frequent commercieel gebruik. Uiterlijk, logo, gebruikservaring en opslag moesten één systeem vormen.",
       "De halters kregen het klantlogo en een afgestemde vormgeving. Handgrepen van aluminiumlegering zijn minder roestgevoelig en geschikt voor een commerciële trainingsomgeving. De robuuste geïntegreerde constructie verkleint het risico op breuk bij intensief gebruik.",
       "De levering omvatte ook gekleurde gewichtsschijven op maat en rekken voor de krachtzone. Gezamenlijke planning stemde merk, opslag en dagelijks gebruik op elkaar af.",
@@ -337,7 +337,7 @@ const copies: CaseCopy[] = [
       "Na definitieve ontwerpgoedkeuring zijn productie, controle, verpakking en verzendvoorbereiding in 15 dagen afgerond. Dit is een projectfeit, geen algemene levertijdbelofte.",
       "De aluminium handgrepen zijn minder gevoelig voor corrosie; de geïntegreerde structuur past bij frequent gebruik. De controle omvatte uiterlijk, logo, productconditie en verpakking.",
       "Halters, schijven en rekken kregen één consistente merkuitstraling en boden een complete oplossing voor de fitnessketen.",
-      "Samenvatting, geen letterlijk citaat: de klant waardeerde de snelheid, kwaliteit en het eindresultaat zeer. Naam, land, aantallen en niet-vrijgegeven gegevens blijven vertrouwelijk.",
+      "De klant waardeerde de snelheid, kwaliteit en het eindresultaat zeer.",
       "Eén leverancier coördineerde ontwerp, productie, controle, verpakking en verzending. Bekijk hieronder producten, fabriek, projecten en contact."
     ],
     midCta: "[Vraag een offerte op maat aan](/nl/contact) met logo, gewichten, aantallen en gewenste datum.", midCtaLabel: "Offerte aanvragen",
@@ -357,7 +357,7 @@ const copies: CaseCopy[] = [
     home: "الرئيسية", projects: "المشروعات", eyebrow: "مشروع عميل حقيقي · الشحن خلال 15 يوماً",
     sectionHeadings: ["نظرة عامة", "احتياج العميل", "دمبل بشعار خاص", "أقراص ورفوف متناسقة", "هوية ومواصفة موحدة", "اطلب مقترحاً مخصصاً", "تنفيذ المشروع", "15 يوماً من الاعتماد النهائي إلى الشحن", "هيكل تجاري وفحص جودة", "النتائج", "ملخص ملاحظات العميل", "لماذا اختار العميل PowerBaseFit"],
     sections: [
-      "احتاجت سلسلة من مراكز التدريب البدني إلى مجموعة متناسقة من معدات القوة تحمل هويتها. صنعت PowerBaseFit دمبل مخصصاً وأقراص أوزان ورفوفاً متطابقة. يظهر الشعار بإذن العميل، بينما يبقى الاسم القانوني والموقع سريين. استغرق المشروع 15 يوماً من اعتماد التصميم النهائي إلى الشحن.",
+      "احتاجت سلسلة من مراكز التدريب البدني إلى مجموعة متناسقة من معدات القوة تحمل هويتها. وفّرت PowerBaseFit دمبل مخصصاً وأقراص أوزان ورفوفاً متطابقة. يظهر الشعار بإذن العميل، بينما يبقى الاسم القانوني والموقع سريين. استغرق المشروع 15 يوماً من اعتماد التصميم النهائي إلى الشحن.",
       "أراد المشتري هوية موحدة عبر المراكز ومعدات تتحمل الاستخدام التجاري المتكرر. كان المطلوب تنسيق المظهر والشعار وتجربة الاستخدام والتخزين.",
       "حمل الدمبل شعار العميل وتصميماً موحداً. مقابض سبائك الألومنيوم أقل عرضة للصدأ وتناسب بيئة التدريب التجارية. يقلل الهيكل المتكامل المتين احتمال الكسر مع الاستخدام المتكرر.",
       "شمل التوريد أقراص أوزان بألوان مخصصة ورفوفاً لمنطقة القوة. ربط التخطيط المشترك بين العلامة والترتيب والتشغيل.",
@@ -367,7 +367,7 @@ const copies: CaseCopy[] = [
       "بعد اعتماد التصميم النهائي اكتملت الصناعة والفحص والتعبئة وتجهيز الشحن خلال 15 يوماً. هذا زمن المشروع الفعلي وليس وعداً ثابتاً لكل طلب.",
       "مقابض الألومنيوم أقل تأثراً بالأكسدة، والبنية المتكاملة مناسبة للاستخدام المكثف. شمل الفحص المظهر والشعار وحالة المنتج والتغليف.",
       "حقق الدمبل والأقراص والرفوف هوية موحدة وحلاً كاملاً لاحتياجات سلسلة التدريب.",
-      "ملخص وليس اقتباساً حرفياً: أثنى العميل على سرعة التسليم والجودة والنتيجة النهائية. لا ننشر الاسم أو البلد أو الكمية أو بيانات غير مصرح بها.",
+      "أثنى العميل على سرعة التسليم والجودة والنتيجة النهائية.",
       "نسق مورد واحد التصميم والإنتاج والفحص والتعبئة والشحن. يمكن زيارة صفحات الدمبل والأقراص والمصنع والاتصال عبر الروابط أدناه."
     ],
     midCta: "[اطلب عرضاً مخصصاً](/contact) وأرسل الشعار والأوزان والكميات والموعد المستهدف.", midCtaLabel: "اطلب عرضاً",
@@ -387,7 +387,7 @@ const copies: CaseCopy[] = [
     home: "홈", projects: "프로젝트", eyebrow: "실제 고객 맞춤 사례 · 15일 출고",
     sectionHeadings: ["프로젝트 개요", "고객 요구", "맞춤 로고 덤벨", "맞춤 원판과 보관 랙", "일관된 브랜드와 사양", "맞춤 제안 요청", "프로젝트 진행", "최종 디자인 승인부터 출고까지 15일", "상업용 구조와 품질 검사", "프로젝트 결과", "고객 피드백 요약", "PowerBaseFit을 선택한 이유"],
     sections: [
-      "한 체력 훈련 센터 체인은 자체 브랜드로 통일된 근력 장비가 필요했습니다. PowerBaseFit은 맞춤 덤벨, 웨이트 원판, 보관 랙을 제작했습니다. 로고는 고객 허가에 따라 공개하며 법인명과 위치는 비공개로 유지합니다. 최종 디자인 승인부터 출고까지 15일이 걸렸습니다.",
+      "한 체력 훈련 센터 체인은 자체 브랜드로 통일된 근력 장비가 필요했습니다. PowerBaseFit은 맞춤 덤벨, 웨이트 원판, 보관 랙을 공급했습니다. 로고는 고객 허가에 따라 공개하며 법인명과 위치는 비공개로 유지합니다. 최종 디자인 승인부터 출고까지 15일이 걸렸습니다.",
       "여러 지점에서 같은 브랜드 이미지를 유지하고 빈번한 상업용 사용에 적합해야 했습니다. 외관, 로고, 사용감, 보관 구성을 하나의 시스템으로 맞췄습니다.",
       "덤벨에는 고객 로고와 통일된 디자인을 적용했습니다. 알루미늄 합금 손잡이는 녹 발생 가능성이 낮고 상업용 환경에 적합합니다. 견고한 일체형 구조는 반복 사용 중 파손 위험을 줄이는 데 유리합니다.",
       "맞춤 색상의 원판과 근력 존용 보관 랙도 함께 공급했습니다. 덤벨, 원판, 랙을 함께 계획해 브랜드와 운영을 맞췄습니다.",
@@ -397,7 +397,7 @@ const copies: CaseCopy[] = [
       "최종 디자인 승인 후 생산, 검사, 포장, 출고 준비를 15일 안에 완료했습니다. 이 기간은 본 사례의 사실이며 모든 주문의 표준 납기는 아닙니다.",
       "알루미늄 손잡이는 부식에 강하고, 일체형 구조는 고빈도 사용에 적합합니다. 승인 외관, 로고 적용, 제품 상태, 포장을 검사했습니다.",
       "덤벨, 원판, 랙의 브랜드 이미지가 통일되었고 체인 시설에 필요한 완성형 근력 장비 구성을 제공했습니다.",
-      "직접 인용이 아닌 요약: 고객은 납품 속도, 제품 품질, 최종 맞춤 결과를 높게 평가했습니다. 고객명, 국가, 수량 등 미승인 정보는 공개하지 않습니다.",
+      "고객은 납품 속도, 제품 품질, 최종 맞춤 결과를 높게 평가했습니다.",
       "한 공급사가 디자인, 생산, 검사, 포장, 출고를 통합 지원했습니다. 아래에서 제품, 공장, 프로젝트, 문의 페이지를 확인할 수 있습니다."
     ],
     midCta: "[맞춤 견적 요청](/ko/contact): 로고, 중량, 수량, 목표 일정을 보내 주세요.", midCtaLabel: "견적 요청",
@@ -417,7 +417,7 @@ const copies: CaseCopy[] = [
     home: "Beranda", projects: "Proyek", eyebrow: "Kasus pelanggan nyata · dikirim dalam 15 hari",
     sectionHeadings: ["Ringkasan proyek", "Kebutuhan pelanggan", "Dumbbell dengan logo", "Piring beban dan rak", "Merek dan spesifikasi yang konsisten", "Minta proposal kustom", "Pelaksanaan proyek", "15 hari dari persetujuan final hingga pengiriman", "Konstruksi komersial dan QC", "Hasil proyek", "Ringkasan tanggapan pelanggan", "Alasan memilih PowerBaseFit"],
     sections: [
-      "Sebuah jaringan pusat latihan fisik membutuhkan rangkaian alat strength dengan identitas merek sendiri. PowerBaseFit membuat dumbbell kustom, piring beban, dan rak yang serasi. Logo ditampilkan dengan izin pelanggan, sedangkan nama badan usaha dan lokasi tetap dirahasiakan. Dari persetujuan desain final hingga pengiriman membutuhkan 15 hari.",
+      "Sebuah jaringan pusat latihan fisik membutuhkan rangkaian alat strength dengan identitas merek sendiri. PowerBaseFit menyediakan dumbbell kustom, piring beban, dan rak yang serasi. Logo ditampilkan dengan izin pelanggan, sedangkan nama badan usaha dan lokasi tetap dirahasiakan. Dari persetujuan desain final hingga pengiriman membutuhkan 15 hari.",
       "Pembeli membutuhkan tampilan yang sama di beberapa lokasi dan produk untuk penggunaan komersial berfrekuensi tinggi. Penampilan, logo, pengalaman pakai, dan penyimpanan harus menjadi satu sistem.",
       "Dumbbell memakai logo pelanggan dan desain yang terkoordinasi. Gagang paduan aluminium tidak mudah berkarat dan sesuai untuk lingkungan komersial. Struktur kokoh terintegrasi membantu mengurangi risiko patah pada penggunaan rutin.",
       "Pasokan juga mencakup piring beban berwarna kustom dan rak untuk area strength. Perencanaan bersama menyelaraskan merek, penyimpanan, dan operasi.",
@@ -427,7 +427,7 @@ const copies: CaseCopy[] = [
       "Setelah desain final disetujui, produksi, pemeriksaan, pengemasan, dan persiapan pengiriman selesai dalam 15 hari. Ini fakta proyek, bukan janji umum.",
       "Gagang aluminium lebih tahan korosi dan struktur terintegrasi cocok untuk pemakaian berfrekuensi tinggi. QC memeriksa tampilan, aplikasi logo, kondisi produk, dan kemasan.",
       "Dumbbell, piring beban, dan rak memiliki visual merek yang konsisten serta menjadi solusi strength lengkap untuk jaringan tersebut.",
-      "Ringkasan, bukan kutipan langsung: pelanggan sangat menghargai kecepatan, kualitas, dan hasil akhir. Nama, negara, jumlah, dan data tanpa izin tidak dipublikasikan.",
+      "Pelanggan sangat menghargai kecepatan, kualitas, dan hasil akhir.",
       "Satu pemasok mengoordinasikan desain, produksi, QC, kemasan, dan pengiriman. Lihat produk, pabrik, proyek, dan kontak di bawah."
     ],
     midCta: "[Minta penawaran kustom](/id/kontak) dengan logo, berat, jumlah, dan target tanggal.", midCtaLabel: "Minta penawaran",
@@ -447,7 +447,7 @@ const copies: CaseCopy[] = [
     home: "Strona główna", projects: "Projekty", eyebrow: "Rzeczywisty projekt klienta · wysłany w 15 dni",
     sectionHeadings: ["Opis projektu", "Potrzeba klienta", "Hantle z logo", "Obciążenia i stojaki", "Spójna marka i specyfikacja", "Poproś o indywidualną ofertę", "Realizacja", "15 dni od ostatecznej akceptacji do wysyłki", "Konstrukcja komercyjna i kontrola jakości", "Rezultaty", "Podsumowanie opinii klienta", "Dlaczego wybrano PowerBaseFit"],
     sections: [
-      "Sieć centrów przygotowania fizycznego potrzebowała spójnej linii sprzętu siłowego pod własną marką. PowerBaseFit wykonał hantle na zamówienie, obciążenia i pasujące stojaki. Logo jest pokazane za zgodą klienta, natomiast nazwa prawna i lokalizacja pozostają poufne. Od finalnej akceptacji projektu do wysyłki minęło 15 dni.",
+      "Sieć centrów przygotowania fizycznego potrzebowała spójnej linii sprzętu siłowego pod własną marką. PowerBaseFit dostarczył hantle na zamówienie, obciążenia i pasujące stojaki. Logo jest pokazane za zgodą klienta, natomiast nazwa prawna i lokalizacja pozostają poufne. Od finalnej akceptacji projektu do wysyłki minęło 15 dni.",
       "Kupujący potrzebował jednolitego wyglądu w wielu placówkach i sprzętu do częstego użytku komercyjnego. Wygląd, logo, obsługa i przechowywanie miały tworzyć jeden system.",
       "Hantle otrzymały logo klienta i wspólną stylistykę. Uchwyty ze stopu aluminium są mniej podatne na rdzę i odpowiednie do środowiska komercyjnego. Mocna zintegrowana konstrukcja ogranicza ryzyko pęknięcia przy częstym użyciu.",
       "Dostawa objęła kolorowe obciążenia na zamówienie oraz stojaki do strefy siłowej. Wspólne planowanie połączyło markę, porządek i obsługę.",
@@ -457,7 +457,7 @@ const copies: CaseCopy[] = [
       "Po ostatecznej akceptacji projektu produkcję, kontrolę, pakowanie i przygotowanie wysyłki ukończono w 15 dni. Jest to fakt tego projektu, nie uniwersalna obietnica.",
       "Aluminiowe uchwyty są mniej podatne na korozję, a zintegrowana konstrukcja nadaje się do częstego użytkowania. Kontrola objęła wygląd, logo, stan produktu i opakowanie.",
       "Hantle, obciążenia i stojaki zyskały spójną identyfikację i utworzyły kompletne rozwiązanie dla sieci.",
-      "Podsumowanie, nie cytat: klient bardzo wysoko ocenił szybkość dostawy, jakość i końcowy efekt. Nazwa, kraj, ilość i dane bez zgody pozostają poufne.",
+      "Klient bardzo wysoko ocenił szybkość dostawy, jakość i końcowy efekt.",
       "Jeden dostawca skoordynował projekt, produkcję, kontrolę, pakowanie i wysyłkę. Poniżej znajdują się produkty, fabryka, projekty i kontakt."
     ],
     midCta: "[Poproś o ofertę na zamówienie](/pl/kontakt), przesyłając logo, wagi, ilości i termin.", midCtaLabel: "Poproś o ofertę",

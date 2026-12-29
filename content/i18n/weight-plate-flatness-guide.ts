@@ -157,8 +157,8 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     h1: copy.h1,
     body: bodyFor(copy, manifest),
     faq: copy.faq.map(([question, answer], index) => ({ id: `plate-flatness-faq-${index + 1}`, question, answer })),
-    author: { id: `chinafreeweight-plate-flatness-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.eyebrow },
-    reviewedBy: { id: `chinafreeweight-plate-flatness-review-${copy.locale}`, name: "ChinaFreeWeight Technical Editorial Team", kind: "Organization", role: copy.checklist.heading },
+    author: { id: `chinafreeweight-plate-flatness-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.eyebrow },
+    reviewedBy: { id: `chinafreeweight-plate-flatness-review-${copy.locale}`, name: "PowerBaseFit", kind: "Organization", role: copy.checklist.heading },
     schemaData: {
       category: copy.keyword,
       breadcrumbs: [

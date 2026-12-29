@@ -7,7 +7,7 @@ import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
 import { siteUrl } from "../../site";
 import { Fragment, type ReactNode } from "react";
 import { groupedBlogPosts, relatedProductLinks } from "../../../lib/content/internal-links";
-import { BlogRelatedLinks, InternalLinkList, ProjectHomeBreadcrumb, ProjectLinkList, relatedProductHeading } from "./InternalLinkLists";
+import { CatalogLinks, SupportingLinks, BlogRelatedLinks, InternalLinkList, ProjectHomeBreadcrumb, ProjectLinkList, relatedProductHeading } from "./InternalLinkLists";
 import {
   ArrowRight,
   CheckCircle2,
@@ -189,19 +189,19 @@ function ContactMirror({ version }: { version: Version }) {
   const factoryFacts = locale === "nl" ? [
     ["Bedrijfsprofiel", "PowerBaseFit ondersteunt internationale inkopers bij offertes, productselectie en de technische communicatie van OEM-projecten."],
     ["Productielocatie", "Zhengyang Road, Ningjin County, Dezhou, Shandong Province, China."],
-    ["Hoofdproducten", "Vrije gewichten: halters, halterschijven, bumper plates, racks, banken en fitnessaccessoires."],
+    ["Hoofdproducten", "We produceren zelf halters, halterschijven, bumper plates en rubberen sportvloeren. We regelen de levering van bijpassende rekken, trainingsbanken, halterstangen en kabelaccessoires."],
     ["OEM-mogelijkheden", "Logo, kleur, greepafwerking, productdetails, verpakking en private-labelprogramma's voor B2B-inkopers."],
     ["Exportmarkten", "Ondersteuning voor importeurs, distributeurs, sportschoolprojecten en fitnessmerken op internationale markten."]
   ] : polish ? [
     ["Profil firmy", "PowerBaseFit wspiera zagranicznych buyerów sprzętu fitness w przygotowaniu oferty, wyborze produktów i komunikacji projektów OEM."],
     ["Baza produkcyjna", "Zhengyang Road, Ningjin County, Dezhou, Shandong Province, China."],
-    ["Główne produkty", "Wolne ciężary: hantle, obciążenia, talerze bumper, stojaki, ławki i akcesoria fitness."],
+    ["Główne produkty", "Produkujemy hantle, talerze obciążeniowe, talerze bumper i gumowe podłogi do siłowni. Organizujemy dostawę pasujących stojaków, ławek, gryfów i uchwytów do wyciągów."],
     ["Możliwości OEM", "Logo, kolor, wykończenie uchwytu, szczegóły produktu, opakowanie i program marki własnej dla buyerów B2B."],
     ["Rynki eksportowe", "Obsługa importerów, dystrybutorów, projektów siłowni i marek na rynkach międzynarodowych."]
   ] : [
     ["Profil perusahaan", "PowerBaseFit membantu pembeli peralatan gym luar negeri dalam penyusunan penawaran, pemilihan produk, dan komunikasi proyek OEM."],
     ["Basis manufaktur", "Zhengyang Road, Ningjin County, Dezhou, Shandong Province, China."],
-    ["Produk utama", "Beban bebas: dumbbell, piring beban, bumper plate, rak, bangku, dan aksesori gym."],
+    ["Produk utama", "Kami memproduksi sendiri dumbbell, piring beban, bumper plate, dan lantai karet gym. Kami mengoordinasikan pasokan rak, bangku latihan, batang barbel, dan aksesori mesin kabel yang sesuai."],
     ["Kemampuan OEM", "Logo, warna, penyelesaian pegangan, detail produk, kemasan, dan program merek sendiri untuk pembeli B2B."],
     ["Pasar ekspor", "Melayani importir, distributor, proyek gym, dan merek di berbagai pasar internasional."]
   ];
@@ -314,6 +314,7 @@ function ArticleMirror({ content }: { content: PublishedContent }) {
   return (
     <main className={`${styles.page} ${styles.articlePage}`} data-page-family="article">
       <section className={styles.articleHero}><div><a href={tr(locale, "/id/blog", "/pl/blog", "/nl/blog")}>← {tr(locale, "Semua panduan", "Wszystkie poradniki", "Alle inkoopgidsen")}</a><span>{tr(locale, "Panduan teknis untuk pembeli Indonesia", "Poradnik techniczny dla polskich buyerów", "Technische gids voor Nederlandse B2B-inkopers")}</span><h1>{version.h1}</h1><p>{version.description}</p><div className={styles.articleMeta}>{tr(locale, "Ditulis oleh", "Autor", "Auteur")} {version.author?.name} · {tr(locale, "Ditinjau oleh", "Weryfikacja", "Technische controle")} {version.reviewedBy?.name}</div></div>{hero ? <picture>{avifSibling(hero) ? <source srcSet={avifSibling(hero)} type="image/avif" sizes="(max-width: 900px) 100vw, 52vw" /> : null}<img src={hero} alt={version.images[0]?.alt ?? version.h1} width={version.images[0]?.width} height={version.images[0]?.height} fetchPriority="high" decoding="async" sizes="(max-width: 900px) 100vw, 52vw" /></picture> : null}</section>
+      <CatalogLinks locale={locale} article={content.entity} />
       <div className={styles.articleLayout}><aside><strong>{tr(locale, "Dalam panduan ini", "W tym poradniku", "In deze gids")}</strong>{version.body.slice(0, 12).map((block) => block.heading ? <a key={block.id} href={`#${block.id}`}>{block.heading}</a> : null)}</aside><article className={styles.articleBody}>{version.body.map((block, index) => { const image = version.images[inlineImagePositions.indexOf(index) + 1]; return <div id={block.id} key={block.id}><EditorialBlock block={block} publicPath={version.publicPath} />{inlineImagePositions.includes(index) && image ? <figure><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure> : null}</div>; })}</article></div>
       <BlogRelatedLinks locale={locale} entity={content.entity} className={styles.infoSection} />
       <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{renderLocalizedInlineMarkdown(item.answer, version.publicPath)}</p></article>)}</div></section>
@@ -372,6 +373,7 @@ function ResourceIndexMirror({ version }: { version: Version }) {
           <article><PackageCheck /><strong>{tr(locale, "Siap untuk RFQ", "Gotowe do RFQ", "Klaar voor uw RFQ")}</strong><p>{tr(locale, "Tabel dan checklist yang dapat diterapkan.", "Tabele i checklisty do praktycznego zastosowania.", "Praktische tabellen en checklists voor uw aanvraag.")}</p></article>
         </div>
       </section>
+      <CatalogLinks locale={locale} />
       {[...groupedBlogPosts(locale)].map(([cluster, posts], groupIndex) => (
         <section className={styles.postGrid} key={cluster} data-blog-cluster={cluster}>
           {posts.map((post, index) => (
@@ -412,6 +414,7 @@ function CoreMirror({ content }: { content: PublishedContent }) {
     <main className={`${styles.page} ${styles.corePage}`} data-page-family="core">
       {entity.type === "projects" ? <div className={styles.infoSection}><ProjectHomeBreadcrumb version={version} /></div> : null}
       <section className={styles.coreHero}><div><span>PowerBaseFit · {tr(locale, "Pasokan B2B", "Dostawy B2B", "B2B-levering")}</span><h1>{version.h1}</h1><p>{version.description}</p><a className={styles.primaryButton} href={tr(locale, "/id/kontak", "/pl/kontakt", "/nl/contact")}>{tr(locale, "Diskusikan proyek", "Omów projekt", "Bespreek uw project")} <ArrowRight size={20} /></a></div>{usesLocalizedCaseImages && heroImage ? <figure className={styles.caseImage}><picture>{avifSibling(heroImage.src) ? <source srcSet={avifSibling(heroImage.src)} type="image/avif" /> : null}<img src={heroImage.src} alt={heroImage.alt} width={heroImage.width} height={heroImage.height} /></picture>{heroImage.caption ? <figcaption>{heroImage.caption}</figcaption> : null}</figure> : images[0] ? <img src={images[0]} alt={version.h1} /> : null}</section><section className={styles.capabilityStrip}><div><Factory />{tr(locale, "Produksi terkontrol", "Kontrolowana produkcja", "Gecontroleerde productie")}</div><div><ShieldCheck />{tr(locale, "Spesifikasi dan QC", "Specyfikacja i QC", "Specificatie en QC")}</div><div><Globe2 />{tr(locale, "Ekspor ke pasar global", "Eksport na rynki międzynarodowe", "Export naar internationale markten")}</div></section><section className={styles.infoSection}><EditorialGrid version={version} start={0} end={5} /></section>{usesLocalizedCaseImages && detailImages.length > 0 ? <section className={styles.mediaBand}>{detailImages.map((image) => <figure className={styles.caseImage} key={image.id}><picture>{avifSibling(image.src) ? <source srcSet={avifSibling(image.src)} type="image/avif" /> : null}<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" /></picture>{image.caption ? <figcaption>{image.caption}</figcaption> : null}</figure>)}</section> : images.length > 1 ? <section className={styles.mediaBand}>{images.slice(1).map((image, index) => <img key={image} src={image} alt={`${version.h1} ${index + 2}`} />)}</section> : null}<section className={styles.infoSection}><EditorialGrid version={version} start={5} /></section>{usesLocalizedCaseImages && version.faq.length > 0 ? <section className={styles.faqSection}><div className={styles.sectionHeading}><span>FAQ</span><h2>{tr(locale, `Pertanyaan terkait ${version.h1}`, `Pytania dotyczące: ${version.h1}`, `Vragen over ${version.h1}`)}</h2></div><div className={styles.faqGrid}>{version.faq.map((item) => <article key={item.id}><h3>{item.question}</h3><p>{renderLocalizedInlineMarkdown(item.answer, version.publicPath)}</p></article>)}</div></section> : null}
+      <SupportingLinks content={content} />
       {["projects", "case", "factory", "oem"].includes(entity.type) ? (
         <div className={styles.infoSection}><ProjectLinkList content={content} /></div>
       ) : null}

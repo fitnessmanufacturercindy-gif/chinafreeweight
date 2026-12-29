@@ -58,7 +58,7 @@ Trade.gov, the US Department of Commerce, lists five international payment metho
 | **Letter of credit (L/C)** | A bank commits to pay when the documents named in the credit are presented | Low: no payment obligation arises until the goods are shipped as promised | Low if documents are compliant | Large first orders or new relationships. Costs more; discrepancies in documents can block payment. |
 | **Documentary collection** | Banks pass the shipping documents against payment or acceptance | Medium | Higher: banks do not verify and offer limited recourse. | Established relationships |
 
-Open account (pay after delivery) is the best for buyer cash flow and the worst for the seller, so factories rarely offer it to new customers. The table is general market practice, not a PowerBaseFit payment offer. **Payment terms, currencies and whether a letter of credit can be used are confirmed on the quotation.** This page does not publish a deposit percentage, a balance timetable or a bank-charge split. For the decision matrix, see [How to choose payment terms for a wholesale free-weight order](/resources/tt-vs-letter-of-credit-free-weight-order-guide).
+Open account (pay after delivery) is the best for buyer cash flow and the worst for the seller, so factories rarely offer it to new customers. The table is general market practice, not a PowerBaseFit payment offer. **Payment terms, currencies and whether a letter of credit can be used are confirmed on the quotation.** For the decision matrix, see [How to choose payment terms for a wholesale free-weight order](/resources/tt-vs-letter-of-credit-free-weight-order-guide).
 
 ## Step 6: inspect before the balance is paid
 
@@ -72,7 +72,7 @@ The usual rule: do not release the final payment before an independent inspector
 
 Values are the standard single-sampling, normal-inspection plan as published by inspection companies; your contract decides the real AQL values. For free weights, an inspection also needs product-specific checks (weight accuracy, markings, coating, odor, packing) that a generic AQL table does not cover. Use our [pre-shipment inspection checklist](/resources/pre-shipment-inspection-dumbbells-weight-plates) and [defect classification guide](/resources/free-weight-aql-inspection-defect-classification-guide), and write the AQL, sample size and re-inspection rule into the purchase order.
 
-PowerBaseFit supports on-site inspection. Buyers or their appointed inspectors may attend when goods are ready or at loading, and a factory visit or audit can be arranged after an inquiry. Certificates and audit reports can be reviewed. This page does not name specific certificates, does not publish a default AQL or who pays for a re-inspection, and does not treat a photo report as a standard deliverable.
+PowerBaseFit supports on-site inspection. Buyers or their appointed inspectors may attend when goods are ready or at loading, and a factory visit or audit can be arranged after an inquiry. Certificates and audit reports can be reviewed.
 
 ## Step 7: choose the shipping mode
 
@@ -82,7 +82,7 @@ PowerBaseFit supports on-site inspection. Buyers or their appointed inspectors m
 | **Sea, shared container (LCL)** | Mixed or small lots | Handling at consolidation points; more risk of damage and delay; per-cubic-metre pricing. Use only when an FCL is unrealistic. |
 | **Air freight or express** | Samples, urgent small replacement lots | Weight-based pricing makes heavy goods very expensive. Do not plan standard orders this way. |
 
-For the data a forwarder needs (carton size, gross weight, pallet configuration) and how to calculate a realistic load, read [How should buyers plan a container load of dumbbells and weight plates?](/resources/how-many-dumbbells-fit-container-loading-guide) and [Export packaging for dumbbells and weight plates](/resources/export-packaging-dumbbells-weight-plates). If cartons are on wooden pallets or in wooden crates, ask the factory for wood packaging that meets the international standard ISPM 15 (ask your broker which markets check it). **Carton dimensions, pallet type, loading days and how many pieces fit a 20 ft or 40 ft container are confirmed with the order.** This page does not publish historical container counts or a packing list for every SKU.
+For the data a forwarder needs (carton size, gross weight, pallet configuration) and how to calculate a realistic load, read [How should buyers plan a container load of dumbbells and weight plates?](/resources/how-many-dumbbells-fit-container-loading-guide) and [Export packaging for dumbbells and weight plates](/resources/export-packaging-dumbbells-weight-plates). If cartons are on wooden pallets or in wooden crates, ask the factory for wood packaging that meets the international standard ISPM 15 (ask your broker which markets check it). **Carton dimensions, pallet type, loading days and how many pieces fit a 20 ft or 40 ft container are confirmed with the order.**
 
 ## Step 8: find the HS code
 
@@ -137,7 +137,7 @@ Rates apply to HS 9506.91 goods made in China. "Duty" is charged on customs valu
 | **Certificate of origin** | Chamber of commerce or factory, depending on destination | Needed where the destination requires proof of origin or for a preferential rate; ask your broker whether you need one |
 | **Inspection report and test reports** | Inspector, laboratory | Your acceptance record and defect-claim evidence |
 
-Late or inaccurate ISF filings can lead to liquidated damages; CBP states $5,000 per violation. The factory should never be the one choosing your customs value: agree it in the contract, and make sure it matches what you actually pay. **The documents issued for a given order — invoice, packing list, certificate of origin if required, and how the bill of lading is released — are confirmed with the order.** This page does not publish a standard document pack.
+Late or inaccurate ISF filings can lead to liquidated damages; CBP states $5,000 per violation. The factory should never be the one choosing your customs value: agree it in the contract, and make sure it matches what you actually pay. **The documents issued for a given order — invoice, packing list, certificate of origin if required, and how the bill of lading is released — are confirmed with the order.**
 
 ## Common import mistakes to avoid
 
@@ -150,7 +150,7 @@ Late or inaccurate ISF filings can lead to liquidated damages; CBP states $5,000
 
 ## Cargo insurance and risk
 
-Under FOB, FCA and EXW the goods are your risk once handed over, so buy cargo insurance from the moment of handover. Under CIF the seller buys only minimum cover (Institute Cargo Clauses (C) by default), while risk still passes to you at loading. **Whether a quotation includes cargo insurance, the cover level and the claims route are confirmed on the quotation.** This page does not publish a claims time limit or a standard replacement policy.
+Under FOB, FCA and EXW the goods are your risk once handed over, so buy cargo insurance from the moment of handover. Under CIF the seller buys only minimum cover (Institute Cargo Clauses (C) by default), while risk still passes to you at loading. **Whether a quotation includes cargo insurance, the cover level and the claims route are confirmed on the quotation.**
 
 ## Frequently asked questions
 
@@ -176,7 +176,7 @@ Under ISO 2859-1 / ANSI Z1.4 at General Inspection Level II, a lot of 1,201 to 3
 
 ### Is T/T or a letter of credit better for a first order from China?
 
-A deposit with the balance paid against inspection and shipping documents (T/T) is the usual market route for free-weight orders because it is simple and cheap. A letter of credit is a bank-backed commitment that pays when compliant documents are presented, but it costs more and a document discrepancy can delay payment. **PowerBaseFit payment terms are confirmed on the quotation**; this page does not publish a deposit percentage or say that a letter of credit is always available. See the [payment-terms guide](/resources/tt-vs-letter-of-credit-free-weight-order-guide) for the decision matrix.
+A deposit with the balance paid against inspection and shipping documents (T/T) is the usual market route for free-weight orders because it is simple and cheap. A letter of credit is a bank-backed commitment that pays when compliant documents are presented, but it costs more and a document discrepancy can delay payment. **PowerBaseFit payment terms are confirmed on the quotation**. See the [payment-terms guide](/resources/tt-vs-letter-of-credit-free-weight-order-guide) for the decision matrix.
 
 ### Should I ship dumbbells and plates by sea or by air?
 
@@ -188,7 +188,7 @@ Yes. On 2026-11-25 USTR proposed additional Section 301 tariffs of up to 20% on 
 
 ## Ready to import free weights from China?
 
-If you are planning a container of dumbbells, bumper plates or private-label free weights, send us your specification, target markets and quantity. We will confirm the Incoterm, packing data, lead time and the documents we issue, so your broker can work out duty before you order. MOQ is confirmed per product and specification, and prices are quoted per project. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed; custom work can take longer. Certificates and audit reports can be reviewed after an inquiry or during a factory visit; this page does not name specific certificates.
+If you are planning a container of dumbbells, bumper plates or private-label free weights, send us your specification, target markets and quantity. We will confirm the Incoterm, packing data, lead time and the documents we issue, so your broker can work out duty before you order. MOQ is confirmed per product and specification. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed; custom work can take longer. Certificates and audit reports can be reviewed after an inquiry or during a factory visit.
 
 - [Request an OEM or private-label quote](/oem)
 - [Contact the factory team](/contact)

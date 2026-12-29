@@ -1,3 +1,4 @@
+import { EnglishProjectLinks } from "../../../../components/i18n/InternalLinkLists";
 import { bumperPath, getBumperOverride, withBumperOverride } from "../../../../../content/i18n/rubber-competition-bumper";
 import { contentRepository } from "../../../../../lib/content/repository";
 import BumperProductSections from "../../../../components/BumperProductSections";
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     title: `Weight Plates Manufacturer | ${product.name}`,
-    description: `${product.name} from PBF weight plates manufacturer. ${product.copy} OEM customization, commercial gym plates, and global supply for Europe, USA, Middle East, and South America.`,
+    description: `${product.name} from PowerBaseFit weight plates manufacturer. ${product.copy} OEM customization, commercial gym plates, and global supply for Europe, USA, Middle East, and South America.`,
     ...getEnglishPageMetadata(`/products/weight-plates/${product.slug}`)
   };
 }
@@ -148,7 +149,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
           <span>Product Overview</span>
           <h2>{product.name} for B2B gym equipment sourcing</h2>
           <p>
-            This {product.name.toLowerCase()} is supplied by PBF as a weight
+            This {product.name.toLowerCase()} is supplied by PowerBaseFit as a weight
             plates manufacturer for importers, commercial gym buyers,
             distributors, and private label fitness brands. It is positioned
             for buyers who need clear plate style, material, weight range,
@@ -161,7 +162,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
           <h2>Built for commercial gym plates and export supply</h2>
           <p>{product.material}</p>
           <p>
-            As a gym equipment supplier, PBF helps buyers compare material
+            As a gym equipment supplier, PowerBaseFit helps buyers compare material
             choice, finish, center hole accuracy, plate handling, and OEM
             customization before confirming production.
           </p>
@@ -183,7 +184,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
           <span>Global Shipping & Supply</span>
           <h2>Europe, USA, Middle East, and South America supply</h2>
           <p>
-            PBF supports Europe / USA / Middle East / South America supply for
+            PowerBaseFit supports Europe / USA / Middle East / South America supply for
             commercial gym projects, dealer stock programs, and OEM fitness
             brands. Plate orders can be planned with dumbbells, racks, benches,
             barbells, and gym accessories in mixed containers.
@@ -288,6 +289,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
 
       </>}
 
+      <EnglishProjectLinks pink={product.slug === "cpu-grip-plate" || product.slug === "cpu-bumper-plate"} />
       <section className="products-section related-products">
         <div className="section-heading-wide">
           <div>
@@ -302,18 +304,15 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
         <div className="dumbbell-grid compact-related-grid">
           {related.map((item) => (
             <article className="dumbbell-card" key={item.slug}>
-              <a href={`/products/weight-plates/${item.slug}`}>
-                <img src={item.image} alt={`${item.name} from PBF`} loading="lazy" decoding="async" />
-              </a>
+              <picture>
+                <img src={item.image} alt={`${item.name} from PowerBaseFit`} loading="lazy" decoding="async" />
+              </picture>
               <div>
                 <span>{item.type}</span>
                 <h3>
                   <a href={`/products/weight-plates/${item.slug}`}>{item.name}</a>
                 </h3>
                 <strong>{item.range}</strong>
-                <a href={`/products/weight-plates/${item.slug}`}>
-                  View details <ArrowRight size={16} />
-                </a>
               </div>
             </article>
           ))}
@@ -325,7 +324,7 @@ export default async function WeightPlateDetailPage({ params }: PageProps) {
         <h2>Send requirements for {product.name}</h2>
         <p>
           Share plate style, target quantity, KG/LB range, logo needs,
-          packaging requirements, and destination country. PBF will prepare a
+          packaging requirements, and destination country. PowerBaseFit will prepare a
           practical quotation for your gym project or wholesale plate program.
         </p>
         <div className="hero-actions">

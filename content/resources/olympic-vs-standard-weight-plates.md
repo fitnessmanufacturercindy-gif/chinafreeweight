@@ -15,7 +15,7 @@ updated_at: "2026-12-01"
 
 **Short answer:** Olympic and standard plates are two bar-fit systems, not two weights of the same plate. Olympic-class plates are made for the thicker sleeves on Olympic and most commercial bars, commonly listed as 50 mm or 2 inch — and 2 inch is 50.8 mm, so those labels name a class, not one exact hole size. Standard plates use a smaller, about 1 inch (25.4 mm) center hole for 1-inch bars and some dumbbell handles. The two systems do not interchange. Write the finished hole, the bar or machine sleeve, and the construction (iron, rubber-coated, bumper or polyurethane) on the purchase order before you request a quote.
 
-PowerBaseFit’s live weight-plate lines use a **50 mm (Olympic) hole**. A 1-inch standard-hole plate is not listed in the current catalog. Finished hole tolerance is still confirmed per model and is not published as a factory-wide figure.
+PowerBaseFit’s live weight-plate lines use a **50 mm (Olympic) hole**. A 1-inch standard-hole plate is not listed in the current catalog. Finished hole tolerance is still confirmed per model.
 
 The rest of this guide explains the names, compares the two systems, and lists what a commercial gym, distributor or private-label buyer should specify. It does not replace a measured fit check on the actual bar and plate.
 
@@ -78,7 +78,7 @@ For the detailed measurement method (limits, roundness, inserts and a functional
 
 PowerBaseFit has manufactured free weights in Shandong, China, since 2008 and works with 7829+ cooperative clients. We supply weight plates in several constructions, including [cast iron](/products/weight-plates/cast-iron-weight-plate), rubber-coated, [steel](/products/weight-plates/solid-steel-barbell-plate) and [bumper](/products/weight-plates/rubber-bumper-plate) plates, and we support OEM, private-label and bulk programs through our [OEM page](/oem).
 
-PowerBaseFit’s live plate lines use a 50 mm (Olympic) hole. A 1-inch standard-hole plate is not listed in the current catalog. Finished hole tolerance is confirmed per model and is not published as a factory-wide figure on this page.
+PowerBaseFit’s live plate lines use a 50 mm (Olympic) hole. A 1-inch standard-hole plate is not listed in the current catalog. Finished hole tolerance is confirmed per model.
 
 Browse the full [weight plate range](/products/weight-plates) or send the bar or machine details with your inquiry.
 
@@ -106,14 +106,14 @@ For a new commercial floor, Olympic-class plates and bars are the usual specific
 Fit class (Olympic-class or 1-inch standard), finished hole if you already have a number, bar or machine models, construction, weight list in kg or lb, quantity by weight, logo and color, packing, and the destination. MOQ is confirmed per product and specification after that list is reviewed.
 
 ### Are PowerBaseFit weight plates Olympic or standard?
-The live plate lines use a 50 mm (Olympic) hole. A 1-inch standard-hole plate is not listed in the current catalog. Confirm the finished hole and the bar or machine on the quotation. Finished tolerance is not published as a factory-wide figure.
+The live plate lines use a 50 mm (Olympic) hole. A 1-inch standard-hole plate is not listed in the current catalog. Confirm the finished hole and the bar or machine on the quotation.
 
 ### What is the MOQ and lead time for OEM or wholesale plates?
 MOQ is confirmed per product and specification. It depends on the model, construction, logo process, color and packaging. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors, custom-hole or new-insert work take longer and are confirmed on the order.
 
 ## Request a plate quote
 
-Tell us your **fit class (Olympic-class or 1-inch standard), bar or machine models if known, construction, weight list in kg or lb, quantity by weight, logo and color, destination and packing needs.** We will confirm the feasible specification, the sample route, the lead time and the MOQ for that product and specification. Free samples are available. Prices are quoted per project, not published on this page.
+Tell us your **fit class (Olympic-class or 1-inch standard), bar or machine models if known, construction, weight list in kg or lb, quantity by weight, logo and color, destination and packing needs.** We will confirm the feasible specification, the sample route, the lead time and the MOQ for that product and specification. Free samples are available.
 
 - [Request a quote / contact us](/contact)
 - [OEM and private-label program](/oem)

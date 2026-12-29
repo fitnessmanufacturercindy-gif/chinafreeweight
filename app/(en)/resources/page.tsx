@@ -1,3 +1,4 @@
+import { CatalogLinks } from "../../components/i18n/InternalLinkLists";
 ﻿import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Factory, SearchCheck } from "lucide-react";
 import { getAllPosts } from "../../resources/blogData";
@@ -100,13 +101,14 @@ export default function ResourcesPage() {
         </div>
       </section>
 
+      <CatalogLinks locale="en" />
       <section className="post-grid" aria-label="Resource articles">
         {posts.map((post, index) => (
           <article className="post-card" key={post.slug}>
-            <a className="post-image-link" href={`/resources/${post.slug}`} aria-label={post.title}>
+            <div className="post-image-link">
               <img src={post.coverImage} alt={post.coverAlt} loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "auto"} decoding="async" />
               <div className="post-number">0{index + 1}</div>
-            </a>
+            </div>
             <div className="post-body">
               <span>{post.primaryKeyword}</span>
               <h2>
@@ -117,9 +119,6 @@ export default function ResourcesPage() {
                 <strong>{post.readingTime}</strong>
                 <small>{post.searchIntent}</small>
               </div>
-              <a className="post-read-link" href={`/resources/${post.slug}`}>
-                Read guide <ArrowRight size={18} />
-              </a>
             </div>
           </article>
         ))}
