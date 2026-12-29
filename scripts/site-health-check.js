@@ -527,8 +527,9 @@ function checkMultilingualCoverage(urls) {
 async function checkContactForm(context) {
   const issues = [];
   const page = await context.newPage();
-  await page.route(/^https:\/\/formsubmit\.co\//, async (route) => {
-    await route.fulfill({ status: 200, contentType: "text/html", body: "<html><body>ok</body></html>" });
+  await page.route("**/*", async (route) => {
+    if (route.request().method() !== "POST") return route.continue();
+    await route.fulfill({ json: { success: true } });
   });
   try {
     await page.goto(`${BASE_URL}/contact`, { waitUntil: "domcontentloaded", timeout: 30000 });

@@ -4,10 +4,7 @@ import { INQUIRY_AJAX_ENDPOINT, submitInquiry } from "../../lib/forms/inquiry-en
 
 for (const success of [true, "true"]) {
   test(`accepts success ${JSON.stringify(success)} and sends the AJAX payload`, async (t) => {
-    const href = "https://www.chinafreeweight.com/products/dumbbells/example?utm_source=test";
     t.mock.method(globalThis, "fetch", () => { throw new Error("Unexpected real fetch"); });
-    Object.defineProperty(globalThis, "window", { configurable: true, value: { location: { href } } });
-    t.after(() => Reflect.deleteProperty(globalThis, "window"));
 
     const data = new FormData();
     const productUrl = "https://www.chinafreeweight.com/products/dumbbells/example";
@@ -19,13 +16,14 @@ for (const success of [true, "true"]) {
     data.set("name", "Test buyer");
     const fetchMock = t.mock.fn<typeof fetch>(async (url, options) => {
       assert.equal(url, INQUIRY_AJAX_ENDPOINT);
-      assert.match(String(url), /^https:\/\/formsubmit\.co\/ajax\/kloe@powerbasefit\.com$/);
+      assert.equal(url, "/api/inquiry");
+      assert.equal(options?.redirect, "error");
       assert.equal(options?.method, "POST");
       assert.deepEqual(options?.headers, { Accept: "application/json" });
       const body = options?.body;
       assert.ok(body instanceof FormData);
       assert.equal(body.has("_next"), false);
-      assert.equal(body.get("_url"), href);
+      assert.equal(body.has("_url"), false);
       assert.equal(body.get("name"), "Test buyer");
       assert.equal(body.get("product_name"), "Example Dumbbell");
       assert.equal(body.get("product_url"), productUrl);

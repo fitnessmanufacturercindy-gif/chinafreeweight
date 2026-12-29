@@ -79,6 +79,8 @@ test("each inquiry form hides its honeypots from assistive technology and tab na
 
   for (const [form, extraHoneypot] of forms) {
     const html = renderToStaticMarkup(form);
+    assert.match(html, /name="website_domain" value="chinafreeweight.com"/);
+    assert.match(html, /action="\/api\/inquiry"/);
     for (const field of extraHoneypot ? ["_honey", extraHoneypot] : ["_honey"]) {
       const input = html.match(new RegExp(`<input[^>]* name="${field}"[^>]*>`))?.[0];
       assert.ok(input, field);
