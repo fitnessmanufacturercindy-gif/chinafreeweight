@@ -1,0 +1,97 @@
+.contact-dock {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  z-index: 999;
+  width: 50px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 50px;
+  direction: ltr;
+}
+
+.contact-dock ul {
+  list-style: none;
+  margin: 0;
+  padding: 20px 0;
+}
+
+.contact-dock a {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: white;
+}
+
+.contact-dock a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -3px;
+}
+
+.contact-dock span {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  box-sizing: border-box;
+  width: 260px;
+  height: 100%;
+  padding: 0 56px 0 16px;
+  background: #1490d7;
+  border-radius: 25px;
+  font: 14px/50px Arial, sans-serif;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  visibility: hidden;
+  clip-path: inset(0 0 0 100% round 25px);
+  text-indent: 100%;
+  transition: clip-path 0.3s ease, text-indent 0.3s ease, visibility 0.3s;
+}
+
+.contact-dock li:is(:hover, :focus-within) span {
+  visibility: visible;
+  clip-path: inset(0 round 25px);
+  text-indent: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-dock span {
+    transition: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .contact-dock {
+    top: auto;
+    right: max(10px, env(safe-area-inset-right));
+    bottom: max(14px, env(safe-area-inset-bottom));
+    transform: none;
+    width: auto;
+    background: rgba(15, 23, 42, 0.88);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.28);
+    border-radius: 999px;
+  }
+
+  .contact-dock ul {
+    display: flex;
+    padding: 3px;
+  }
+
+  .contact-dock a {
+    width: 46px;
+    height: 46px;
+  }
+
+  .contact-dock span {
+    display: none;
+  }
+
+  :is(.quote-form, #oem-rfq-form) button {
+    scroll-margin-bottom: calc(64px + max(14px, env(safe-area-inset-bottom)));
+  }
+}

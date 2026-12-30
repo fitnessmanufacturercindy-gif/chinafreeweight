@@ -176,7 +176,7 @@ test("each published bumper override renders its own facts, sections and FAQ dat
       assert.deepEqual(scanTerms(text, priceWords), []);
       assert.doesNotMatch(text, /\p{Sc}/u);
       // The B2B label, French checklist count and Korean sibling product name are outside the specs.
-      const numbers = text.replace(/\bB2B\b|Comparer deux fournisseurs : 6 points à vérifier|7홀 주철 웨이트 플레이트/gu, "")
+      const numbers = text.replaceAll("+86 18963018533", "").replace(/\bB2B\b|Comparer deux fournisseurs : 6 points à vérifier|7홀 주철 웨이트 플레이트/gu, "")
         .replace(/\b7[.,\u00a0 ]829\b/gu, "7829")
         .match(/[0-9]+(?:[,.][0-9]+)?/gu) ?? [];
       assert.deepEqual([...new Set(numbers.filter((number) => !allowedNumbers.has(number)))], []);
@@ -354,7 +354,7 @@ test("the Arabic bumper guide is published independently and links to the projec
   assert.deepEqual(scanTerms(text, banned), []);
   assert.deepEqual(scanTerms(text, priceWords), []);
   assert.doesNotMatch(text, /\p{Sc}|[٠-٩]/u);
-  assert.deepEqual([...new Set((text.match(/[0-9]+(?:[,.][0-9]+)?/gu) ?? []).filter((number) => !allowedNumbers.has(number)))], []);
+  assert.deepEqual([...new Set((text.replaceAll("+86 18963018533", "").match(/[0-9]+(?:[,.][0-9]+)?/gu) ?? []).filter((number) => !allowedNumbers.has(number)))], []);
   assert.match(plainText(body), /يُؤكَّد الحد الأدنى للطلب لكل منتج ومواصفة\./u);
 
   const linksTo = (markup: string, path: string) => [...markup.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gu)]
