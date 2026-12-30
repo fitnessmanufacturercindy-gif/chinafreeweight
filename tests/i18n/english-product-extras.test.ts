@@ -36,7 +36,9 @@ function fingerprint(markup: string) {
   // The catalog WhatsApp link is checked against the rendered heading and canonical in batch2-rendered.test.ts.
   const catalogLink = /<a class="whatsapp-button" data-whatsapp-catalog=""[^>]*>[\s\S]*?<\/a>/g;
   assert.equal([...markup.matchAll(catalogLink)].length, 1);
-  return createHash("sha256").update(markup.replace(catalogLink, "")).digest("hex");
+  const dock = /<div class="contact-dock" dir="ltr">[\s\S]*?<\/div>/g;
+  assert.equal([...markup.matchAll(dock)].length, 1);
+  return createHash("sha256").update(markup.replace(dock, "")).digest("hex");
 }
 
 test("English product pages match the static markup snapshots (including the trust strip and inline quote form)", async () => {
