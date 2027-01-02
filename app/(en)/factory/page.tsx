@@ -1,3 +1,4 @@
+import { siteUrl } from "../../site";
 import { CatalogLinks } from "../../components/i18n/InternalLinkLists";
 import type { Metadata } from "next";
 import {
@@ -163,9 +164,35 @@ const workshopImages = [
   }
 ];
 
+const factoryPageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${siteUrl}/factory#webpage`,
+  "url": `${siteUrl}/factory`,
+  "inLanguage": "en",
+  "name": "Free Weight Manufacturer China | Dumbbell & Weight Plates Factory OEM Supplier",
+  "isPartOf": {
+    "@id": `${siteUrl}#website`
+  },
+  "about": {
+    "@id": `${siteUrl}#organization`
+  },
+  "mainEntity": {
+    "@id": `${siteUrl}#organization`
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": `${siteUrl}/assets/factory.avif`
+  },
+  "publisher": {
+    "@id": `${siteUrl}#organization`
+  }
+};
+
 export default function FactoryPage() {
   return (
     <main className="factory-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(factoryPageJsonLd) }} />
       <section className="factory-hero">
         <div className="hero-carousel" aria-hidden="true">
           {heroSlides.map((slide, index) => (

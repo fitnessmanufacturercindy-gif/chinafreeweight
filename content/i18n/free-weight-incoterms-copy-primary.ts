@@ -8,9 +8,16 @@ export const freeWeightIncotermsPrimaryCopies: FreeWeightIncotermsCopy[] = [
     h1: "How to Choose Trade Terms for a Wholesale Free-Weight Order",
     keyword: "EXW vs FOB vs CIF vs DDP gym equipment", home: "Home", library: "Resources",
     eyebrow: "Trade-term guide for importers, distributors, fitness brands and gym procurement teams",
-    intro: `**Last updated:** 1 December 2026 (Asia/Shanghai).
+    intro: `**Last updated:** 2 January 2027 (Asia/Shanghai).
 
-**Short answer:** Under Incoterms® 2020, the three-letter rule, the named place or port, and the edition must appear together — for example, “FOB [named port of shipment], Incoterms® 2020.” The rules do not rank quality. They allocate who arranges and pays for carriage, export and import clearance, and (where the rule requires it) insurance, and they state where risk of loss or damage transfers. Compare two quotations only after those scopes match. Incoterms do not decide payment terms, when title passes, product specification, warranty or dispute resolution; those stay in the sales contract.
+Choose an Incoterm according to how much of the shipment your company wants to arrange. Under EXW the buyer handles the most; under FOB or CIF the buyer still handles import clearance; under DDP the seller handles import clearance and duties. Always state the rule, named place and Incoterms 2020 edition.
+
+| Term | Main carriage arranged by | Import clearance and duties | Applicable transport |
+|---|---|---|---|
+| EXW | Buyer | Buyer | Any mode |
+| FOB | Buyer | Buyer | Sea or inland waterway |
+| CIF | Seller, with minimum insurance | Buyer | Sea or inland waterway |
+| DDP | Seller | Seller | Any mode |
 
 The table below summarises the six rules buyers most often need to compare on a wholesale dumbbell or weight-plate order. It is a planning aid, not the official rule text.`,
     sections: [
@@ -57,7 +64,8 @@ MOQ is confirmed per product and specification. Standard orders can usually ship
       ["Do Incoterms decide when ownership transfers?", "No. Title, payment, product specification, warranty, governing law and dispute terms belong in the sales contract."],
       ["Why might a quote say FCA instead of FOB for boxed or palletized plates?", "Because FOB is a sea or inland-waterway rule that delivers when the goods are on board a vessel. If the goods are handed to a carrier at a container terminal before that point, FCA is the rule Incoterms® 2020 points to."],
       ["What terms does PowerBaseFit usually quote?", "Quotations are most often FOB or EXW, Incoterms® 2020, and shipments usually move via Qingdao or Tianjin. A buyer-nominated forwarder can be used. DAP and DDP can also be arranged; the named place and remaining conditions are confirmed on the quotation."],
-      ["What should I send for a comparable factory quote?", "Send models, weights, quantities by selling unit, logo and packing needs, origin or pickup preference, exact destination, the preferred rule and named place, importer details if you have them, delivery constraints, and the charge lines you need itemized."]
+      ["What should I send for a comparable factory quote?", "Send models, weights, quantities by selling unit, logo and packing needs, origin or pickup preference, exact destination, the preferred rule and named place, importer details if you have them, delivery constraints, and the charge lines you need itemized."],
+      ["Can I use my own freight forwarder for a PowerBaseFit order?", "Yes. Buyers can nominate their own freight forwarder. PowerBaseFit usually quotes under FOB or EXW, can also work with DAP and DDP, and typically ships through Qingdao and Tianjin."]
     ],
     linkHeading: "Related pages", linkLabels: ["How to import dumbbells and weight plates from China", "landed cost", "contact"],
     imageAlt: "Unbranded dumbbells and weight plates beside a packed export pallet and blank freight documents",

@@ -109,19 +109,21 @@ function LinkRow({ links }: { links: InternalLink[] }) {
   </ul>;
 }
 
-export function CatalogLinks({ locale, article }: {
+export function CatalogLinks({ locale, article, exclude }: {
+  exclude?: Set<string>;
   locale: InternalLocale;
   article?: ContentEntity | string;
 }) {
   const products = article ? resolveBlogLinks(article, locale).products : [];
-  if (products.length) return <LinkRow links={products} />;
+  const include = ({ href }: InternalLink) => !exclude?.has(href);
+  if (products.length) return <LinkRow links={products.filter(include)} />;
 
   const topic = typeof article === "string" ? article : article?.id ?? "";
   const fallback = /cable|kettlebell|accessor/.test(topic) ? [categories[2]]
     : /barbell|plate|olympic/.test(topic) ? [categories[1]]
     : /dumbbell/.test(topic) ? [categories[0]] : categories.slice(0, 2);
   const links = publishedLinks(fallback, locale === "ar" ? "en" : locale);
-  return <LinkRow links={links} />;
+  return <LinkRow links={links.filter(include)} />;
 }
 
 export function SupportingLinks({ content }: { content: PublishedContent }) {
