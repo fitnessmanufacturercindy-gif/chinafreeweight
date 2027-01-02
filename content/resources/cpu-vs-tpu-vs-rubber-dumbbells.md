@@ -6,18 +6,22 @@ primary_keyword: "CPU vs TPU vs rubber dumbbells"
 secondary_keywords: "what does CPU stand for dumbbells, urethane vs rubber dumbbells, PU dumbbells OEM"
 search_intent: "B2B buyers comparing CPU, TPU and rubber dumbbell constructions before an OEM or wholesale quote"
 published_at: "2026-12-01"
-updated_at: "2026-12-01"
+updated_at: "2027-01-02"
 ---
 
 # CPU vs TPU vs Rubber Dumbbells: A Buyer's Guide for Commercial Gyms, Distributors and Private-Label Brands
 
-**Last updated:** 1 December 2026 (Asia/Shanghai).
+**Last updated:** 2 January 2027 (Asia/Shanghai).
 
-**Short answer:** **CPU means Cast Polyurethane.** TPU means thermoplastic polyurethane. Choose **CPU (cast polyurethane)** when the dumbbells will sit on a high-traffic commercial floor or in a premium club, hotel or tender specification and you want the longest service life and the cleanest finish. Choose **TPU (thermoplastic polyurethane)** for a mid-range polyurethane tier and branded ranges. Choose **rubber** for volume lines, budget gyms, schools and retail. Those rankings are the common market view, not a laboratory ranking and not a guarantee for every formulation.
+CPU stands for Cast Polyurethane, while TPU means thermoplastic polyurethane. Commercial gyms and distributors can compare CPU, TPU and rubber dumbbells by coating, finish and intended use. PowerBaseFit manufactures CPU dumbbells with a round steel core, one-piece molded CPU and a stainless steel handle.
+
+| Material | Meaning | Specification |
+|---|---|---|
+| CPU | Cast polyurethane | 2.5–50 kg in 2.5 kg increments; round steel core; one-piece molded CPU; stainless steel handle |
+| TPU | Thermoplastic polyurethane | Process for the quoted model is confirmed with the quotation |
+| Rubber | Rubber coating | Exact compound is confirmed per model |
 
 PowerBaseFit's **CPU dumbbells** and the catalog **PU Dumbbell** line are both **cast (poured) polyurethane**, not a thermoplastic process. The process used on a given TPU model is confirmed with the quotation.
-
-This English guide is the recommended material-comparison page for CPU, TPU and rubber dumbbells.
 
 ## What do CPU, TPU, PU and rubber mean?
 
@@ -71,7 +75,7 @@ Certificates and audit reports can be reviewed after an inquiry or during a fact
 
 ![Four OEM dumbbell constructions — CPU, TPU, PU and hexagonal rubber — shown as product photographs](/assets/resources/cpu-vs-tpu-vs-rubber-dumbbells/a01-4-cpu-tpu-pu-hex-dumbbell-strip.webp)
 
-## What PowerBaseFit can confirm today
+## PowerBaseFit Dumbbell Specifications
 
 PowerBaseFit has manufactured free weights in Shandong, China, since 2008 and works with 7829+ cooperative clients. CPU (cast polyurethane), PU (also cast polyurethane), TPU and rubber dumbbells are part of the live catalog. The facts we will put on a quotation are the construction that applies to your list, the MOQ per product and specification, the sample terms and the lead time. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors or packing can take longer. Free samples are available; sample terms are confirmed with the inquiry. For a tailored quotation, include any requirements for hardness, coating thickness or rubber formulation.
 
@@ -108,6 +112,10 @@ MOQ is confirmed per product and specification after we review the product list.
 ### How can I check that a supplier's "CPU" dumbbells are really CPU?
 
 Ask for the process in writing (cast / poured polyurethane versus a thermoplastic process), approve a sample of the exact model, and compare the delivered batch with that sample at inspection.
+
+### What are the specifications of PowerBaseFit CPU dumbbells?
+
+PowerBaseFit CPU dumbbells are available from 2.5 to 50 kg in 2.5 kg increments. They have a round steel core, one-piece molded CPU and a stainless steel handle.
 
 ## Request an OEM quote
 

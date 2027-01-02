@@ -34,10 +34,13 @@ export const organizationJsonLd = {
   "@type": "Organization",
   "@id": `${siteUrl}#organization`,
   inLanguage: "en",
-  name: company.legalName,
-  alternateName: company.brandName,
+  name: company.brandName,
+  legalName: company.legalName,
+  alternateName: ["ChinaFreeWeight"],
   url: siteUrl,
-  logo: `${siteUrl}/assets/logo-readable.webp`,
+  logo: { "@type": "ImageObject", url: `${siteUrl}/assets/logo-readable.webp` },
+  image: `${siteUrl}/assets/factory.avif`,
+  description: "PowerBaseFit is a free-weight manufacturer and OEM supplier in Dezhou, Shandong, China, established in 2008. PowerBaseFit manufactures dumbbells, weight plates, bumper plates and rubber gym flooring, and coordinates the supply of matching racks, benches, barbells and cable attachments for wholesalers, private-label brands and commercial gym projects.",
   foundingDate: company.founded,
   email: company.email,
   telephone: company.phone,
@@ -48,7 +51,38 @@ export const organizationJsonLd = {
     addressRegion: "Shandong",
     addressCountry: "CN"
   },
-  areaServed: company.exportMarkets
+  areaServed: company.exportMarkets,
+  contactPoint: [{
+    "@type": "ContactPoint",
+    contactType: "sales",
+    email: company.email,
+    telephone: company.phone,
+    url: `${siteUrl}/contact`
+  }],
+  knowsAbout: [
+    "Dumbbell manufacturing",
+    "Weight plate manufacturing",
+    "Bumper plates",
+    "Rubber gym flooring",
+    "OEM and private-label free weights"
+  ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "PowerBaseFit free-weight products",
+    url: `${siteUrl}/products`,
+    itemListElement: [
+      {
+        "@type": "Thing",
+        name: "Commercial dumbbells manufactured by PowerBaseFit",
+        url: `${siteUrl}/products/dumbbells`
+      },
+      {
+        "@type": "Thing",
+        name: "Weight plates and bumper plates manufactured by PowerBaseFit",
+        url: `${siteUrl}/products/weight-plates`
+      }
+    ]
+  }
 };
 
 export const websiteJsonLd = {
@@ -62,18 +96,19 @@ export const websiteJsonLd = {
   publisher: {
     "@type": "Organization",
     "@id": `${siteUrl}#organization`,
-    name: company.legalName,
+    name: company.brandName,
     url: siteUrl
   }
 };
 
 export const localBusinessJsonLd = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "SportingGoodsStore"],
+  "@type": "LocalBusiness",
   inLanguage: "en",
   "@id": `${siteUrl}#local-business`,
-  name: company.legalName,
-  alternateName: company.brandName,
+  name: company.brandName,
+  legalName: company.legalName,
+  parentOrganization: { "@id": organizationJsonLd["@id"] },
   url: siteUrl,
   image: `${siteUrl}/assets/factory.avif`,
   logo: `${siteUrl}/assets/logo-readable.webp`,
@@ -88,7 +123,5 @@ export const localBusinessJsonLd = {
     addressCountry: "CN"
   },
   areaServed: company.exportMarkets,
-  priceRange: "$$",
-  description:
-    "PowerBaseFit manufactures OEM dumbbells, weight plates, barbells, and gym accessories for importers, distributors, dealers, and commercial gym projects."
+  description: "PowerBaseFit manufactures dumbbells, weight plates, bumper plates and rubber gym flooring in Dezhou, Shandong, China, and coordinates the supply of matching racks, benches, barbells and cable attachments."
 };

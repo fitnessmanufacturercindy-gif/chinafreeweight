@@ -1,3 +1,4 @@
+import { withBuyerGuideSummaries } from "./buyer-guide-summaries";
 import { withBumperUpdateDates } from "./rubber-competition-bumper";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -292,6 +293,6 @@ function withEnglishOlympicGuide(manifest: ContentManifest): ContentManifest {
   };
 }
 
-export const multilingualManifest: ContentManifest = withBumperUpdateDates(withArabicBlogIndex(
+export const multilingualManifest: ContentManifest = withBuyerGuideSummaries(withBumperUpdateDates(withArabicBlogIndex(
   withArabicRubberBumperGuide(withArabicHomepage(withoutRetiredRacksBenches(withEnglishOlympicGuide(privateLabelFreeWeightsOemGuideManifest))))
-));
+)));

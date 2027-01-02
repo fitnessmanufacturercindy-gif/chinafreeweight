@@ -10,7 +10,7 @@ secondary_keywords: dumbbell import cost, weight plate shipping cost, wholesale 
 search_intent: Import procurement and cost planning
 target_buyer: Importer, distributor, gym owner, fitness brand
 published_at: 2026-07-18T08:00:00.000Z
-updated_at: 2026-07-18T08:00:00.000Z
+updated_at: 2027-01-02T08:00:00.000Z
 images:
   - /assets/factory-cases/container-shipping-pbf.avif || Container loading used to calculate landed cost for wholesale free weights || Heavy free weights are costed by both product value and the loading plan for the complete shipment.
   - /assets/factory-cases/packaging-area-pbf.avif || Export cartons and pallets for dumbbell and weight plate shipping cost analysis || Packaging affects protection, gross weight, handling, pallet count, and destination operations.
@@ -22,17 +22,21 @@ internal_links:
   - contact || Request shipment data for a quotation
 ---
 
+Calculate landed cost by adding the goods, customization, allocated tooling, export packaging, freight, insurance, customs charges and inland delivery for one defined destination. Include each charge only once by checking what the agreed trade term already covers. Divide the total by units, pairs or net kilograms to compare orders.
+
+| Cost stage | Include | Use as the input |
+|---|---|---|
+| Goods and customization | Products, logo work and allocated tooling | Supplier quotation and approved specification |
+| Packaging and transport | Export packaging, freight and insurance not already included | Packing data and forwarder quotation |
+| Destination | Customs charges, brokerage, inland delivery and receiving | Broker and destination service estimates |
+
+[Commercial Dumbbells](/products/dumbbells) · [Commercial Weight Plates](/products/weight-plates) · [Incoterms for Free Weights](/resources/exw-fob-cif-ddp-free-weight-import-guide)
+
 ## Introduction
 
 The factory price of a dumbbell or weight plate is not its final cost in the buyer's warehouse. Free weights are dense, require strong packaging, and can create destination handling costs that do not appear on a product quotation. A distributor who compares only unit prices may select an offer that becomes less competitive after packing, freight, clearance, and inland delivery are included.
 
 A landed-cost model brings these elements into one controlled calculation. It does not predict future freight rates or replace a customs professional. It shows which inputs are confirmed, which are estimates, and how changes in product mix or trade terms affect the decision. This is valuable for importers setting resale prices, gym owners comparing direct sourcing with local supply, and brands planning inventory investment.
-
-## Quick Answer
-
-Calculate landed cost by adding the product value, customization, tooling allocated to the order, export packaging, origin charges not included in the factory term, international freight, insurance, customs duties and taxes where applicable, brokerage, examination or port charges, inland delivery, and receiving costs. Divide the total by a meaningful allocation base such as units, pairs, net kilograms, cartons, or product value.
-
-Use current written quotes for logistics and destination charges. Record the Incoterm and the date of every estimate. Do not apply one freight percentage to every free weight product: dense plates, bulky racks, mixed containers, and retail-packaged items use shipment capacity differently.
 
 ## Definition: What Is Landed Cost?
 
@@ -161,3 +165,7 @@ There is no universal method. Gross weight often helps with weight-constrained f
 ### When should the landed-cost model be updated?
 
 Update it when the product list, packing estimate, Incoterm, freight quote, exchange rate, classification, or destination costs change. Reconcile again with final documents and actual invoices after delivery.
+
+### How do I calculate landed cost per kilogram?
+
+Divide the total landed cost for the shipment by the total net weight of the products in kilograms. Keep net product weight separate from gross shipping weight, which includes packaging.

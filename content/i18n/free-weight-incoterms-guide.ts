@@ -20,7 +20,7 @@ export const freeWeightIncotermsCopies = [...freeWeightIncotermsPrimaryCopies, .
 const english = freeWeightIncotermsCopies.find((copy) => copy.locale === "en")!;
 const entityId = "wholesale-free-weight-incoterms-import-guide";
 const publishedAt = "2026-11-21T04:00:00.000Z";
-const englishUpdatedAt = "2026-12-01";
+const englishUpdatedAt = "2027-01-02";
 const englishRelatedPaths = ["/resources/how-to-import-dumbbells-weight-plates-from-china", "/resources/landed-cost-wholesale-free-weights", "/contact"];
 const targets = ["dumbbells-category", "weight-plates-category", "landed-cost-free-weights", "wholesale-free-weight-container-loading-guide", "export-packaging-free-weights", "contact"];
 const englishPaths = ["/products/dumbbells", "/products/weight-plates", "/resources/landed-cost-wholesale-free-weights", "/resources/how-many-dumbbells-fit-container-loading-guide", "/resources/export-packaging-dumbbells-weight-plates", "/contact"];

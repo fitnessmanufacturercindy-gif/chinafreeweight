@@ -78,6 +78,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
   const formLocale = locale === "en" ? "es" : locale;
   const isProduct = entity.type === "product";
   const showTrustStrip = isProduct || entity.type === "product_category";
+  const hasSummary = version.body[0]?.id === "guide-answer";
   const specsIndex = version.body.findLastIndex((block) => block.type === "specifications");
   const quoteLink = <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" />;
   const quoteSection = (
@@ -99,7 +100,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
         <header className="localized-hero">
           <p className="eyebrow">{eyebrow}</p>
           <h1>{version.h1}</h1>
-          <p>{override?.intro ?? version.description}</p>
+          {!hasSummary && <p>{override?.intro ?? version.description}</p>}
           <div className="localized-hero-actions">
             {isProduct ? <ProductQuoteLink name={version.h1} locale={version.locale} className="primary-cta" showLeadTime /> : <a className="primary-cta" href={contactPath}>{heroCtaLabel}</a>}
             <LanguageSwitcher contentId={entity.id} currentLocale={version.locale} />
@@ -121,7 +122,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
             } />
             <InternalLinkList heading={text.related} links={relatedProductLinks(content)} headingLevel="h3" />
           </> : <>
-          {entity.type === "blog" && <CatalogLinks locale={version.locale} article={entity} />}
+          {entity.type === "blog" && !hasSummary && <CatalogLinks locale={version.locale} article={entity} />}
           {entity.type === "blog_index" && ["pt-BR", "es", "fr", "vi", "ar"].includes(version.locale) && <CatalogLinks locale={version.locale} />}
           <SupportingLinks content={content} />
           {isProduct && specsIndex === -1 ? quoteSection : null}
@@ -147,6 +148,7 @@ export default function LocalizedPageTemplate({ content }: { content: PublishedC
                 <LocalizedInquiryForm locale={formLocale} directContact={entity.type === "contact"} />
               </> : null}
             </section>
+            {block.id === "guide-summary" && <CatalogLinks locale={version.locale} article={entity} />}
             {isProduct && blockIndex === specsIndex ? quoteSection : null}
             {inlineImagePositions.includes(blockIndex) && version.images[inlineImagePositions.indexOf(blockIndex) + 1]
               ? articleImage(version.images[inlineImagePositions.indexOf(blockIndex) + 1], "localized-inline-image")

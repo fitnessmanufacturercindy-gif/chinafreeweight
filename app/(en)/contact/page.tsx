@@ -63,7 +63,9 @@ const contactPageJsonLd = {
   description: metadata.description,
   inLanguage: "en",
   isPartOf: { "@type": "WebSite", "@id": `${siteUrl}#website` },
-  about: { "@type": "Organization", "@id": `${siteUrl}#organization` }
+  about: { "@type": "Organization", "@id": `${siteUrl}#organization` },
+  mainEntity: { "@id": `${siteUrl}#organization` },
+  publisher: { "@id": `${siteUrl}#organization` }
 };
 
 const contactBreadcrumbJsonLd = {
