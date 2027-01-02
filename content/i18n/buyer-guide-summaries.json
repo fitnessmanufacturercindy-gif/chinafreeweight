@@ -1,0 +1,3353 @@
+{
+  "olympic-vs-standard-guide": {
+    "es": {
+      "answer": "Los discos olímpicos y estándar se distinguen por el orificio central. Los olímpicos suelen indicar 50 mm o 2 pulgadas y los estándar rondan una pulgada. No se intercambian con seguridad. Los discos PowerBaseFit tienen orificios de 50 mm.",
+      "columns": [
+        "Característica",
+        "Olímpicos",
+        "Estándar"
+      ],
+      "rows": [
+        [
+          "Orificio",
+          "Normalmente 50 mm o 2 pulgadas (50,8 mm)",
+          "Aprox. 1 pulgada (25,4 mm)"
+        ],
+        [
+          "Barras",
+          "Olímpicas y la mayoría de las comerciales",
+          "Estándar de una pulgada y algunos mangos de mancuerna"
+        ],
+        [
+          "PowerBaseFit",
+          "Discos de 50 mm",
+          "Sin versión de una pulgada en el catálogo actual"
+        ]
+      ],
+      "question": "¿Sirven los discos PowerBaseFit para barras estándar de una pulgada?",
+      "reply": "No. Los orificios de 50 mm son para barras olímpicas. En una barra de una pulgada el disco quedaría suelto."
+    },
+    "pt-BR": {
+      "answer": "Anilhas olímpicas e convencionais diferem principalmente pelo furo central. Nas olímpicas, a indicação costuma ser 50 mm ou 2 polegadas e nas convencionais, cerca de 1 polegada. Não é seguro trocar um sistema pelo outro. As anilhas PowerBaseFit têm furos de 50 mm.",
+      "columns": [
+        "Característica",
+        "Olímpicas",
+        "Convencionais"
+      ],
+      "rows": [
+        [
+          "Furo",
+          "Geralmente 50 mm ou 2 polegadas (50,8 mm)",
+          "Cerca de 1 polegada (25,4 mm)"
+        ],
+        [
+          "Barras",
+          "Olímpicas e a maioria das comerciais",
+          "Convencionais de 1 polegada e alguns cabos de halteres"
+        ],
+        [
+          "PowerBaseFit",
+          "Furo de 50 mm",
+          "Sem furo de 1 polegada no catálogo atual"
+        ]
+      ],
+      "question": "As anilhas PowerBaseFit servem em barras convencionais de 1 polegada?",
+      "reply": "Não. O furo de 50 mm foi feito para barras olímpicas. A anilha ficaria solta na barra menor de 1 polegada."
+    },
+    "id": {
+      "answer": "Pelat beban Olimpiade dan standar terutama berbeda pada lubang tengahnya. Ukuran Olimpiade biasanya ditulis 50 mm atau 2 inci, sedangkan standar sekitar 1 inci. Keduanya tidak aman dipertukarkan. Lubang pelat PowerBaseFit berukuran 50 mm.",
+      "columns": [
+        "Fitur",
+        "Olimpiade",
+        "Standar"
+      ],
+      "rows": [
+        [
+          "Lubang",
+          "Umumnya 50 mm atau 2 inci (50,8 mm)",
+          "Sekitar 1 inci (25,4 mm)"
+        ],
+        [
+          "Batang",
+          "Olimpiade dan kebanyakan batang komersial",
+          "Standar 1 inci dan beberapa gagang dumbbell"
+        ],
+        [
+          "PowerBaseFit",
+          "Lubang 50 mm",
+          "Lubang 1 inci tidak ada di katalog saat ini"
+        ]
+      ],
+      "question": "Apakah pelat PowerBaseFit cocok untuk batang standar 1 inci?",
+      "reply": "Tidak. Lubang 50 mm dirancang untuk batang Olimpiade. Pada batang 1 inci yang lebih kecil, pelat akan longgar."
+    },
+    "pl": {
+      "answer": "Talerze olimpijskie i standardowe różnią się głównie otworem środkowym. Olimpijskie mają zwykle oznaczenie 50 mm lub 2 cale, a standardowe otwór około 1 cala. Nie można ich bezpiecznie stosować zamiennie. Talerze PowerBaseFit mają otwory 50 mm.",
+      "columns": [
+        "Cecha",
+        "Olimpijskie",
+        "Standardowe"
+      ],
+      "rows": [
+        [
+          "Otwór",
+          "Zwykle 50 mm lub 2 cale (50,8 mm)",
+          "Około 1 cala (25,4 mm)"
+        ],
+        [
+          "Gryf",
+          "Olimpijski i większość komercyjnych",
+          "Standardowy 1-calowy i niektóre gryfiki hantli"
+        ],
+        [
+          "PowerBaseFit",
+          "Otwór 50 mm",
+          "Brak wersji 1-calowej w obecnym katalogu"
+        ]
+      ],
+      "question": "Czy talerze PowerBaseFit pasują do standardowych gryfów 1-calowych?",
+      "reply": "Nie. Otwory 50 mm są przeznaczone do gryfów olimpijskich. Na cieńszym gryfie 1-calowym talerz miałby luz."
+    },
+    "nl": {
+      "answer": "Olympische en standaard halterschijven verschillen vooral in het middengat. Bij olympische schijven staat meestal 50 mm of 2 inch vermeld, bij standaardschijven circa 1 inch. Veilig uitwisselen is niet mogelijk. PowerBaseFit gebruikt gaten van 50 mm.",
+      "columns": [
+        "Kenmerk",
+        "Olympische schijven",
+        "Standaardschijven"
+      ],
+      "rows": [
+        [
+          "Middengat",
+          "Meestal 50 mm of 2 inch (50,8 mm)",
+          "Circa 1 inch (25,4 mm)"
+        ],
+        [
+          "Stang",
+          "Olympische en meeste commerciële stangen",
+          "Standaardstangen van 1 inch en sommige dumbbellgrepen"
+        ],
+        [
+          "PowerBaseFit",
+          "Gat van 50 mm",
+          "Geen uitvoering van 1 inch in de huidige catalogus"
+        ]
+      ],
+      "question": "Passen PowerBaseFit-schijven op standaardstangen van 1 inch?",
+      "reply": "Nee. De gaten van 50 mm zijn bedoeld voor olympische stangen. Op een dunnere stang van 1 inch zou de schijf los zitten."
+    }
+  },
+  "hex-vs-round-guide": {
+    "es": {
+      "answer": "Las caras planas de las mancuernas hexagonales reducen la rodadura en ejercicios de suelo, circuitos y espacios pequeños. Las redondas requieren soportes estables que impidan que rueden. Los gimnasios comerciales deben comparar construcción, dimensiones de las cabezas, mangos y espacio de almacenamiento. Pueden separar las formas por zonas.",
+      "columns": [
+        "Forma",
+        "En el suelo",
+        "Almacenamiento",
+        "Uso"
+      ],
+      "rows": [
+        [
+          "Hexagonal",
+          "Rueda menos",
+          "Comprobar medidas del soporte previsto",
+          "Suelo, circuitos y espacios pequeños"
+        ],
+        [
+          "Redonda",
+          "Puede rodar",
+          "Soporte estable antirrodadura",
+          "Zonas generales con soporte adecuado"
+        ]
+      ],
+      "question": "¿Qué debe enviar un gimnasio al pedir mancuernas hexagonales o redondas?",
+      "reply": "Indique a PowerBaseFit forma, material, rango de pesos, cantidad por peso, requisitos de mango, logotipo y embalaje y destino. El pedido mínimo se confirma por producto y especificación."
+    },
+    "pt-BR": {
+      "answer": "As faces planas dos halteres hexagonais reduzem a rolagem em exercícios no chão, circuitos e espaços pequenos. Os redondos precisam de suporte estável que impeça a rolagem. Academias comerciais devem comparar construção, dimensões das cabeças, pegadas e espaço de armazenamento. É possível usar os dois formatos em áreas distintas.",
+      "columns": [
+        "Formato",
+        "No chão",
+        "Armazenamento",
+        "Uso"
+      ],
+      "rows": [
+        [
+          "Hexagonal",
+          "Rola menos",
+          "Conferir medidas do suporte previsto",
+          "Solo, circuitos e espaços pequenos"
+        ],
+        [
+          "Redondo",
+          "Pode rolar",
+          "Suporte estável que evite rolagem",
+          "Áreas gerais com suporte adequado"
+        ]
+      ],
+      "question": "Que dados a academia deve enviar ao pedir halteres hexagonais ou redondos?",
+      "reply": "Informe à PowerBaseFit formato, material, faixa de pesos, quantidade por peso, requisitos de pegada, logotipo e embalagem e destino. O pedido mínimo é confirmado por produto e especificação."
+    },
+    "de": {
+      "answer": "Flache Seiten bremsen das Wegrollen von Sechskanthanteln bei Bodenübungen, im Zirkel und auf engem Raum. Rundhanteln brauchen eine stabile, rollsichere Ablage. Fitnessstudios sollten Bauweise, Kopfmaße, Griffe und Stellfläche vergleichen. Beide Formen lassen sich in getrennten Bereichen einsetzen.",
+      "columns": [
+        "Form",
+        "Am Boden",
+        "Ablage",
+        "Einsatz"
+      ],
+      "rows": [
+        [
+          "Sechskant",
+          "Rollt weniger",
+          "Maße mit geplantem Ständer abgleichen",
+          "Bodenübungen, Zirkel, kleine Räume"
+        ],
+        [
+          "Rund",
+          "Kann wegrollen",
+          "Stabil und rollsicher",
+          "Allgemeiner Hantelbereich mit geeigneter Ablage"
+        ]
+      ],
+      "question": "Welche Angaben braucht PowerBaseFit bei der Bestellung von Sechskant- oder Rundhanteln fürs Studio?",
+      "reply": "Nennen Sie Form, Material, Gewichtsbereich, Stückzahl je Gewicht, Anforderungen an Griff, Logo und Verpackung sowie Zielort. Die Mindestmenge wird je Produkt und Spezifikation bestätigt."
+    },
+    "id": {
+      "answer": "Sisi datar dumbbell hex mengurangi risiko menggelinding saat latihan lantai, sirkuit, dan latihan di ruang kecil. Dumbbell bulat perlu penyimpanan stabil agar tidak menggelinding. Gym komersial perlu membandingkan konstruksi, ukuran kepala, gagang, dan luas penyimpanan. Kedua bentuk bisa digunakan di zona terpisah.",
+      "columns": [
+        "Bentuk",
+        "Di lantai",
+        "Penyimpanan",
+        "Penggunaan"
+      ],
+      "rows": [
+        [
+          "Hex",
+          "Tidak mudah menggelinding",
+          "Cocokkan ukuran dengan rak",
+          "Lantai, sirkuit, ruang kecil"
+        ],
+        [
+          "Bulat",
+          "Bisa menggelinding",
+          "Rak stabil dengan penahan",
+          "Area umum dengan rak sesuai"
+        ]
+      ],
+      "question": "Apa yang harus dikirim gym saat memesan dumbbell hex atau bulat?",
+      "reply": "Kirim bentuk, bahan, rentang berat, jumlah tiap berat, kebutuhan gagang, logo, kemasan, dan tujuan kepada PowerBaseFit. MOQ dikonfirmasi per produk dan spesifikasi."
+    },
+    "pl": {
+      "answer": "Płaskie boki hantli sześciokątnych ograniczają toczenie, co ułatwia ćwiczenia na podłodze, trening obwodowy i pracę na małej przestrzeni. Okrągłe wymagają stabilnego stojaka zabezpieczającego przed toczeniem. Siłownie powinny porównać budowę, wymiary głowic, uchwyty i miejsce na stojak. Oba typy można rozdzielić między strefy.",
+      "columns": [
+        "Kształt",
+        "Na podłodze",
+        "Przechowywanie",
+        "Zastosowanie"
+      ],
+      "rows": [
+        [
+          "Sześciokątny",
+          "Ograniczone toczenie",
+          "Porównać wymiary ze stojakiem",
+          "Podłoga, obwody, małe sale"
+        ],
+        [
+          "Okrągły",
+          "Może się toczyć",
+          "Stabilny stojak z zabezpieczeniem",
+          "Ogólna strefa z odpowiednim stojakiem"
+        ]
+      ],
+      "question": "Co przesłać przy zamówieniu hantli sześciokątnych lub okrągłych do siłowni?",
+      "reply": "Podaj PowerBaseFit kształt, materiał, zakres mas, liczbę sztuk dla każdej masy, wymagania dotyczące uchwytu, logo i opakowania oraz miejsce dostawy. Minimum ustala się dla produktu i specyfikacji."
+    },
+    "nl": {
+      "answer": "De vlakke kanten van hex-dumbbells beperken wegrollen bij grondoefeningen, circuits en training in kleine ruimtes. Ronde dumbbells vragen om stabiele opslag die wegrollen voorkomt. Sportscholen kunnen constructie, kopmaten, grepen en benodigde opslagruimte vergelijken en beide vormen in aparte zones gebruiken.",
+      "columns": [
+        "Vorm",
+        "Op de vloer",
+        "Opslag",
+        "Gebruik"
+      ],
+      "rows": [
+        [
+          "Hex",
+          "Rolt minder",
+          "Controleer maten van het geplande rek",
+          "Grondoefeningen, circuits, kleine ruimtes"
+        ],
+        [
+          "Rond",
+          "Kan rollen",
+          "Stabiel rek dat rollen voorkomt",
+          "Algemene zone met passend rek"
+        ]
+      ],
+      "question": "Wat moet een sportschool doorgeven bij een bestelling van hex- of ronde dumbbells?",
+      "reply": "Geef PowerBaseFit de vorm, het materiaal, gewichtsbereik, aantal per gewicht, eisen voor greep, logo en verpakking en bestemming door. Het minimum wordt per product en specificatie bevestigd."
+    }
+  },
+  "training-vs-competition-bumper-plates": {
+    "es": {
+      "answer": "Los discos bumper de entrenamiento sirven para el uso comercial diario de todo tipo de socios. Los de competición ofrecen medidas controladas, aspecto uniforme y especificaciones detalladas. Compare tolerancia de peso, diámetro, buje y grosor por modelo. Los de competición de caucho PowerBaseFit de 5 a 25 kg tienen 450 mm de diámetro exterior.",
+      "columns": [
+        "Factor",
+        "Entrenamiento",
+        "Competición"
+      ],
+      "rows": [
+        [
+          "Uso",
+          "Diario comercial",
+          "Centros de competición o alta gama"
+        ],
+        [
+          "Centro",
+          "Inserto compacto según modelo",
+          "Suele ser un buje mecanizado mayor"
+        ],
+        [
+          "Confirmar por modelo",
+          "Tolerancia de peso, medidas y marcas",
+          "Tolerancia de peso, medidas y documentación"
+        ]
+      ],
+      "question": "¿Qué especificaciones tienen los discos bumper de competición de caucho PowerBaseFit?",
+      "reply": "Hay versiones de 5, 10, 15, 20 y 25 kg. Todas tienen 450 mm de diámetro exterior y tolerancia de peso de hasta 10 g. El plazo y el coste del molde se confirman al cotizar."
+    },
+    "pt-BR": {
+      "answer": "Anilhas bumper de treino atendem ao uso diário de diversos alunos em academias. As de competição oferecem dimensões controladas, aparência uniforme e especificações detalhadas. Compare tolerância de peso, diâmetro, cubo e espessura por modelo. As de competição de borracha PowerBaseFit de 5 a 25 kg têm diâmetro externo de 450 mm.",
+      "columns": [
+        "Fator",
+        "Treino",
+        "Competição"
+      ],
+      "rows": [
+        [
+          "Uso",
+          "Diário em academias",
+          "Centros de competição ou alto padrão"
+        ],
+        [
+          "Centro",
+          "Inserto compacto conforme modelo",
+          "Geralmente cubo usinado maior"
+        ],
+        [
+          "Confirmar por modelo",
+          "Tolerância de peso, dimensões e marcações",
+          "Tolerância de peso, dimensões e documentos"
+        ]
+      ],
+      "question": "Quais são as especificações das anilhas bumper de competição de borracha PowerBaseFit?",
+      "reply": "As versões de 5, 10, 15, 20 e 25 kg têm diâmetro externo de 450 mm e tolerância de peso de até 10 g. Prazo e custo do molde são confirmados na cotação."
+    },
+    "de": {
+      "answer": "Trainings-Bumper-Plates eignen sich für viele Mitglieder im täglichen Studiobetrieb. Wettkampfmodelle bieten kontrollierte Maße, einheitliche Optik und detaillierte Spezifikationen. Vergleichen Sie Gewichtstoleranz, Durchmesser, Nabe und Dicke je Modell. PowerBaseFit Wettkampf-Bumper aus Gummi von 5 bis 25 kg haben 450 mm Außendurchmesser.",
+      "columns": [
+        "Kriterium",
+        "Training",
+        "Wettkampfausführung"
+      ],
+      "rows": [
+        [
+          "Einsatz",
+          "Studioalltag",
+          "Wettkampf- oder Premiumanlagen"
+        ],
+        [
+          "Mitte",
+          "Oft kompakter Einsatz je nach Modell",
+          "Oft größere bearbeitete Nabe"
+        ],
+        [
+          "Je Modell prüfen",
+          "Gewichtstoleranz, Maße und Markierungen",
+          "Gewichtstoleranz, Maße und Unterlagen"
+        ]
+      ],
+      "question": "Welche Daten gelten für PowerBaseFit Wettkampf-Bumper aus Gummi?",
+      "reply": "Die Varianten mit 5, 10, 15, 20 und 25 kg haben 450 mm Außendurchmesser und höchstens 10 g Gewichtsabweichung. Zeit und Kosten für die Form werden im Angebot bestätigt."
+    },
+    "fr": {
+      "answer": "Les disques bumper d’entraînement conviennent au quotidien à un large public en salle. Les modèles de compétition offrent des dimensions contrôlées, un aspect uniforme et des spécifications détaillées. Comparez tolérance de masse, diamètre, moyeu et épaisseur par modèle. Les disques de compétition en caoutchouc PowerBaseFit de 5 à 25 kg mesurent 450 mm de diamètre extérieur.",
+      "columns": [
+        "Critère",
+        "Entraînement",
+        "Compétition"
+      ],
+      "rows": [
+        [
+          "Usage",
+          "Quotidien en salle",
+          "Centres de compétition ou haut de gamme"
+        ],
+        [
+          "Centre",
+          "Souvent un insert compact selon le modèle",
+          "Souvent un moyeu usiné plus grand"
+        ],
+        [
+          "À vérifier par modèle",
+          "Tolérance de masse, dimensions et marquages",
+          "Tolérance de masse, dimensions et documents"
+        ]
+      ],
+      "question": "Quelles sont les caractéristiques des disques bumper de compétition en caoutchouc PowerBaseFit ?",
+      "reply": "Les versions de 5, 10, 15, 20 et 25 kg ont un diamètre extérieur de 450 mm et une tolérance de masse de 10 g maximum. Le devis confirme le délai et le coût du moule."
+    },
+    "it": {
+      "answer": "I dischi bumper da allenamento sono adatti all’uso quotidiano di molti utenti in palestra. Quelli da gara offrono dimensioni controllate, aspetto uniforme e specifiche dettagliate. Confrontate tolleranza di peso, diametro, mozzo e spessore per modello. I dischi da gara in gomma PowerBaseFit da 5 a 25 kg hanno diametro esterno di 450 mm.",
+      "columns": [
+        "Fattore",
+        "Allenamento",
+        "Gara"
+      ],
+      "rows": [
+        [
+          "Uso",
+          "Quotidiano in palestra",
+          "Centri agonistici o di fascia alta"
+        ],
+        [
+          "Centro",
+          "Spesso inserto compatto secondo il modello",
+          "Spesso mozzo lavorato più grande"
+        ],
+        [
+          "Verifica per modello",
+          "Tolleranza di peso, misure e marcature",
+          "Tolleranza di peso, misure e documenti"
+        ]
+      ],
+      "question": "Quali sono le specifiche dei dischi bumper da gara in gomma PowerBaseFit?",
+      "reply": "I dischi da 5, 10, 15, 20 e 25 kg hanno diametro esterno di 450 mm e tolleranza di peso entro 10 g. Tempi e costi dello stampo si confermano nel preventivo."
+    },
+    "sv": {
+      "answer": "Bumperskivor för träning passar många medlemmar i daglig gymdrift. Tävlingsmodeller passar köpare som vill ha kontrollerade mått, enhetligt utseende och detaljerade specifikationer. Jämför vikttolerans, diameter, nav och tjocklek per modell. PowerBaseFits tävlingsskivor i gummi på 5–25 kg har 450 mm ytterdiameter.",
+      "columns": [
+        "Faktor",
+        "Träning",
+        "Tävlingsmodell"
+      ],
+      "rows": [
+        [
+          "Användning",
+          "Daglig gymträning",
+          "Tävlings- eller premiumanläggningar"
+        ],
+        [
+          "Centrum",
+          "Ofta kompakt insats beroende på modell",
+          "Ofta större bearbetat nav"
+        ],
+        [
+          "Kontroll per modell",
+          "Vikttolerans, mått och märkning",
+          "Vikttolerans, mått och dokumentation"
+        ]
+      ],
+      "question": "Vilka specifikationer har PowerBaseFits tävlingsskivor i gummi?",
+      "reply": "Skivorna på 5, 10, 15, 20 och 25 kg har 450 mm ytterdiameter och högst 10 g viktavvikelse. Tid och kostnad för formen bekräftas i offerten."
+    },
+    "pl": {
+      "answer": "Talerze bumper do treningu służą na co dzień szerokiemu gronu klientów siłowni. Modele zawodnicze oferują kontrolowane wymiary, jednolity wygląd i szczegółowe specyfikacje. Porównaj tolerancję masy, średnicę, piastę i grubość danego modelu. Gumowe talerze zawodnicze PowerBaseFit od 5 do 25 kg mają średnicę zewnętrzną 450 mm.",
+      "columns": [
+        "Kryterium",
+        "Trening",
+        "Zawody"
+      ],
+      "rows": [
+        [
+          "Użycie",
+          "Codziennie w siłowni",
+          "Obiekty zawodnicze lub premium"
+        ],
+        [
+          "Środek",
+          "Często mała wkładka zależnie od modelu",
+          "Często większa obrabiana piasta"
+        ],
+        [
+          "Sprawdź dla modelu",
+          "Tolerancja masy, wymiary i oznaczenia",
+          "Tolerancja masy, wymiary i dokumentacja"
+        ]
+      ],
+      "question": "Jakie parametry mają gumowe talerze bumper PowerBaseFit do zawodów?",
+      "reply": "Wersje 5, 10, 15, 20 i 25 kg mają średnicę zewnętrzną 450 mm i tolerancję masy do 10 g. Termin i koszt wykonania formy potwierdzamy w ofercie."
+    },
+    "nl": {
+      "answer": "Trainingsbumpers zijn geschikt voor dagelijks gebruik door uiteenlopende sportschoolleden. Wedstrijdmodellen bieden gecontroleerde maten, een uniform uiterlijk en gedetailleerde specificaties. Vergelijk gewichtstolerantie, diameter, naaf en dikte per model. Rubberen wedstrijdbumpers van PowerBaseFit van 5 tot 25 kg hebben een buitendiameter van 450 mm.",
+      "columns": [
+        "Factor",
+        "Training",
+        "Wedstrijdmodel"
+      ],
+      "rows": [
+        [
+          "Gebruik",
+          "Dagelijkse sportschooltraining",
+          "Wedstrijd- of premiumlocaties"
+        ],
+        [
+          "Midden",
+          "Vaak compacte inzet per model",
+          "Vaak grotere bewerkte naaf"
+        ],
+        [
+          "Per model controleren",
+          "Gewichtstolerantie, maten en markeringen",
+          "Gewichtstolerantie, maten en documenten"
+        ]
+      ],
+      "question": "Welke specificaties hebben de rubberen wedstrijdbumpers van PowerBaseFit?",
+      "reply": "De schijven van 5, 10, 15, 20 en 25 kg hebben een buitendiameter van 450 mm en een gewichtstolerantie van maximaal 10 g. De offerte bevestigt de tijd en kosten voor de mal."
+    },
+    "id": {
+      "answer": "Bumper plate latihan cocok untuk penggunaan harian beragam anggota gym komersial. Model kompetisi menawarkan dimensi terkendali, tampilan seragam, dan spesifikasi terperinci. Bandingkan toleransi berat, diameter, hub, dan ketebalan tiap model. Bumper plate kompetisi karet PowerBaseFit 5–25 kg berdiameter luar 450 mm.",
+      "columns": [
+        "Faktor",
+        "Latihan",
+        "Kompetisi"
+      ],
+      "rows": [
+        [
+          "Penggunaan",
+          "Harian di gym",
+          "Fasilitas kompetisi atau premium"
+        ],
+        [
+          "Tengah",
+          "Sering berupa sisipan kecil tergantung model",
+          "Biasanya hub lebih besar hasil pemesinan"
+        ],
+        [
+          "Cek per model",
+          "Toleransi berat, ukuran, penandaan",
+          "Toleransi berat, ukuran, dokumen"
+        ]
+      ],
+      "question": "Apa spesifikasi bumper plate kompetisi karet PowerBaseFit?",
+      "reply": "Pilihan 5, 10, 15, 20 dan 25 kg semuanya berdiameter luar 450 mm dengan toleransi berat maksimal 10 g. Waktu dan biaya cetakan dikonfirmasi saat penawaran."
+    },
+    "vi": {
+      "answer": "Bánh tạ bumper tập luyện phù hợp với nhiều hội viên phòng gym thương mại hằng ngày. Loại thi đấu có kích thước được kiểm soát, hình thức đồng đều và thông số chi tiết. So sánh dung sai khối lượng, đường kính, moay-ơ và độ dày từng mẫu. Bánh tạ thi đấu cao su PowerBaseFit từ 5 đến 25 kg có đường kính ngoài 450 mm.",
+      "columns": [
+        "Tiêu chí",
+        "Tập luyện",
+        "Thi đấu"
+      ],
+      "rows": [
+        [
+          "Sử dụng",
+          "Hằng ngày tại phòng gym",
+          "Cơ sở thi đấu hoặc cao cấp"
+        ],
+        [
+          "Tâm",
+          "Thường là vòng lót nhỏ tùy mẫu",
+          "Thường là moay-ơ gia công lớn hơn"
+        ],
+        [
+          "Xác nhận theo mẫu",
+          "Dung sai khối lượng, kích thước, ký hiệu",
+          "Dung sai khối lượng, kích thước, tài liệu"
+        ]
+      ],
+      "question": "Bánh tạ bumper thi đấu cao su PowerBaseFit có thông số gì?",
+      "reply": "Các mức 5, 10, 15, 20 và 25 kg đều có đường kính ngoài 450 mm và dung sai khối lượng trong phạm vi 10 g. Thời gian và phí làm khuôn được xác nhận khi báo giá."
+    },
+    "ko": {
+      "answer": "훈련용 범퍼 플레이트는 다양한 회원이 매일 쓰는 상업용 헬스장에 적합합니다. 경기형은 치수 관리, 균일한 외관과 상세 사양을 원하는 구매자에게 적합합니다. 모델별 중량 허용오차, 지름, 허브와 두께를 비교하세요. PowerBaseFit 경기용 고무 범퍼 플레이트는 5~25 kg 모두 외경이 450 mm입니다.",
+      "columns": [
+        "구매 기준",
+        "훈련용",
+        "경기형"
+      ],
+      "rows": [
+        [
+          "용도",
+          "헬스장 일상 훈련",
+          "경기 중심 또는 고급 시설"
+        ],
+        [
+          "중앙부",
+          "모델에 따라 주로 소형 인서트",
+          "주로 더 큰 가공 허브"
+        ],
+        [
+          "모델별 확인",
+          "중량 허용오차, 치수, 표기",
+          "중량 허용오차, 치수, 서류"
+        ]
+      ],
+      "question": "PowerBaseFit 경기용 고무 범퍼 플레이트의 사양은 무엇인가요?",
+      "reply": "5, 10, 15, 20, 25 kg 제품 모두 외경은 450 mm이며 중량 허용오차는 10 g 이내입니다. 금형 제작 기간과 비용은 견적 시 확정합니다."
+    }
+  },
+  "factory-guide": {
+    "es": {
+      "answer": "Para evaluar una fábrica OEM de pesos libres, confirme qué fabrica, revise el proceso y apruebe una muestra. Antes de comprar, documente especificaciones, logotipo, controles, embalaje e inspección. Compare proveedores con las mismas especificaciones y distinga fabricación propia y suministro externo.",
+      "columns": [
+        "Área",
+        "Pregunta",
+        "Prueba"
+      ],
+      "rows": [
+        [
+          "Fabricación",
+          "¿Qué se fabrica aquí?",
+          "Visita o datos de producción del producto ofertado"
+        ],
+        [
+          "Personalización",
+          "¿Cómo se aprueban logos, colores y embalaje?",
+          "Diseño y muestra aprobados"
+        ],
+        [
+          "Calidad",
+          "¿Qué controles preceden al envío?",
+          "Criterios y registros escritos"
+        ],
+        [
+          "Comunicación",
+          "¿Quién aprueba cambios?",
+          "Confirmación escrita de cada revisión"
+        ]
+      ],
+      "question": "¿Puedo visitar la fábrica PowerBaseFit antes de comprar?",
+      "reply": "Sí. PowerBaseFit admite visitas y auditorías en Dezhou, Shandong, China, y permite concertar la inspección de la mercancía allí."
+    },
+    "pt-BR": {
+      "answer": "Para avaliar uma fábrica OEM de pesos livres, confirme o que fabrica, analise o processo e aprove uma amostra. Antes do pedido, registre especificações, logotipo, controles, embalagem e inspeção. Compare fornecedores pela mesma especificação e diferencie produção própria e fornecimento externo.",
+      "columns": [
+        "Área",
+        "Pergunta",
+        "Evidência"
+      ],
+      "rows": [
+        [
+          "Produção",
+          "O que é feito internamente?",
+          "Visita ou dados de produção do item cotado"
+        ],
+        [
+          "Personalização",
+          "Como aprovar logos, cores e embalagem?",
+          "Arte e amostra aprovadas"
+        ],
+        [
+          "Qualidade",
+          "Quais controles antes do envio?",
+          "Critérios e registros escritos"
+        ],
+        [
+          "Comunicação",
+          "Quem aprova mudanças?",
+          "Confirmação escrita de cada revisão"
+        ]
+      ],
+      "question": "Posso visitar a fábrica PowerBaseFit antes do pedido?",
+      "reply": "Sim. A PowerBaseFit recebe visitas e auditorias em Dezhou, Shandong, China, e permite agendar a inspeção dos produtos no local."
+    },
+    "de": {
+      "answer": "Prüfen Sie bei einer OEM-Fabrik für freie Gewichte die Produkte und Fertigung und geben Sie ein Muster frei. Halten Sie Spezifikation, Logo, Qualitätskontrollen, Verpackung und Inspektion vor Bestellung schriftlich fest. Vergleichen Sie Anbieter nach gleicher Spezifikation und klären Sie Eigenfertigung und Zukauf.",
+      "columns": [
+        "Bereich",
+        "Frage",
+        "Nachweis"
+      ],
+      "rows": [
+        [
+          "Fertigung",
+          "Was entsteht im Werk?",
+          "Besuch oder Fertigungsdaten zum angebotenen Produkt"
+        ],
+        [
+          "Anpassung",
+          "Wie werden Logos, Farben und Verpackung freigegeben?",
+          "Freigegebene Grafik und Muster"
+        ],
+        [
+          "Qualität",
+          "Welche Prüfungen vor Versand?",
+          "Schriftliche Kriterien und Protokolle"
+        ],
+        [
+          "Kommunikation",
+          "Wer genehmigt Änderungen?",
+          "Schriftliche Bestätigung jeder Auftragsänderung"
+        ]
+      ],
+      "question": "Kann ich PowerBaseFit vor der Bestellung besuchen?",
+      "reply": "Ja. PowerBaseFit begrüßt Besuche und Audits im Werk in Dezhou, Shandong, China. Käufer können dort auch eine Warenprüfung vereinbaren."
+    },
+    "fr": {
+      "answer": "Pour évaluer une usine OEM de poids libres, vérifiez ses produits et procédés et validez un échantillon. Avant commande, consignez spécifications, logo, contrôles, emballage et inspection. Comparez les fournisseurs à spécifications identiques et distinguez fabrication interne et achats externes.",
+      "columns": [
+        "Domaine",
+        "Question",
+        "Justificatif"
+      ],
+      "rows": [
+        [
+          "Fabrication",
+          "Que produit le site ?",
+          "Visite ou données de fabrication du produit proposé"
+        ],
+        [
+          "Personnalisation",
+          "Comment valider logos, couleurs et emballage ?",
+          "Visuel et échantillon validés"
+        ],
+        [
+          "Qualité",
+          "Quels contrôles avant expédition ?",
+          "Critères et relevés écrits"
+        ],
+        [
+          "Communication",
+          "Qui valide les changements ?",
+          "Confirmation écrite de chaque révision"
+        ]
+      ],
+      "question": "Peut-on visiter l’usine PowerBaseFit avant commande ?",
+      "reply": "Oui. PowerBaseFit accueille visites et audits à Dezhou, dans le Shandong, en Chine. Les acheteurs peuvent aussi organiser une inspection sur place de leurs marchandises."
+    },
+    "it": {
+      "answer": "Per valutare una fabbrica OEM di pesi liberi, verificate prodotti e processi e approvate un campione. Prima dell’ordine documentate specifiche, logo, controlli, imballaggio e ispezione. Confrontate fornitori a parità di specifiche distinguendo produzione interna e forniture esterne.",
+      "columns": [
+        "Area",
+        "Domanda",
+        "Prova"
+      ],
+      "rows": [
+        [
+          "Produzione",
+          "Cosa si produce in sede?",
+          "Visita o dati produttivi dell’articolo offerto"
+        ],
+        [
+          "Personalizzazione",
+          "Come approvare logo, colori e imballaggio?",
+          "Grafica e campione approvati"
+        ],
+        [
+          "Qualità",
+          "Quali verifiche prima della spedizione?",
+          "Criteri e registri scritti"
+        ],
+        [
+          "Comunicazione",
+          "Chi autorizza modifiche?",
+          "Conferma scritta di ogni revisione"
+        ]
+      ],
+      "question": "Si può visitare la fabbrica PowerBaseFit prima dell’ordine?",
+      "reply": "Sì. PowerBaseFit accoglie visite e audit a Dezhou, Shandong, Cina. Si può anche concordare l’ispezione della merce sul posto."
+    },
+    "sv": {
+      "answer": "Granska OEM-fabrikens egna fria vikter och tillverkningsprocess och godkänn ett prov. Dokumentera specifikation, logotyp, kvalitetskontroller, förpackning och inspektionskrav före beställning. Jämför leverantörer utifrån samma specifikation och fråga vad som tillverkas internt respektive köps in.",
+      "columns": [
+        "Område",
+        "Fråga",
+        "Underlag"
+      ],
+      "rows": [
+        [
+          "Tillverkning",
+          "Vad görs internt?",
+          "Besök eller produktionsdata för offererad vara"
+        ],
+        [
+          "Anpassning",
+          "Hur godkänns logotyper, färger och emballage?",
+          "Godkänt original och prov"
+        ],
+        [
+          "Kvalitet",
+          "Vilka kontroller före leverans?",
+          "Skriftliga kriterier och protokoll"
+        ],
+        [
+          "Kommunikation",
+          "Vem godkänner ändringar?",
+          "Skriftlig bekräftelse per orderändring"
+        ]
+      ],
+      "question": "Kan jag besöka PowerBaseFits fabrik före beställning?",
+      "reply": "Ja. PowerBaseFit välkomnar besök och revisioner i Dezhou, Shandong, Kina. Köpare kan också boka varuinspektion på plats."
+    },
+    "pl": {
+      "answer": "Oceń fabrykę OEM wolnych ciężarów, sprawdzając produkty i proces oraz zatwierdzając próbkę. Przed zamówieniem zapisz specyfikację, logo, kontrole jakości, pakowanie i wymagania inspekcji. Porównuj dostawców według jednej specyfikacji i ustal, co produkują sami, a co kupują.",
+      "columns": [
+        "Obszar",
+        "Pytanie",
+        "Dowód"
+      ],
+      "rows": [
+        [
+          "Produkcja",
+          "Co powstaje na miejscu?",
+          "Wizyta lub dane produkcyjne oferowanego wyrobu"
+        ],
+        [
+          "Personalizacja",
+          "Jak zatwierdza się logo, kolory i opakowanie?",
+          "Zatwierdzony projekt i próbka"
+        ],
+        [
+          "Jakość",
+          "Jakie kontrole przed wysyłką?",
+          "Pisemne kryteria i protokoły"
+        ],
+        [
+          "Komunikacja",
+          "Kto akceptuje zmiany?",
+          "Pisemne potwierdzenie każdej zmiany zamówienia"
+        ]
+      ],
+      "question": "Czy można odwiedzić fabrykę PowerBaseFit przed zamówieniem?",
+      "reply": "Tak. PowerBaseFit zaprasza na wizyty i audyty w Dezhou w prowincji Shandong w Chinach. Można też umówić kontrolę towaru na miejscu."
+    },
+    "nl": {
+      "answer": "Beoordeel een OEM-fabriek voor vrije gewichten door producten en productieproces te controleren en een monster goed te keuren. Leg specificatie, logo, kwaliteitscontroles, verpakking en inspectie vooraf schriftelijk vast. Vergelijk leveranciers op dezelfde specificatie en vraag wat ze zelf maken en inkopen.",
+      "columns": [
+        "Onderdeel",
+        "Vraag",
+        "Bewijs"
+      ],
+      "rows": [
+        [
+          "Productie",
+          "Wat maakt men zelf?",
+          "Bezoek of productiegegevens van aangeboden product"
+        ],
+        [
+          "Maatwerk",
+          "Hoe worden logo’s, kleuren en verpakking goedgekeurd?",
+          "Goedgekeurd ontwerp en monster"
+        ],
+        [
+          "Kwaliteit",
+          "Welke controles vóór verzending?",
+          "Schriftelijke criteria en verslagen"
+        ],
+        [
+          "Communicatie",
+          "Wie keurt wijzigingen goed?",
+          "Schriftelijke bevestiging per orderwijziging"
+        ]
+      ],
+      "question": "Kan ik de fabriek van PowerBaseFit vóór bestelling bezoeken?",
+      "reply": "Ja. PowerBaseFit verwelkomt bezoeken en audits in Dezhou, Shandong, China. Kopers kunnen ook een goedereninspectie ter plaatse afspreken."
+    },
+    "id": {
+      "answer": "Evaluasi pabrik OEM beban bebas dengan memeriksa produk dan prosesnya serta menyetujui sampel. Sebelum memesan, tuliskan spesifikasi, logo, kontrol mutu, kemasan, dan persyaratan inspeksi. Bandingkan pemasok dengan spesifikasi sama dan tanyakan mana yang dibuat sendiri atau dibeli.",
+      "columns": [
+        "Bidang",
+        "Pertanyaan",
+        "Bukti"
+      ],
+      "rows": [
+        [
+          "Produksi",
+          "Apa yang dibuat sendiri?",
+          "Kunjungan atau data produksi barang yang ditawarkan"
+        ],
+        [
+          "Kustomisasi",
+          "Bagaimana persetujuan logo, warna, kemasan?",
+          "Desain dan sampel disetujui"
+        ],
+        [
+          "Mutu",
+          "Apa pemeriksaan sebelum pengiriman?",
+          "Kriteria dan catatan tertulis"
+        ],
+        [
+          "Komunikasi",
+          "Siapa menyetujui perubahan?",
+          "Konfirmasi tertulis tiap revisi pesanan"
+        ]
+      ],
+      "question": "Bisakah pembeli mengunjungi pabrik PowerBaseFit sebelum memesan?",
+      "reply": "Ya. PowerBaseFit menerima kunjungan dan audit di Dezhou, Shandong, Tiongkok. Pembeli juga bisa menjadwalkan inspeksi barang di lokasi."
+    },
+    "vi": {
+      "answer": "Đánh giá nhà máy OEM tạ rời bằng cách xác nhận sản phẩm, xem quy trình và duyệt mẫu. Trước khi đặt hàng, ghi rõ thông số, logo, kiểm soát chất lượng, đóng gói và yêu cầu kiểm tra. So sánh cùng thông số và hỏi rõ hàng tự sản xuất hay mua ngoài.",
+      "columns": [
+        "Hạng mục",
+        "Câu hỏi",
+        "Bằng chứng"
+      ],
+      "rows": [
+        [
+          "Sản xuất",
+          "Tự làm sản phẩm nào?",
+          "Thăm xưởng hoặc dữ liệu sản xuất hàng báo giá"
+        ],
+        [
+          "Tùy chỉnh",
+          "Duyệt logo, màu và bao bì thế nào?",
+          "Thiết kế và mẫu đã duyệt"
+        ],
+        [
+          "Chất lượng",
+          "Kiểm tra gì trước khi giao?",
+          "Tiêu chí và hồ sơ bằng văn bản"
+        ],
+        [
+          "Liên lạc",
+          "Ai duyệt thay đổi?",
+          "Xác nhận bằng văn bản từng lần sửa đơn"
+        ]
+      ],
+      "question": "Có thể thăm nhà máy PowerBaseFit trước khi đặt hàng không?",
+      "reply": "Có. PowerBaseFit đón khách tham quan và đánh giá nhà máy tại Đức Châu, Sơn Đông, Trung Quốc. Người mua cũng có thể hẹn kiểm hàng tại chỗ."
+    },
+    "ko": {
+      "answer": "프리웨이트 OEM 공장의 생산 품목과 공정을 확인하고 샘플을 승인하세요. 발주 전에 사양, 로고, 품질 점검, 포장과 검사 요건을 문서화하세요. 같은 사양으로 공급업체를 비교하고 자체 생산품과 외부 조달품을 구분하세요.",
+      "columns": [
+        "분야",
+        "질문",
+        "확인 자료"
+      ],
+      "rows": [
+        [
+          "생산",
+          "자체 생산 품목은?",
+          "공장 방문 또는 견적 품목 생산 자료"
+        ],
+        [
+          "맞춤 제작",
+          "로고, 색상, 포장 승인 방법은?",
+          "승인 시안과 샘플"
+        ],
+        [
+          "품질",
+          "출하 전 점검 항목은?",
+          "서면 검사 기준과 기록"
+        ],
+        [
+          "소통",
+          "변경 승인자는?",
+          "주문 변경별 서면 확인"
+        ]
+      ],
+      "question": "발주 전에 PowerBaseFit 공장을 방문할 수 있나요?",
+      "reply": "네. 중국 산둥성 더저우의 PowerBaseFit 공장은 방문과 감사를 환영하며 구매자는 현장 제품 검사도 예약할 수 있습니다."
+    }
+  },
+  "pre-shipment-inspection-free-weights": {
+    "es": {
+      "answer": "Compare las mancuernas y discos terminados con el pedido aprobado antes del envío. Revise identidad, cantidades, peso, dimensiones pertinentes, acabado, mangos o insertos, logos y marcas. Compruebe cajas, etiquetas, palés y marcas de envío y resuelva toda desviación antes de autorizar la salida.",
+      "columns": [
+        "Control",
+        "Mancuernas",
+        "Discos"
+      ],
+      "rows": [
+        [
+          "Peso e identidad",
+          "Peso nominal, cantidad y marcas",
+          "Peso nominal, cantidad y marcas"
+        ],
+        [
+          "Construcción",
+          "Unión del mango y revestimiento",
+          "Orificio, inserto y revestimiento"
+        ],
+        [
+          "Embalaje",
+          "Separación, etiquetas y marcas de envío",
+          "Protección de bordes e insertos, etiquetas y marcas de envío"
+        ]
+      ],
+      "question": "¿Puedo inspeccionar los productos PowerBaseFit en fábrica antes del envío?",
+      "reply": "Sí. PowerBaseFit permite inspecciones in situ. Acuerde los criterios antes de producir para verificar la mercancía frente a la especificación y la muestra aprobadas."
+    },
+    "pt-BR": {
+      "answer": "Antes do envio compare halteres e anilhas acabados com o pedido aprovado. Confira identidade, quantidades, peso, dimensões pertinentes, acabamento, pegadas ou insertos, logos e marcações. Verifique caixas, etiquetas, paletes e marcas de embarque e resolva não conformidades antes da liberação.",
+      "columns": [
+        "Controle",
+        "Halteres",
+        "Anilhas"
+      ],
+      "rows": [
+        [
+          "Peso e identidade",
+          "Peso nominal, quantidade e marcas",
+          "Peso nominal, quantidade e marcas"
+        ],
+        [
+          "Construção",
+          "Fixação da pegada e revestimento",
+          "Furo, inserto e revestimento"
+        ],
+        [
+          "Embalagem",
+          "Separação, etiquetas e marcas de embarque",
+          "Proteção de bordas e insertos, etiquetas e marcas de embarque"
+        ]
+      ],
+      "question": "Posso inspecionar os produtos PowerBaseFit na fábrica antes do envio?",
+      "reply": "Sim. A PowerBaseFit aceita inspeções no local. Combine os critérios antes da produção para conferir os produtos com a especificação e a amostra aprovadas."
+    },
+    "de": {
+      "answer": "Vergleichen Sie fertige Hanteln und Scheiben vor Versand mit dem freigegebenen Auftrag. Prüfen Sie Identität, Menge, Gewicht, relevante Maße, Oberfläche, Griffe oder Einsätze, Logos und Kennzeichnungen. Kontrollieren Sie Kartons, Etiketten, Paletten und Versandzeichen und klären Sie Abweichungen vor Freigabe.",
+      "columns": [
+        "Prüfung",
+        "Kurzhanteln",
+        "Scheiben"
+      ],
+      "rows": [
+        [
+          "Gewicht und Identität",
+          "Nenngewicht, Menge und Markierungen",
+          "Nenngewicht, Menge und Markierungen"
+        ],
+        [
+          "Bauweise",
+          "Griffverbindung und Beschichtung",
+          "Bohrung, Einsatz und Beschichtung"
+        ],
+        [
+          "Verpackung",
+          "Trennung, Kartonetiketten und Versandzeichen",
+          "Kanten- und Einsatzschutz, Kartonetiketten und Versandzeichen"
+        ]
+      ],
+      "question": "Kann ich die Ware vor Versand bei PowerBaseFit im Werk prüfen?",
+      "reply": "Ja. PowerBaseFit ermöglicht Vor-Ort-Prüfungen. Vereinbaren Sie vor Produktionsbeginn Kriterien für den Abgleich mit freigegebener Spezifikation und Muster."
+    },
+    "fr": {
+      "answer": "Avant expédition, comparez haltères et disques finis à la commande approuvée. Vérifiez identité, quantités, poids, dimensions utiles, finition, poignées ou inserts, logos et marquages. Contrôlez cartons, étiquettes, palettes et marques d’expédition et traitez les écarts avant libération.",
+      "columns": [
+        "Contrôle",
+        "Haltères",
+        "Disques"
+      ],
+      "rows": [
+        [
+          "Poids et identité",
+          "Poids nominal, quantité et marques",
+          "Poids nominal, quantité et marques"
+        ],
+        [
+          "Construction",
+          "Fixation de poignée et revêtement",
+          "Alésage, insert et revêtement"
+        ],
+        [
+          "Emballage",
+          "Séparation, étiquettes et marques d’expédition",
+          "Protection des bords et inserts, étiquettes et marques d’expédition"
+        ]
+      ],
+      "question": "Peut-on inspecter la marchandise PowerBaseFit en usine avant expédition ?",
+      "reply": "Oui. PowerBaseFit accepte les inspections sur site. Convenez des critères avant production pour comparer les produits aux spécifications et à l’échantillon approuvés."
+    },
+    "it": {
+      "answer": "Prima della spedizione confrontate manubri e dischi finiti con l’ordine approvato. Verificate identità, quantità, peso, dimensioni pertinenti, finitura, impugnature o inserti, logo e marcature. Controllate cartoni, etichette, pallet e contrassegni di spedizione e risolvete le non conformità prima del rilascio.",
+      "columns": [
+        "Verifica",
+        "Manubri",
+        "Dischi"
+      ],
+      "rows": [
+        [
+          "Peso e identità",
+          "Peso nominale, quantità e marcature",
+          "Peso nominale, quantità e marcature"
+        ],
+        [
+          "Costruzione",
+          "Fissaggio impugnatura e rivestimento",
+          "Foro, inserto e rivestimento"
+        ],
+        [
+          "Imballo",
+          "Separazione, etichette e contrassegni di spedizione",
+          "Protezione bordi e inserti, etichette e contrassegni di spedizione"
+        ]
+      ],
+      "question": "Posso ispezionare i prodotti PowerBaseFit in fabbrica prima della spedizione?",
+      "reply": "Sì. PowerBaseFit consente verifiche in sede. Concordate i criteri prima della produzione per confrontare la merce con specifiche e campione approvati."
+    },
+    "sv": {
+      "answer": "Jämför färdiga hantlar och viktskivor med godkänd order före leverans. Kontrollera identitet, antal, vikt, relevanta mått, finish, grepp eller insatser, logotyper och märkning. Granska kartonger, etiketter, pallar och fraktmärkning och åtgärda avvikelser före frisläppning.",
+      "columns": [
+        "Kontroll",
+        "Hantlar",
+        "Viktskivor"
+      ],
+      "rows": [
+        [
+          "Vikt och identitet",
+          "Nominell vikt, antal och märkning",
+          "Nominell vikt, antal och märkning"
+        ],
+        [
+          "Konstruktion",
+          "Greppfäste och beläggning",
+          "Centrumhål, insats och beläggning"
+        ],
+        [
+          "Emballage",
+          "Separering, kartongetiketter och fraktmärkning",
+          "Kant- och insatsskydd, kartongetiketter och fraktmärkning"
+        ]
+      ],
+      "question": "Kan köparen inspektera varorna hos PowerBaseFit före leverans?",
+      "reply": "Ja. PowerBaseFit tillåter inspektion på plats. Avtala kriterierna före produktion för kontroll mot godkänd specifikation och prov."
+    },
+    "pl": {
+      "answer": "Przed wysyłką porównaj gotowe hantle i talerze z zatwierdzonym zamówieniem. Sprawdź tożsamość, ilość, masę, istotne wymiary, wykończenie, uchwyty lub wkładki, logo i oznaczenia. Skontroluj kartony, etykiety, palety i znaki transportowe. Usuń niezgodności przed zwolnieniem wysyłki.",
+      "columns": [
+        "Kontrola",
+        "Hantle",
+        "Talerze"
+      ],
+      "rows": [
+        [
+          "Masa i identyfikacja",
+          "Masa nominalna, ilość i oznaczenia",
+          "Masa nominalna, ilość i oznaczenia"
+        ],
+        [
+          "Budowa",
+          "Mocowanie uchwytu i powłoka",
+          "Otwór, wkładka i powłoka"
+        ],
+        [
+          "Pakowanie",
+          "Separacja, etykiety i znaki transportowe",
+          "Ochrona krawędzi i wkładek, etykiety i znaki transportowe"
+        ]
+      ],
+      "question": "Czy mogę sprawdzić towar w fabryce PowerBaseFit przed wysyłką?",
+      "reply": "Tak. PowerBaseFit umożliwia inspekcję na miejscu. Uzgodnij kryteria przed produkcją, aby porównać towar z zatwierdzoną specyfikacją i próbką."
+    },
+    "nl": {
+      "answer": "Vergelijk afgewerkte dumbbells en schijven vóór verzending met de goedgekeurde order. Controleer identiteit, aantallen, gewicht, relevante maten, afwerking, grepen of inzetstukken, logo’s en markeringen. Controleer dozen, etiketten, pallets en verzendmerken en verhelp afwijkingen vóór vrijgave.",
+      "columns": [
+        "Controle",
+        "Dumbbells",
+        "Schijven"
+      ],
+      "rows": [
+        [
+          "Gewicht en identiteit",
+          "Nominaal gewicht, aantal en markeringen",
+          "Nominaal gewicht, aantal en markeringen"
+        ],
+        [
+          "Constructie",
+          "Greepverbinding en coating",
+          "Middengat, inzetstuk en coating"
+        ],
+        [
+          "Verpakking",
+          "Scheiding, doosetiketten en verzendmerken",
+          "Rand- en inzetbescherming, doosetiketten en verzendmerken"
+        ]
+      ],
+      "question": "Kan ik de goederen vóór verzending bij PowerBaseFit inspecteren?",
+      "reply": "Ja. PowerBaseFit ondersteunt inspectie ter plaatse. Spreek vóór productie criteria af om de goederen aan de goedgekeurde specificatie en het monster te toetsen."
+    },
+    "id": {
+      "answer": "Sebelum pengiriman, bandingkan dumbbell dan pelat jadi dengan pesanan yang disetujui. Periksa identitas, jumlah, berat, dimensi terkait, permukaan, gagang atau sisipan, logo, dan tanda. Periksa karton, label, palet, dan tanda pengiriman lalu tuntaskan ketidaksesuaian sebelum pelepasan.",
+      "columns": [
+        "Pemeriksaan",
+        "Dumbbell",
+        "Pelat beban"
+      ],
+      "rows": [
+        [
+          "Berat dan identitas",
+          "Berat nominal, jumlah, tanda",
+          "Berat nominal, jumlah, tanda"
+        ],
+        [
+          "Konstruksi",
+          "Sambungan gagang dan lapisan",
+          "Lubang tengah, sisipan, lapisan"
+        ],
+        [
+          "Kemasan",
+          "Pemisahan, label karton, tanda kirim",
+          "Pelindung tepi dan sisipan, label karton, tanda kirim"
+        ]
+      ],
+      "question": "Bisakah pembeli memeriksa barang di pabrik PowerBaseFit sebelum dikirim?",
+      "reply": "Ya. PowerBaseFit mendukung inspeksi di lokasi. Sepakati kriteria sebelum produksi agar barang dapat dibandingkan dengan spesifikasi dan sampel yang disetujui."
+    },
+    "vi": {
+      "answer": "Trước khi giao, đối chiếu tạ tay và bánh tạ thành phẩm với đơn đã duyệt. Kiểm tra chủng loại, số lượng, khối lượng, kích thước liên quan, bề mặt, tay cầm hoặc vòng lót, logo và ký hiệu. Kiểm tra thùng, nhãn, pallet và ký mã hiệu rồi xử lý sai lệch trước khi cho xuất hàng.",
+      "columns": [
+        "Kiểm tra",
+        "Tạ tay",
+        "Bánh tạ"
+      ],
+      "rows": [
+        [
+          "Khối lượng và nhận dạng",
+          "Khối lượng danh định, số lượng, ký hiệu",
+          "Khối lượng danh định, số lượng, ký hiệu"
+        ],
+        [
+          "Kết cấu",
+          "Mối nối tay cầm và lớp phủ",
+          "Lỗ tâm, vòng lót, lớp phủ"
+        ],
+        [
+          "Đóng gói",
+          "Ngăn cách, nhãn thùng, ký mã hiệu",
+          "Bảo vệ mép và vòng lót, nhãn thùng, ký mã hiệu"
+        ]
+      ],
+      "question": "Có thể kiểm hàng tại nhà máy PowerBaseFit trước khi giao không?",
+      "reply": "Có. PowerBaseFit hỗ trợ kiểm tra tại chỗ. Thống nhất tiêu chí trước sản xuất để đối chiếu hàng với thông số và mẫu đã duyệt."
+    },
+    "ko": {
+      "answer": "출하 전에 완성된 덤벨과 원판을 승인 주문서와 대조하세요. 품목, 수량, 중량, 관련 치수, 마감, 손잡이 또는 인서트, 로고와 표시를 확인하세요. 상자, 라벨, 팔레트와 화인을 검사하고 부적합 사항을 해결한 뒤 출하를 승인하세요.",
+      "columns": [
+        "검사",
+        "덤벨",
+        "원판"
+      ],
+      "rows": [
+        [
+          "중량과 식별",
+          "공칭 중량, 수량, 표시",
+          "공칭 중량, 수량, 표시"
+        ],
+        [
+          "구조",
+          "손잡이 연결부와 코팅 마감",
+          "중앙 구멍, 인서트, 코팅 마감"
+        ],
+        [
+          "포장",
+          "제품 분리, 상자 라벨, 화인",
+          "가장자리와 인서트 보호, 상자 라벨, 화인"
+        ]
+      ],
+      "question": "구매자가 출하 전에 PowerBaseFit 공장에서 검사할 수 있나요?",
+      "reply": "네. PowerBaseFit는 현장 검사를 지원합니다. 승인된 사양 및 샘플과 대조할 수 있도록 생산 전에 검사 기준을 협의하세요."
+    }
+  },
+  "wholesale-free-weight-incoterms-import-guide": {
+    "es": {
+      "answer": "Elija según cuánto transporte quiera organizar. Con EXW el comprador asume la mayor carga. Con FOB o CIF sigue despachando la importación. Con DDP el vendedor gestiona el despacho y los aranceles. Indique siempre regla, lugar designado e Incoterms 2020.",
+      "columns": [
+        "Regla",
+        "Transporte principal",
+        "Importación y aranceles",
+        "Modo"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Comprador",
+          "Comprador",
+          "Cualquiera"
+        ],
+        [
+          "FOB",
+          "Comprador",
+          "Comprador",
+          "Marítimo o fluvial"
+        ],
+        [
+          "CIF",
+          "Vendedor con seguro mínimo",
+          "Comprador",
+          "Marítimo o fluvial"
+        ],
+        [
+          "DDP",
+          "Vendedor",
+          "Vendedor",
+          "Cualquiera"
+        ]
+      ],
+      "question": "¿Puedo usar mi transitario para un pedido PowerBaseFit?",
+      "reply": "Sí. Puede designarlo. PowerBaseFit suele cotizar FOB o EXW, también admite DAP y DDP y embarca habitualmente por Qingdao y Tianjin."
+    },
+    "pt-BR": {
+      "answer": "Escolha conforme a parte do transporte que deseja organizar. Em EXW o comprador assume mais tarefas. Em FOB ou CIF ainda cuida do desembaraço de importação. Em DDP o vendedor assume desembaraço e tributos. Indique regra, local designado e Incoterms 2020.",
+      "columns": [
+        "Regra",
+        "Transporte principal",
+        "Importação e tributos",
+        "Modal"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Comprador",
+          "Comprador",
+          "Qualquer"
+        ],
+        [
+          "FOB",
+          "Comprador",
+          "Comprador",
+          "Marítimo ou fluvial"
+        ],
+        [
+          "CIF",
+          "Vendedor com seguro mínimo",
+          "Comprador",
+          "Marítimo ou fluvial"
+        ],
+        [
+          "DDP",
+          "Vendedor",
+          "Vendedor",
+          "Qualquer"
+        ]
+      ],
+      "question": "Posso usar meu agente de cargas no pedido PowerBaseFit?",
+      "reply": "Sim. Você pode indicá-lo. A PowerBaseFit costuma cotar FOB ou EXW, também trabalha com DAP e DDP e geralmente embarca por Qingdao e Tianjin."
+    },
+    "de": {
+      "answer": "Wählen Sie die Klausel danach, wie viel Transport Sie selbst organisieren möchten. Bei EXW übernimmt der Käufer am meisten, bei FOB oder CIF weiterhin die Einfuhrabfertigung. Bei DDP übernimmt der Verkäufer Einfuhrabfertigung und Zölle. Nennen Sie Klausel, benannten Ort und Incoterms 2020.",
+      "columns": [
+        "Klausel",
+        "Haupttransport",
+        "Einfuhr und Zoll",
+        "Verkehrsträger"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Käufer",
+          "Käufer",
+          "Alle"
+        ],
+        [
+          "FOB",
+          "Käufer",
+          "Käufer",
+          "See- oder Binnenschifffahrt"
+        ],
+        [
+          "CIF",
+          "Verkäufer mit Mindestversicherung",
+          "Käufer",
+          "See- oder Binnenschifffahrt"
+        ],
+        [
+          "DDP",
+          "Verkäufer",
+          "Verkäufer",
+          "Alle"
+        ]
+      ],
+      "question": "Kann ich für PowerBaseFit meinen eigenen Spediteur einsetzen?",
+      "reply": "Ja, Käufer können ihn benennen. PowerBaseFit bietet meist FOB oder EXW an, unterstützt auch DAP und DDP und verschifft üblicherweise über Qingdao und Tianjin."
+    },
+    "fr": {
+      "answer": "Choisissez selon la part du transport que vous souhaitez organiser. En EXW, l’acheteur assume le plus de tâches. En FOB ou CIF, il dédouane toujours à l’importation. En DDP, le vendeur assure le dédouanement et les droits. Précisez règle, lieu nommé et Incoterms 2020.",
+      "columns": [
+        "Règle",
+        "Transport principal",
+        "Dédouanement et droits",
+        "Mode"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Acheteur",
+          "Acheteur",
+          "Tous"
+        ],
+        [
+          "FOB",
+          "Acheteur",
+          "Acheteur",
+          "Maritime ou fluvial"
+        ],
+        [
+          "CIF",
+          "Vendeur avec assurance minimale",
+          "Acheteur",
+          "Maritime ou fluvial"
+        ],
+        [
+          "DDP",
+          "Vendeur",
+          "Vendeur",
+          "Tous"
+        ]
+      ],
+      "question": "Puis-je choisir mon transitaire pour une commande PowerBaseFit ?",
+      "reply": "Oui. Vous pouvez le désigner. PowerBaseFit propose généralement FOB ou EXW, accepte aussi DAP et DDP et expédie habituellement via Qingdao et Tianjin."
+    },
+    "it": {
+      "answer": "Scegliete in base a quanto trasporto volete organizzare. Con EXW l’acquirente ha più compiti e con FOB o CIF cura ancora lo sdoganamento all’importazione. Con DDP il venditore gestisce sdoganamento e dazi. Indicate regola, luogo convenuto e Incoterms 2020.",
+      "columns": [
+        "Regola",
+        "Trasporto principale",
+        "Importazione e dazi",
+        "Modalità"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Acquirente",
+          "Acquirente",
+          "Qualsiasi"
+        ],
+        [
+          "FOB",
+          "Acquirente",
+          "Acquirente",
+          "Marittima o fluviale"
+        ],
+        [
+          "CIF",
+          "Venditore con assicurazione minima",
+          "Acquirente",
+          "Marittima o fluviale"
+        ],
+        [
+          "DDP",
+          "Venditore",
+          "Venditore",
+          "Qualsiasi"
+        ]
+      ],
+      "question": "Posso scegliere il mio spedizioniere per un ordine PowerBaseFit?",
+      "reply": "Sì. Potete nominarlo. PowerBaseFit quota solitamente FOB o EXW, accetta anche DAP e DDP e spedisce di norma via Qingdao e Tianjin."
+    },
+    "sv": {
+      "answer": "Välj villkor efter hur mycket av transporten ni vill ordna. Vid EXW gör köparen mest. Vid FOB eller CIF sköter köparen fortfarande importklareringen. Vid DDP sköter säljaren importklarering och tull. Ange alltid regel, namngiven plats och Incoterms 2020.",
+      "columns": [
+        "Villkor",
+        "Huvudtransport",
+        "Importklarering och tull",
+        "Transportsätt"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Köpare",
+          "Köpare",
+          "Alla"
+        ],
+        [
+          "FOB",
+          "Köpare",
+          "Köpare",
+          "Sjö eller inre vattenväg"
+        ],
+        [
+          "CIF",
+          "Säljare med minimiförsäkring",
+          "Köpare",
+          "Sjö eller inre vattenväg"
+        ],
+        [
+          "DDP",
+          "Säljare",
+          "Säljare",
+          "Alla"
+        ]
+      ],
+      "question": "Kan jag anlita egen speditör för en PowerBaseFit-order?",
+      "reply": "Ja. Köparen kan utse speditör. PowerBaseFit offererar vanligtvis FOB eller EXW, kan även hantera DAP och DDP och skeppar oftast via Qingdao och Tianjin."
+    },
+    "pl": {
+      "answer": "Wybierz regułę według zakresu transportu, jaki chcesz organizować. Przy EXW kupujący ma najwięcej obowiązków. Przy FOB lub CIF nadal odpowiada za odprawę importową. Przy DDP sprzedający odpowiada za odprawę i cło. Podaj regułę, wskazane miejsce i Incoterms 2020.",
+      "columns": [
+        "Reguła",
+        "Przewóz główny",
+        "Odprawa importowa i cło",
+        "Transport"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Kupujący",
+          "Kupujący",
+          "Dowolny"
+        ],
+        [
+          "FOB",
+          "Kupujący",
+          "Kupujący",
+          "Morski lub wodny śródlądowy"
+        ],
+        [
+          "CIF",
+          "Sprzedający z minimalnym ubezpieczeniem",
+          "Kupujący",
+          "Morski lub wodny śródlądowy"
+        ],
+        [
+          "DDP",
+          "Sprzedający",
+          "Sprzedający",
+          "Dowolny"
+        ]
+      ],
+      "question": "Czy mogę wybrać własnego spedytora do zamówienia PowerBaseFit?",
+      "reply": "Tak. Kupujący może go wskazać. PowerBaseFit zwykle oferuje FOB lub EXW, obsługuje też DAP i DDP i wysyła zazwyczaj przez Qingdao i Tianjin."
+    },
+    "nl": {
+      "answer": "Kies volgens het deel van het vervoer dat u zelf wilt regelen. Bij EXW doet de koper het meest. Bij FOB of CIF verzorgt de koper nog de inklaring. Bij DDP regelt de verkoper inklaring en invoerrechten. Vermeld regel, genoemde plaats en Incoterms 2020.",
+      "columns": [
+        "Regel",
+        "Hoofdvervoer",
+        "Inklaring en invoerrechten",
+        "Vervoer"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Koper",
+          "Koper",
+          "Alle"
+        ],
+        [
+          "FOB",
+          "Koper",
+          "Koper",
+          "Zee- of binnenvaart"
+        ],
+        [
+          "CIF",
+          "Verkoper met minimale verzekering",
+          "Koper",
+          "Zee- of binnenvaart"
+        ],
+        [
+          "DDP",
+          "Verkoper",
+          "Verkoper",
+          "Alle"
+        ]
+      ],
+      "question": "Kan ik mijn eigen expediteur kiezen voor een bestelling bij PowerBaseFit?",
+      "reply": "Ja. Kopers mogen die aanwijzen. PowerBaseFit offreert meestal FOB of EXW, ondersteunt ook DAP en DDP en verscheept doorgaans via Qingdao en Tianjin."
+    },
+    "id": {
+      "answer": "Pilih sesuai porsi pengiriman yang ingin Anda atur. Pada EXW pembeli menangani paling banyak. Pada FOB atau CIF pembeli tetap mengurus kepabeanan impor. Pada DDP penjual mengurus kepabeanan impor dan bea masuk. Cantumkan aturan, tempat yang disebutkan, dan Incoterms 2020.",
+      "columns": [
+        "Aturan",
+        "Angkutan utama",
+        "Kepabeanan dan bea masuk",
+        "Moda"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Pembeli",
+          "Pembeli",
+          "Semua"
+        ],
+        [
+          "FOB",
+          "Pembeli",
+          "Pembeli",
+          "Laut atau perairan pedalaman"
+        ],
+        [
+          "CIF",
+          "Penjual dengan asuransi minimum",
+          "Pembeli",
+          "Laut atau perairan pedalaman"
+        ],
+        [
+          "DDP",
+          "Penjual",
+          "Penjual",
+          "Semua"
+        ]
+      ],
+      "question": "Bolehkah saya menunjuk agen pengiriman sendiri untuk pesanan PowerBaseFit?",
+      "reply": "Ya. Pembeli boleh menunjuknya. PowerBaseFit biasanya menawarkan FOB atau EXW, juga melayani DAP dan DDP, dan umumnya mengirim melalui Qingdao dan Tianjin."
+    },
+    "vi": {
+      "answer": "Chọn điều kiện theo phần vận chuyển doanh nghiệp muốn thu xếp. Với EXW, người mua đảm nhiệm nhiều nhất. Với FOB hoặc CIF, người mua vẫn thông quan nhập khẩu. Với DDP, người bán lo thông quan và thuế nhập khẩu. Ghi rõ điều kiện, địa điểm chỉ định và Incoterms 2020.",
+      "columns": [
+        "Điều kiện",
+        "Vận tải chính",
+        "Thông quan và thuế nhập khẩu",
+        "Phương thức"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "Người mua",
+          "Người mua",
+          "Mọi phương thức"
+        ],
+        [
+          "FOB",
+          "Người mua",
+          "Người mua",
+          "Đường biển hoặc thủy nội địa"
+        ],
+        [
+          "CIF",
+          "Người bán kèm bảo hiểm tối thiểu",
+          "Người mua",
+          "Đường biển hoặc thủy nội địa"
+        ],
+        [
+          "DDP",
+          "Người bán",
+          "Người bán",
+          "Mọi phương thức"
+        ]
+      ],
+      "question": "Tôi có thể dùng đơn vị giao nhận riêng cho đơn PowerBaseFit không?",
+      "reply": "Có. Người mua có thể chỉ định đơn vị riêng. PowerBaseFit thường báo FOB hoặc EXW, cũng hỗ trợ DAP và DDP và thường gửi qua Thanh Đảo và Thiên Tân."
+    },
+    "ko": {
+      "answer": "직접 주선할 운송 범위에 따라 조건을 선택하세요. EXW는 구매자 부담이 가장 크며 FOB나 CIF도 수입 통관은 구매자 몫입니다. DDP는 판매자가 수입 통관과 관세를 맡습니다. 규칙, 지정 장소와 Incoterms 2020을 명시하세요.",
+      "columns": [
+        "조건",
+        "주운송 주선",
+        "수입 통관과 관세",
+        "운송 방식"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "구매자",
+          "구매자",
+          "모든 방식"
+        ],
+        [
+          "FOB",
+          "구매자",
+          "구매자",
+          "해상 또는 내륙 수로"
+        ],
+        [
+          "CIF",
+          "판매자, 최소 보험 포함",
+          "구매자",
+          "해상 또는 내륙 수로"
+        ],
+        [
+          "DDP",
+          "판매자",
+          "판매자",
+          "모든 방식"
+        ]
+      ],
+      "question": "PowerBaseFit 주문에 제 포워더를 지정할 수 있나요?",
+      "reply": "네. 구매자가 직접 지정할 수 있습니다. PowerBaseFit는 주로 FOB 또는 EXW로 견적을 내며 DAP와 DDP도 지원합니다. 보통 칭다오와 톈진을 통해 선적합니다."
+    },
+    "ar": {
+      "answer": "اختر القاعدة حسب مقدار الشحن الذي تريد شركتك ترتيبه. يتحمل المشتري معظم المهام في EXW ويظل مسؤولاً عن تخليص الواردات في FOB أو CIF. في DDP يتولى البائع التخليص والرسوم. اذكر القاعدة والمكان المحدد وإصدار Incoterms 2020.",
+      "columns": [
+        "القاعدة",
+        "ترتيب النقل الرئيسي",
+        "تخليص الواردات والرسوم",
+        "وسيلة النقل"
+      ],
+      "rows": [
+        [
+          "EXW",
+          "المشتري",
+          "المشتري",
+          "جميع الوسائل"
+        ],
+        [
+          "FOB",
+          "المشتري",
+          "المشتري",
+          "البحر أو الممرات المائية الداخلية"
+        ],
+        [
+          "CIF",
+          "البائع مع الحد الأدنى للتأمين",
+          "المشتري",
+          "البحر أو الممرات المائية الداخلية"
+        ],
+        [
+          "DDP",
+          "البائع",
+          "البائع",
+          "جميع الوسائل"
+        ]
+      ],
+      "question": "هل يمكنني تعيين وكيل شحن خاص لطلب PowerBaseFit؟",
+      "reply": "نعم، يحق للمشتري اختيار وكيله. تقدم PowerBaseFit عروضها عادة وفق FOB أو EXW وتدعم أيضاً DAP وDDP، وتشحن عادة عبر تشينغداو وتيانجين."
+    }
+  },
+  "landed-cost-free-weights": {
+    "es": {
+      "answer": "Sume mercancía, personalización, utillaje prorrateado, embalaje de exportación, flete, seguro, aduana y entrega interior a un destino definido. Compruebe qué cubre el término comercial para contar cada cargo una vez. Divida por unidades, pares o kilos netos para comparar pedidos.",
+      "columns": [
+        "Etapa",
+        "Incluir",
+        "Fuente"
+      ],
+      "rows": [
+        [
+          "Producto y personalización",
+          "Productos, logo y utillaje prorrateado",
+          "Oferta y especificación aprobada"
+        ],
+        [
+          "Embalaje y transporte",
+          "Embalaje de exportación, flete y seguro pendientes",
+          "Datos de embalaje y oferta del transitario"
+        ],
+        [
+          "Destino",
+          "Aduana, agente, entrega interior y recepción",
+          "Estimaciones del agente y servicios locales"
+        ]
+      ],
+      "question": "¿Cómo calculo el coste puesto en destino por kilogramo?",
+      "reply": "Divida el coste total puesto en destino por el peso neto total de los productos en kilos. Sepárelo del peso bruto de envío, que incluye embalaje."
+    },
+    "pt-BR": {
+      "answer": "Some mercadoria, personalização, ferramental rateado, embalagem de exportação, frete, seguro, encargos aduaneiros e entrega interna até um destino definido. Confira a cobertura do termo comercial para contar cada despesa uma vez. Divida por unidades, pares ou quilos líquidos para comparar pedidos.",
+      "columns": [
+        "Etapa",
+        "Incluir",
+        "Fonte"
+      ],
+      "rows": [
+        [
+          "Produto e personalização",
+          "Produtos, logo e ferramental rateado",
+          "Cotação e especificação aprovada"
+        ],
+        [
+          "Embalagem e transporte",
+          "Embalagem de exportação, frete e seguro ainda não incluídos",
+          "Dados de embalagem e cotação do agente"
+        ],
+        [
+          "Destino",
+          "Alfândega, despacho, entrega interna e recebimento",
+          "Estimativas do despachante e serviços locais"
+        ]
+      ],
+      "question": "Como calculo o custo posto por quilograma?",
+      "reply": "Divida o custo posto total da remessa pelo peso líquido total dos produtos em quilos. Separe o peso líquido do bruto de transporte, que inclui a embalagem."
+    },
+    "de": {
+      "answer": "Addieren Sie Ware, Anpassung, anteilige Werkzeugkosten, Exportverpackung, Fracht, Versicherung, Zollkosten und Inlandslieferung für einen Zielort. Prüfen Sie die Lieferklausel, damit jeder Posten nur einmal zählt. Teilen Sie zum Auftragsvergleich durch Stückzahl, Paare oder Nettokilogramm.",
+      "columns": [
+        "Stufe",
+        "Einbeziehen",
+        "Grundlage"
+      ],
+      "rows": [
+        [
+          "Ware und Anpassung",
+          "Produkte, Logo und Werkzeuganteil",
+          "Angebot und freigegebene Spezifikation"
+        ],
+        [
+          "Verpackung und Transport",
+          "Noch offene Exportverpackung, Fracht und Versicherung",
+          "Packdaten und Speditionsangebot"
+        ],
+        [
+          "Ziel",
+          "Zoll, Abfertigung, Inlandslieferung und Annahme",
+          "Schätzungen von Zollagent und lokalen Diensten"
+        ]
+      ],
+      "question": "Wie berechne ich die Einstandskosten je Kilogramm?",
+      "reply": "Teilen Sie die gesamten Einstandskosten der Sendung durch das Nettogewicht aller Produkte in Kilogramm. Das Bruttoversandgewicht enthält zusätzlich die Verpackung und ist getrennt zu erfassen."
+    },
+    "fr": {
+      "answer": "Additionnez marchandises, personnalisation, outillage réparti, emballage export, fret, assurance, douane et livraison intérieure pour une destination précise. Vérifiez la couverture de la règle commerciale pour compter chaque charge une seule fois. Comparez par unité, paire ou kilo net.",
+      "columns": [
+        "Étape",
+        "À inclure",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Produits et personnalisation",
+          "Produits, logo et quote-part d’outillage",
+          "Devis et spécification approuvée"
+        ],
+        [
+          "Emballage et transport",
+          "Emballage export, fret et assurance non inclus",
+          "Données d’emballage et devis du transitaire"
+        ],
+        [
+          "Destination",
+          "Douane, courtage, livraison intérieure et réception",
+          "Estimations du courtier et des services locaux"
+        ]
+      ],
+      "question": "Comment calculer le coût rendu par kilogramme ?",
+      "reply": "Divisez le coût rendu total de l’envoi par la masse nette totale des produits en kilos. Distinguez-la du poids brut expédié qui inclut l’emballage."
+    },
+    "it": {
+      "answer": "Sommate merce, personalizzazione, quota attrezzature, imballaggio export, trasporto, assicurazione, dogana e consegna interna per una destinazione precisa. Verificate la resa concordata per contare ogni voce una volta. Dividete per unità, coppie o chili netti per confrontare gli ordini.",
+      "columns": [
+        "Fase",
+        "Includere",
+        "Fonte"
+      ],
+      "rows": [
+        [
+          "Merce e personalizzazione",
+          "Prodotti, logo e quota attrezzature",
+          "Offerta e specifica approvata"
+        ],
+        [
+          "Imballo e trasporto",
+          "Imballo export, nolo e assicurazione non inclusi",
+          "Dati imballo e offerta spedizioniere"
+        ],
+        [
+          "Destinazione",
+          "Dogana, intermediazione, consegna interna e ricevimento",
+          "Stime del doganalista e dei servizi locali"
+        ]
+      ],
+      "question": "Come calcolo il costo a destino per chilogrammo?",
+      "reply": "Dividete il costo totale a destino della spedizione per il peso netto complessivo dei prodotti in chili. Tenetelo distinto dal peso lordo di spedizione che comprende l’imballaggio."
+    },
+    "sv": {
+      "answer": "Summera varor, anpassning, fördelad verktygskostnad, exportemballage, frakt, försäkring, tullavgifter och inrikes leverans till en bestämd destination. Kontrollera leveransvillkoret så varje avgift räknas en gång. Jämför order genom att dela med antal enheter, par eller nettokilo.",
+      "columns": [
+        "Steg",
+        "Ta med",
+        "Underlag"
+      ],
+      "rows": [
+        [
+          "Varor och anpassning",
+          "Produkter, logotyp och verktygsandel",
+          "Offert och godkänd specifikation"
+        ],
+        [
+          "Emballage och transport",
+          "Exportemballage, frakt och försäkring som inte ingår",
+          "Packdata och speditörsoffert"
+        ],
+        [
+          "Destination",
+          "Tull, ombud, inrikes frakt och mottagning",
+          "Ombudets och lokala tjänsters kalkyler"
+        ]
+      ],
+      "question": "Hur beräknar jag totalkostnaden vid leverans per kilo?",
+      "reply": "Dela sändningens totala kostnad vid leverans med produkternas sammanlagda nettovikt i kilo. Håll den skild från bruttovikten som inkluderar emballaget."
+    },
+    "pl": {
+      "answer": "Dodaj wartość towaru, personalizację, udział kosztu narzędzi, opakowanie eksportowe, fracht, ubezpieczenie, opłaty celne i transport krajowy do określonego miejsca. Sprawdź warunki dostawy, by liczyć każdą pozycję raz. Porównuj zamówienia w przeliczeniu na sztukę, parę lub kilogram netto.",
+      "columns": [
+        "Etap",
+        "Uwzględnij",
+        "Źródło"
+      ],
+      "rows": [
+        [
+          "Towar i personalizacja",
+          "Produkty, logo i udział narzędzi",
+          "Oferta i zatwierdzona specyfikacja"
+        ],
+        [
+          "Pakowanie i transport",
+          "Nieuwzględnione opakowanie eksportowe, fracht i ubezpieczenie",
+          "Dane pakowania i oferta spedytora"
+        ],
+        [
+          "Cel",
+          "Cło, pośrednictwo, dostawa krajowa i odbiór",
+          "Szacunki agenta i lokalnych usługodawców"
+        ]
+      ],
+      "question": "Jak obliczyć koszt dostawy wraz z towarem na kilogram?",
+      "reply": "Podziel pełny koszt przesyłki z towarem u odbiorcy przez łączną masę netto produktów w kilogramach. Oddziel ją od masy brutto obejmującej opakowania."
+    },
+    "nl": {
+      "answer": "Tel goederen, maatwerk, toegerekende gereedschapskosten, exportverpakking, vracht, verzekering, douanekosten en binnenlandse levering voor één bestemming op. Controleer de leveringsconditie om elke post één keer te tellen. Deel voor ordervergelijking door stuks, paren of nettokilo’s.",
+      "columns": [
+        "Fase",
+        "Meetellen",
+        "Bron"
+      ],
+      "rows": [
+        [
+          "Goederen en maatwerk",
+          "Producten, logo en gereedschapsaandeel",
+          "Offerte en goedgekeurde specificatie"
+        ],
+        [
+          "Verpakking en vervoer",
+          "Nog niet inbegrepen exportverpakking, vracht en verzekering",
+          "Pakgegevens en expediteur offerte"
+        ],
+        [
+          "Bestemming",
+          "Douane, bemiddeling, binnenlandse levering en ontvangst",
+          "Ramingen van douaneagent en lokale diensten"
+        ]
+      ],
+      "question": "Hoe bereken ik de totale kostprijs op bestemming per kilo?",
+      "reply": "Deel de totale kosten op bestemming voor de zending door het totale nettogewicht van de producten in kilo’s. Houd dit apart van het bruto verzendgewicht inclusief verpakking."
+    },
+    "id": {
+      "answer": "Jumlahkan barang, kustomisasi, alokasi perkakas, kemasan ekspor, angkutan, asuransi, bea, dan pengiriman domestik ke satu tujuan. Periksa cakupan syarat perdagangan agar tiap biaya dihitung sekali. Bagi dengan jumlah unit, pasang, atau kilogram neto untuk membandingkan pesanan.",
+      "columns": [
+        "Tahap",
+        "Komponen",
+        "Sumber"
+      ],
+      "rows": [
+        [
+          "Barang dan kustomisasi",
+          "Produk, logo, alokasi perkakas",
+          "Penawaran dan spesifikasi disetujui"
+        ],
+        [
+          "Kemasan dan angkutan",
+          "Kemasan ekspor, angkutan, asuransi yang belum termasuk",
+          "Data kemasan dan penawaran ekspedisi"
+        ],
+        [
+          "Tujuan",
+          "Bea, jasa pabean, pengiriman lokal, penerimaan",
+          "Estimasi agen dan layanan tujuan"
+        ]
+      ],
+      "question": "Bagaimana menghitung biaya sampai tujuan per kilogram?",
+      "reply": "Bagi total biaya sampai tujuan dengan total berat neto produk dalam kilogram. Pisahkan dari berat bruto pengiriman yang mencakup kemasan."
+    },
+    "vi": {
+      "answer": "Cộng tiền hàng, tùy chỉnh, phân bổ dụng cụ, đóng gói xuất khẩu, cước, bảo hiểm, phí hải quan và giao nội địa đến một điểm xác định. Kiểm tra điều kiện thương mại để mỗi khoản chỉ tính một lần. Chia theo chiếc, đôi hoặc kg tịnh để so sánh đơn.",
+      "columns": [
+        "Giai đoạn",
+        "Khoản tính",
+        "Căn cứ"
+      ],
+      "rows": [
+        [
+          "Hàng và tùy chỉnh",
+          "Sản phẩm, logo, phân bổ dụng cụ",
+          "Báo giá và thông số đã duyệt"
+        ],
+        [
+          "Bao bì và vận tải",
+          "Đóng gói xuất khẩu, cước và bảo hiểm chưa tính",
+          "Dữ liệu đóng gói và báo giá giao nhận"
+        ],
+        [
+          "Điểm đến",
+          "Hải quan, môi giới, giao nội địa và nhận hàng",
+          "Ước tính của đại lý và dịch vụ tại đích"
+        ]
+      ],
+      "question": "Tính chi phí về đến nơi cho mỗi kg thế nào?",
+      "reply": "Chia tổng chi phí về đến nơi của lô hàng cho tổng khối lượng tịnh sản phẩm theo kg. Tách riêng khối lượng cả bì vận chuyển vì gồm cả bao bì."
+    },
+    "ko": {
+      "answer": "정해진 목적지까지 상품, 맞춤 작업, 배분한 공구비, 수출 포장, 운임, 보험, 통관 비용과 내륙 배송비를 합산하세요. 거래 조건에 포함된 항목을 확인해 한 번씩만 계산하세요. 수량, 쌍 수 또는 순중량 kg으로 나눠 주문을 비교하세요.",
+      "columns": [
+        "단계",
+        "포함 항목",
+        "근거"
+      ],
+      "rows": [
+        [
+          "제품과 맞춤 작업",
+          "상품, 로고, 배분 공구비",
+          "공급자 견적과 승인 사양"
+        ],
+        [
+          "포장과 운송",
+          "미포함 수출 포장, 운임, 보험",
+          "포장 자료와 포워더 견적"
+        ],
+        [
+          "목적지",
+          "통관, 대행, 내륙 배송과 입고",
+          "관세사와 현지 서비스 예상 비용"
+        ]
+      ],
+      "question": "kg당 도착 원가는 어떻게 계산하나요?",
+      "reply": "화물의 총 도착 원가를 제품의 총 순중량(kg)으로 나누세요. 포장재를 포함하는 운송 총중량과 제품 순중량을 구분하세요."
+    }
+  },
+  "dumbbell-weighing-guide": {
+    "es": {
+      "answer": "Se pesa la mancuerna en una báscula industrial de rango adecuado. El operario comprueba y pone a cero la báscula, centra la mancuerna y registra la lectura estable. Compara la diferencia respecto al peso nominal con la tolerancia acordada para el modelo.",
+      "columns": [
+        "Paso",
+        "Acción",
+        "Objetivo"
+      ],
+      "rows": [
+        [
+          "1",
+          "Verificar con pesas de referencia y poner a cero",
+          "Confirmar que está lista"
+        ],
+        [
+          "2",
+          "Centrar la mancuerna limpia",
+          "Lectura uniforme"
+        ],
+        [
+          "3",
+          "Registrar la lectura estable y compararla con la nominal",
+          "Comprobar la tolerancia acordada"
+        ]
+      ],
+      "question": "¿Cómo se calcula la desviación de peso de una mancuerna?",
+      "reply": "Reste el peso nominal al medido. Para obtener el porcentaje, divida la diferencia por el nominal, multiplique por 100 y compare con la tolerancia del modelo."
+    },
+    "pt-BR": {
+      "answer": "Pesa-se o halter em balança industrial de faixa adequada. O operador verifica e zera a balança, centraliza o halter e registra a leitura estável. Compara a diferença em relação ao peso nominal com a tolerância acordada para o modelo.",
+      "columns": [
+        "Etapa",
+        "Ação",
+        "Objetivo"
+      ],
+      "rows": [
+        [
+          "1",
+          "Verificar com pesos de referência e zerar",
+          "Confirmar que está pronta"
+        ],
+        [
+          "2",
+          "Centralizar o halter limpo",
+          "Leitura consistente"
+        ],
+        [
+          "3",
+          "Registrar a leitura estável e comparar com o nominal",
+          "Conferir a tolerância acordada"
+        ]
+      ],
+      "question": "Como calcular o desvio de peso do halter?",
+      "reply": "Subtraia o peso nominal do medido. Para obter o percentual, divida a diferença pelo nominal, multiplique por 100 e compare com a tolerância do modelo."
+    },
+    "de": {
+      "answer": "Kurzhanteln werden auf einer Industriewaage mit passendem Messbereich gewogen. Der Bediener prüft die Waage, stellt sie auf null, legt die Hantel mittig auf und notiert den stabilen Messwert. Er vergleicht die Abweichung vom Nenngewicht mit der vereinbarten Modelltoleranz.",
+      "columns": [
+        "Schritt",
+        "Aktion",
+        "Zweck"
+      ],
+      "rows": [
+        [
+          "1",
+          "Mit Referenzgewichten prüfen und nullstellen",
+          "Messbereitschaft feststellen"
+        ],
+        [
+          "2",
+          "Saubere Hantel mittig auflegen",
+          "Einheitliche Messung"
+        ],
+        [
+          "3",
+          "Stabilen Wert notieren und mit Sollwert vergleichen",
+          "Vereinbarte Toleranz prüfen"
+        ]
+      ],
+      "question": "Wie berechnet man die Gewichtsabweichung einer Kurzhantel?",
+      "reply": "Ziehen Sie das Nenngewicht vom Messwert ab. Für Prozent teilen Sie die Differenz durch das Nenngewicht, multiplizieren mit 100 und vergleichen mit der Modelltoleranz."
+    },
+    "fr": {
+      "answer": "On pèse l’haltère sur une balance industrielle de portée adaptée. L’opérateur vérifie la balance, remet à zéro, centre l’haltère et note la valeur stable. Il compare l’écart au poids nominal à la tolérance convenue pour le modèle.",
+      "columns": [
+        "Étape",
+        "Action",
+        "But"
+      ],
+      "rows": [
+        [
+          "1",
+          "Vérifier avec des masses de référence et remettre à zéro",
+          "Confirmer que la balance est prête"
+        ],
+        [
+          "2",
+          "Centrer l’haltère propre",
+          "Lecture régulière"
+        ],
+        [
+          "3",
+          "Noter la mesure stable et comparer au nominal",
+          "Vérifier la tolérance convenue"
+        ]
+      ],
+      "question": "Comment calculer l’écart de poids d’un haltère ?",
+      "reply": "Soustrayez le poids nominal du poids mesuré. Pour un pourcentage, divisez cet écart par le nominal, multipliez par 100 et comparez à la tolérance du modèle."
+    },
+    "it": {
+      "answer": "Si pesa il manubrio su una bilancia industriale di portata adeguata. L’operatore controlla e azzera la bilancia, centra il manubrio e registra la lettura stabile. Confronta lo scarto dal peso nominale con la tolleranza concordata per quel modello.",
+      "columns": [
+        "Fase",
+        "Azione",
+        "Scopo"
+      ],
+      "rows": [
+        [
+          "1",
+          "Verificare con pesi di riferimento e azzerare",
+          "Confermare che la bilancia sia pronta"
+        ],
+        [
+          "2",
+          "Centrare il manubrio pulito",
+          "Lettura coerente"
+        ],
+        [
+          "3",
+          "Registrare il valore stabile e confrontarlo col nominale",
+          "Verificare la tolleranza concordata"
+        ]
+      ],
+      "question": "Come si calcola lo scarto di peso di un manubrio?",
+      "reply": "Sottraete il peso nominale da quello misurato. Per la percentuale dividete lo scarto per il nominale, moltiplicate per 100 e confrontate con la tolleranza del modello."
+    },
+    "sv": {
+      "answer": "Hantlar vägs på en industrivåg med lämpligt mätområde. Operatören kontrollerar och nollställer vågen, centrerar hanteln och registrerar det stabila värdet. Avvikelsen från nominell vikt jämförs med avtalad tolerans för modellen.",
+      "columns": [
+        "Steg",
+        "Åtgärd",
+        "Syfte"
+      ],
+      "rows": [
+        [
+          "1",
+          "Kontrollera med referensvikter och nollställ",
+          "Bekräfta att vågen är klar"
+        ],
+        [
+          "2",
+          "Centrera den rena hanteln",
+          "Konsekvent avläsning"
+        ],
+        [
+          "3",
+          "Notera stabilt värde och jämför med nominell vikt",
+          "Kontrollera avtalad tolerans"
+        ]
+      ],
+      "question": "Hur beräknas hantelns viktavvikelse?",
+      "reply": "Dra nominell vikt från uppmätt vikt. För procent delar du skillnaden med nominell vikt, multiplicerar med 100 och jämför med modellens avtalade tolerans."
+    },
+    "pl": {
+      "answer": "Hantle waży się na wadze przemysłowej o odpowiednim zakresie. Operator sprawdza i zeruje wagę, umieszcza hantel centralnie i zapisuje stabilny odczyt. Różnicę względem masy nominalnej porównuje z tolerancją uzgodnioną dla modelu.",
+      "columns": [
+        "Krok",
+        "Czynność",
+        "Cel"
+      ],
+      "rows": [
+        [
+          "1",
+          "Sprawdzić odważnikami wzorcowymi i wyzerować",
+          "Potwierdzić gotowość wagi"
+        ],
+        [
+          "2",
+          "Położyć czysty hantel na środku",
+          "Spójny odczyt"
+        ],
+        [
+          "3",
+          "Zapisać stabilny wynik i porównać z nominalnym",
+          "Sprawdzić uzgodnioną tolerancję"
+        ]
+      ],
+      "question": "Jak obliczyć odchylenie masy hantla?",
+      "reply": "Od masy zmierzonej odejmij nominalną. Aby otrzymać procent, podziel różnicę przez masę nominalną, pomnóż przez 100 i porównaj z tolerancją modelu."
+    },
+    "nl": {
+      "answer": "Dumbbells worden gewogen op een industriële weegschaal met passend bereik. De medewerker controleert de schaal, stelt deze op nul, legt de dumbbell centraal en noteert de stabiele waarde. Het verschil met het nominale gewicht wordt getoetst aan de afgesproken modeltolerantie.",
+      "columns": [
+        "Stap",
+        "Handeling",
+        "Doel"
+      ],
+      "rows": [
+        [
+          "1",
+          "Controleer met referentiegewichten en stel op nul",
+          "Meetgereedheid bevestigen"
+        ],
+        [
+          "2",
+          "Leg de schone dumbbell in het midden",
+          "Consistente meting"
+        ],
+        [
+          "3",
+          "Noteer stabiele waarde en vergelijk met nominaal gewicht",
+          "Afgesproken tolerantie toetsen"
+        ]
+      ],
+      "question": "Hoe bereken ik de gewichtsafwijking van een dumbbell?",
+      "reply": "Trek het nominale gewicht af van het gemeten gewicht. Deel voor het percentage het verschil door het nominale gewicht, vermenigvuldig met 100 en vergelijk met de modeltolerantie."
+    },
+    "id": {
+      "answer": "Dumbbell ditimbang dengan timbangan industri berjangkauan sesuai. Operator memeriksa dan menolkan timbangan, meletakkan dumbbell di tengah, lalu mencatat pembacaan stabil. Selisih terhadap berat nominal dibandingkan dengan toleransi yang disepakati untuk model itu.",
+      "columns": [
+        "Langkah",
+        "Tindakan",
+        "Tujuan"
+      ],
+      "rows": [
+        [
+          "1",
+          "Periksa dengan bobot acuan dan nolkan",
+          "Pastikan siap mengukur"
+        ],
+        [
+          "2",
+          "Letakkan dumbbell bersih di tengah",
+          "Pembacaan konsisten"
+        ],
+        [
+          "3",
+          "Catat hasil stabil dan bandingkan dengan nominal",
+          "Periksa toleransi yang disepakati"
+        ]
+      ],
+      "question": "Bagaimana menghitung penyimpangan berat dumbbell?",
+      "reply": "Kurangi berat terukur dengan berat nominal. Untuk persentase, bagi selisih dengan berat nominal, kalikan 100, lalu bandingkan dengan toleransi model."
+    },
+    "vi": {
+      "answer": "Tạ tay được cân bằng cân công nghiệp có dải đo phù hợp. Người vận hành kiểm tra, chỉnh cân về 0, đặt tạ ở giữa và ghi số ổn định. So sánh chênh lệch so với khối lượng danh định với dung sai đã thống nhất cho mẫu đó.",
+      "columns": [
+        "Bước",
+        "Thao tác",
+        "Mục đích"
+      ],
+      "rows": [
+        [
+          "1",
+          "Kiểm tra bằng quả cân chuẩn và chỉnh về 0",
+          "Xác nhận cân sẵn sàng"
+        ],
+        [
+          "2",
+          "Đặt tạ sạch ở giữa",
+          "Kết quả nhất quán"
+        ],
+        [
+          "3",
+          "Ghi số ổn định và so với danh định",
+          "Kiểm tra dung sai đã thống nhất"
+        ]
+      ],
+      "question": "Tính độ lệch khối lượng tạ tay thế nào?",
+      "reply": "Lấy khối lượng đo được trừ khối lượng danh định. Để tính phần trăm, chia chênh lệch cho khối lượng danh định, nhân 100 rồi so với dung sai của mẫu."
+    },
+    "ko": {
+      "answer": "덤벨은 중량 범위에 맞는 산업용 저울로 잽니다. 작업자가 저울을 점검하고 영점을 맞춘 뒤 덤벨을 중앙에 놓고 안정된 값을 기록합니다. 측정값과 공칭 중량의 차이를 모델별 합의 허용오차와 비교합니다.",
+      "columns": [
+        "단계",
+        "작업",
+        "목적"
+      ],
+      "rows": [
+        [
+          "1",
+          "기준 분동으로 점검 후 영점 조정",
+          "측정 준비 확인"
+        ],
+        [
+          "2",
+          "깨끗한 덤벨을 중앙에 배치",
+          "일관된 측정"
+        ],
+        [
+          "3",
+          "안정된 값 기록 후 공칭 중량과 비교",
+          "합의 허용오차 충족 확인"
+        ]
+      ],
+      "question": "덤벨의 중량 편차는 어떻게 계산하나요?",
+      "reply": "측정 중량에서 공칭 중량을 뺍니다. 백분율은 차이를 공칭 중량으로 나누고 100을 곱한 뒤 모델별 합의 허용오차와 비교합니다."
+    }
+  },
+  "oem-free-weight-test-report-verification-guide": {
+    "es": {
+      "answer": "Vincule el informe de ensayo de pesos libres al producto exacto, muestra, método, fecha y emisor. Si se exige acreditación, compruebe el laboratorio y su alcance. Determine qué demuestra y qué inspecciones de producción y envío faltan.",
+      "columns": [
+        "Documento",
+        "Describe",
+        "Verificar"
+      ],
+      "rows": [
+        [
+          "Informe de laboratorio",
+          "Resultados de muestras identificadas",
+          "Muestra y método frente al producto ofertado"
+        ],
+        [
+          "Certificado de producto",
+          "Conformidad dentro de un esquema",
+          "Modelo y vigencia"
+        ],
+        [
+          "Certificado de sistema de gestión",
+          "Sistema de alcance definido",
+          "No equivale a un ensayo de producto"
+        ],
+        [
+          "Declaración del proveedor",
+          "Requisitos declarados por el responsable",
+          "Emisor y requisitos cubiertos"
+        ]
+      ],
+      "question": "¿Basta un certificado de sistema de gestión para aprobar mancuernas o discos?",
+      "reply": "No. Describe un sistema de alcance definido. Compruebe las pruebas específicas del producto cuando proceda y acuerde la aprobación de muestras y las inspecciones de producción o envío."
+    },
+    "pt-BR": {
+      "answer": "Relacione o laudo de pesos livres ao produto exato, amostra, método, data e emissor. Se a acreditação for exigida, confira o laboratório e seu escopo. Determine o que o laudo comprova e quais inspeções de produção e embarque ainda são necessárias.",
+      "columns": [
+        "Documento",
+        "Descrição",
+        "Conferência"
+      ],
+      "rows": [
+        [
+          "Laudo laboratorial",
+          "Resultados de amostras identificadas",
+          "Amostra e método frente ao produto cotado"
+        ],
+        [
+          "Certificado de produto",
+          "Conformidade dentro de um esquema",
+          "Modelo e validade"
+        ],
+        [
+          "Certificado de sistema de gestão",
+          "Sistema de escopo definido",
+          "Não equivale a ensaio do produto"
+        ],
+        [
+          "Declaração do fornecedor",
+          "Requisitos declarados pelo responsável",
+          "Emissor e requisitos cobertos"
+        ]
+      ],
+      "question": "Um certificado de sistema de gestão basta para aprovar halteres ou anilhas?",
+      "reply": "Não. Ele descreve um sistema de escopo definido. Confira as evidências específicas do produto quando exigidas e combine aprovação de amostras e inspeções de produção ou embarque."
+    },
+    "de": {
+      "answer": "Ordnen Sie den Prüfbericht für freie Gewichte dem genauen Produkt, Prüfmuster, Verfahren, Datum und Aussteller zu. Prüfen Sie bei geforderter Akkreditierung Labor und Geltungsbereich. Klären Sie Aussagekraft und noch nötige Fertigungs- und Versandprüfungen.",
+      "columns": [
+        "Dokument",
+        "Inhalt",
+        "Käuferprüfung"
+      ],
+      "rows": [
+        [
+          "Laborbericht",
+          "Ergebnisse identifizierter Proben",
+          "Probe und Verfahren mit angebotenem Produkt abgleichen"
+        ],
+        [
+          "Produktzertifikat",
+          "Konformität im Zertifizierungssystem",
+          "Modell und Gültigkeit"
+        ],
+        [
+          "Managementsystemzertifikat",
+          "System im definierten Umfang",
+          "Kein Produktprüfergebnis"
+        ],
+        [
+          "Lieferantenerklärung",
+          "Vom Verantwortlichen genannte Anforderungen",
+          "Aussteller und erfasste Anforderungen"
+        ]
+      ],
+      "question": "Reicht ein Managementsystemzertifikat zur Freigabe einer Hantel- oder Scheibenbestellung?",
+      "reply": "Nein. Es beschreibt ein System mit bestimmtem Geltungsbereich. Prüfen Sie erforderliche Produktnachweise und vereinbaren Sie Musterfreigabe und Fertigungs- oder Versandprüfungen."
+    },
+    "fr": {
+      "answer": "Rattachez le rapport d’essai de poids libres au produit exact, au spécimen, à la méthode, à la date et à l’émetteur. Si une accréditation est exigée, vérifiez le laboratoire et sa portée. Déterminez les preuves apportées et les inspections de production et d’expédition restantes.",
+      "columns": [
+        "Document",
+        "Objet",
+        "Vérification"
+      ],
+      "rows": [
+        [
+          "Rapport de laboratoire",
+          "Résultats de spécimens identifiés",
+          "Spécimen et méthode par rapport au produit proposé"
+        ],
+        [
+          "Certificat produit",
+          "Conformité selon un dispositif",
+          "Modèle et validité"
+        ],
+        [
+          "Certificat de système de management",
+          "Système de portée définie",
+          "Ne vaut pas essai produit"
+        ],
+        [
+          "Déclaration fournisseur",
+          "Exigences déclarées par le responsable",
+          "Émetteur et exigences couvertes"
+        ]
+      ],
+      "question": "Un certificat de système de management suffit-il pour approuver une commande d’haltères ou de disques ?",
+      "reply": "Non. Il décrit un système de portée définie. Vérifiez les justificatifs produit requis et convenez de la validation des échantillons et des inspections de production ou d’expédition."
+    },
+    "it": {
+      "answer": "Associate il rapporto di prova sui pesi liberi a prodotto esatto, campione, metodo, data ed emittente. Se serve accreditamento, verificate laboratorio e campo di applicazione. Stabilite cosa dimostra e quali ispezioni di produzione e spedizione restano necessarie.",
+      "columns": [
+        "Documento",
+        "Contenuto",
+        "Verifica"
+      ],
+      "rows": [
+        [
+          "Rapporto di laboratorio",
+          "Risultati di campioni identificati",
+          "Campione e metodo rispetto al prodotto offerto"
+        ],
+        [
+          "Certificato di prodotto",
+          "Conformità secondo uno schema",
+          "Modello e validità"
+        ],
+        [
+          "Certificato del sistema di gestione",
+          "Sistema con ambito definito",
+          "Non equivale a prova di prodotto"
+        ],
+        [
+          "Dichiarazione del fornitore",
+          "Requisiti dichiarati dal responsabile",
+          "Emittente e requisiti coperti"
+        ]
+      ],
+      "question": "Basta un certificato del sistema di gestione per approvare un ordine di manubri o dischi?",
+      "reply": "No. Descrive un sistema con ambito definito. Verificate le evidenze specifiche richieste per il prodotto e concordate approvazione dei campioni e ispezioni di produzione o spedizione."
+    },
+    "sv": {
+      "answer": "Koppla provningsrapporten för fria vikter till exakt produkt, provexemplar, metod, datum och utfärdare. Kontrollera laboratoriet och ackrediteringens omfattning om sådan krävs. Avgör vad rapporten styrker och vilka tillverknings- och leveranskontroller som återstår.",
+      "columns": [
+        "Dokument",
+        "Innehåll",
+        "Kontroll"
+      ],
+      "rows": [
+        [
+          "Laboratorierapport",
+          "Resultat för identifierade prov",
+          "Matcha prov och metod mot offererad produkt"
+        ],
+        [
+          "Produktcertifikat",
+          "Överensstämmelse inom ett system",
+          "Modell och giltighet"
+        ],
+        [
+          "Ledningssystemcertifikat",
+          "System med angiven omfattning",
+          "Är inget produktprovresultat"
+        ],
+        [
+          "Leverantörsdeklaration",
+          "Ansvarig parts angivna krav",
+          "Utfärdare och berörda krav"
+        ]
+      ],
+      "question": "Räcker ett ledningssystemcertifikat för att godkänna en order på hantlar eller viktskivor?",
+      "reply": "Nej. Det beskriver ett system med angiven omfattning. Kontrollera produktspecifika underlag när de krävs och avtala om provgodkännande och produktions- eller leveranskontroller."
+    },
+    "pl": {
+      "answer": "Powiąż raport z badań wolnych ciężarów z konkretnym produktem, próbką, metodą, datą i wystawcą. Jeśli wymagana jest akredytacja, sprawdź laboratorium i jej zakres. Ustal, czego dowodzi raport i jakie kontrole produkcji i wysyłki pozostają konieczne.",
+      "columns": [
+        "Dokument",
+        "Opis",
+        "Kontrola"
+      ],
+      "rows": [
+        [
+          "Raport laboratoryjny",
+          "Wyniki określonych próbek",
+          "Zgodność próbki i metody z oferowanym produktem"
+        ],
+        [
+          "Certyfikat produktu",
+          "Zgodność w ramach programu",
+          "Model i ważność"
+        ],
+        [
+          "Certyfikat systemu zarządzania",
+          "System o określonym zakresie",
+          "Nie jest wynikiem badania produktu"
+        ],
+        [
+          "Deklaracja dostawcy",
+          "Wymagania podane przez odpowiedzialny podmiot",
+          "Wystawca i objęte wymagania"
+        ]
+      ],
+      "question": "Czy certyfikat systemu zarządzania wystarczy do zatwierdzenia zamówienia hantli lub talerzy?",
+      "reply": "Nie. Opisuje system o określonym zakresie. Sprawdź wymagane dowody dotyczące produktu i uzgodnij zatwierdzanie próbek oraz kontrole produkcji lub wysyłki."
+    },
+    "nl": {
+      "answer": "Koppel het testrapport voor vrije gewichten aan het exacte product, monster, de methode, datum en uitgever. Controleer bij vereiste accreditatie het laboratorium en de reikwijdte. Bepaal wat het rapport bewijst en welke productie- en verzendinspecties nog nodig zijn.",
+      "columns": [
+        "Document",
+        "Inhoud",
+        "Controle"
+      ],
+      "rows": [
+        [
+          "Laboratoriumrapport",
+          "Resultaten van geïdentificeerde monsters",
+          "Monster en methode toetsen aan aangeboden product"
+        ],
+        [
+          "Productcertificaat",
+          "Conformiteit binnen een schema",
+          "Model en geldigheid"
+        ],
+        [
+          "Managementsysteemcertificaat",
+          "Systeem met bepaalde reikwijdte",
+          "Geen producttestresultaat"
+        ],
+        [
+          "Leveranciersverklaring",
+          "Eisen volgens verantwoordelijke partij",
+          "Uitgever en gedekte eisen"
+        ]
+      ],
+      "question": "Volstaat een managementsysteemcertificaat voor goedkeuring van een order dumbbells of schijven?",
+      "reply": "Nee. Het beschrijft een systeem met bepaalde reikwijdte. Controleer de vereiste productbewijzen en maak afspraken over monstergoedkeuring en productie- of verzendinspecties."
+    },
+    "id": {
+      "answer": "Cocokkan laporan uji beban bebas dengan produk persisnya, spesimen, metode, tanggal, dan penerbit. Jika akreditasi diperlukan, periksa laboratorium dan cakupannya. Tentukan apa yang terbukti serta inspeksi produksi dan pengiriman yang masih perlu dilakukan.",
+      "columns": [
+        "Dokumen",
+        "Isi",
+        "Pemeriksaan"
+      ],
+      "rows": [
+        [
+          "Laporan laboratorium",
+          "Hasil spesimen teridentifikasi",
+          "Kesesuaian spesimen dan metode dengan produk yang ditawarkan"
+        ],
+        [
+          "Sertifikat produk",
+          "Kesesuaian dalam skema sertifikasi",
+          "Model dan masa berlaku"
+        ],
+        [
+          "Sertifikat sistem manajemen",
+          "Sistem dengan cakupan tertentu",
+          "Bukan hasil uji produk"
+        ],
+        [
+          "Deklarasi pemasok",
+          "Persyaratan menurut pihak bertanggung jawab",
+          "Penerbit dan persyaratan tercakup"
+        ]
+      ],
+      "question": "Apakah sertifikat sistem manajemen cukup untuk menyetujui pesanan dumbbell atau pelat beban?",
+      "reply": "Tidak. Dokumen itu menjelaskan sistem dengan cakupan tertentu. Periksa bukti khusus produk bila diperlukan dan sepakati persetujuan sampel serta inspeksi produksi atau pengiriman."
+    },
+    "vi": {
+      "answer": "Đối chiếu báo cáo thử nghiệm tạ rời với đúng sản phẩm, mẫu thử, phương pháp, ngày và đơn vị cấp. Nếu cần công nhận, kiểm tra phòng thử nghiệm và phạm vi công nhận. Xác định báo cáo chứng minh điều gì và còn cần kiểm tra gì khi sản xuất và giao hàng.",
+      "columns": [
+        "Tài liệu",
+        "Nội dung",
+        "Kiểm tra"
+      ],
+      "rows": [
+        [
+          "Báo cáo phòng thử nghiệm",
+          "Kết quả mẫu đã nhận dạng",
+          "Đối chiếu mẫu và phương pháp với hàng báo giá"
+        ],
+        [
+          "Chứng nhận sản phẩm",
+          "Sự phù hợp theo chương trình",
+          "Mẫu mã và hiệu lực"
+        ],
+        [
+          "Chứng nhận hệ thống quản lý",
+          "Hệ thống trong phạm vi xác định",
+          "Không phải kết quả thử sản phẩm"
+        ],
+        [
+          "Tuyên bố nhà cung cấp",
+          "Yêu cầu do bên chịu trách nhiệm nêu",
+          "Đơn vị cấp và yêu cầu áp dụng"
+        ]
+      ],
+      "question": "Chứng nhận hệ thống quản lý có đủ để duyệt đơn tạ tay hoặc bánh tạ không?",
+      "reply": "Không. Chứng nhận mô tả hệ thống trong phạm vi xác định. Kiểm tra bằng chứng riêng cho sản phẩm khi cần và thống nhất duyệt mẫu cùng kiểm tra sản xuất hoặc giao hàng."
+    },
+    "ko": {
+      "answer": "프리웨이트 시험 보고서를 정확한 제품, 시험편, 방법, 날짜와 발급처에 대조하세요. 인정이 필요한 주문이면 시험기관과 인정 범위를 확인하세요. 보고서가 입증하는 내용과 추가로 필요한 생산 및 출하 검사를 판단하세요.",
+      "columns": [
+        "문서",
+        "내용",
+        "구매자 확인"
+      ],
+      "rows": [
+        [
+          "시험기관 보고서",
+          "식별된 시험편 결과",
+          "견적 제품과 시험편 및 방법 대조"
+        ],
+        [
+          "제품 인증서",
+          "인증 제도 내 제품 적합성",
+          "대상 모델과 유효성"
+        ],
+        [
+          "경영시스템 인증서",
+          "명시된 범위의 시스템",
+          "제품 시험 결과와 구별"
+        ],
+        [
+          "공급자 선언서",
+          "책임 당사자가 밝힌 요건",
+          "발급처와 해당 요건"
+        ]
+      ],
+      "question": "경영시스템 인증서만으로 덤벨이나 원판 주문을 승인해도 되나요?",
+      "reply": "아니요. 명시된 범위의 시스템을 설명하는 문서입니다. 필요한 제품별 증빙을 확인하고 샘플 승인과 생산 또는 출하 검사에 합의하세요."
+    },
+    "ar": {
+      "answer": "طابق تقرير اختبار الأوزان الحرة مع المنتج المحدد والعينة وطريقة الاختبار والتاريخ والجهة المصدرة. تحقق من المختبر ونطاق اعتماده إذا اشترط الطلب ذلك. حدد ما يثبته التقرير وما يلزم من فحوص الإنتاج والشحن.",
+      "columns": [
+        "الوثيقة",
+        "المضمون",
+        "ما يتحقق منه المشتري"
+      ],
+      "rows": [
+        [
+          "تقرير المختبر",
+          "نتائج عينات محددة",
+          "مطابقة العينة والطريقة للمنتج المعروض"
+        ],
+        [
+          "شهادة المنتج",
+          "المطابقة ضمن برنامج اعتماد المنتج",
+          "الطراز والصلاحية"
+        ],
+        [
+          "شهادة نظام الإدارة",
+          "نظام ضمن نطاق محدد",
+          "لا تعد نتيجة اختبار للمنتج"
+        ],
+        [
+          "إقرار المورد",
+          "المتطلبات التي يذكرها الطرف المسؤول",
+          "المصدر والمتطلبات المشمولة"
+        ]
+      ],
+      "question": "هل تكفي شهادة نظام الإدارة للموافقة على طلب دمبل أو أقراص أوزان؟",
+      "reply": "لا. تصف نظاماً ضمن نطاق محدد. تحقق من الأدلة الخاصة بالمنتج عند الحاجة واتفق على اعتماد العينة وفحوص الإنتاج أو الشحن."
+    }
+  },
+  "export-packaging-free-weights": {
+    "es": {
+      "answer": "El embalaje de exportación de mancuernas y discos debe inmovilizar las piezas pesadas y separar superficies acabadas para evitar roces. Proteja bordes e insertos, acuerde pesos brutos por caja y use palés o cajones si la ruta lo exige. Apruebe el embalaje antes de producir en serie.",
+      "columns": [
+        "Formato",
+        "Uso adecuado",
+        "Control principal"
+      ],
+      "rows": [
+        [
+          "Caja individual",
+          "Paquetería o preparación flexible",
+          "Peso bruto e inmovilización"
+        ],
+        [
+          "Caja de par o varias unidades",
+          "Distribución mayorista",
+          "Separación y manejo seguro"
+        ],
+        [
+          "Cajas paletizadas",
+          "Almacén y contenedor",
+          "Patrón, salientes y estabilidad"
+        ],
+        [
+          "Cajón o base reforzada",
+          "Ruta exigente o proyecto especial",
+          "Capacidad, acceso y reglas de destino"
+        ]
+      ],
+      "question": "¿Qué datos de embalaje necesita PowerBaseFit para cotizar?",
+      "reply": "Indique productos, cantidades, formato de caja o palé, etiquetas, destino y condiciones de descarga. PowerBaseFit suele embalar mancuernas, discos y accesorios de gimnasio en cajas de cartón o según las instrucciones del comprador."
+    },
+    "pt-BR": {
+      "answer": "A embalagem de exportação de halteres e anilhas deve imobilizar peças pesadas e separar superfícies acabadas para evitar atrito. Proteja bordas e insertos, combine pesos brutos por caixa e use paletes ou engradados conforme a rota. Aprove a especificação antes da produção em série.",
+      "columns": [
+        "Formato",
+        "Uso indicado",
+        "Ponto principal de controle"
+      ],
+      "rows": [
+        [
+          "Caixa individual",
+          "Encomenda ou separação flexível",
+          "Peso bruto e travamento interno"
+        ],
+        [
+          "Caixa com par ou várias peças",
+          "Atacado eficiente",
+          "Separação e manuseio seguro"
+        ],
+        [
+          "Caixas paletizadas",
+          "Armazém e contêiner",
+          "Padrão, balanço e estabilidade"
+        ],
+        [
+          "Engradado ou base reforçada",
+          "Rota crítica ou projeto especial",
+          "Capacidade, acesso e regra do destino"
+        ]
+      ],
+      "question": "Que dados de embalagem enviar à PowerBaseFit para cotação?",
+      "reply": "Informe produtos, quantidades, formato de caixa ou palete, rotulagem, destino e condições de descarga. A PowerBaseFit costuma embalar halteres, anilhas e acessórios de academia em caixas de papelão ou conforme solicitado pelo comprador."
+    },
+    "de": {
+      "answer": "Exportverpackungen für Hanteln und Scheiben müssen schwere Teile fixieren und Oberflächen gegen Reibung trennen. Schützen Sie Kanten und Einsätze, vereinbaren Sie Kartonbruttogewichte und nutzen Sie je nach Transportweg Paletten oder Kisten. Geben Sie die Verpackungsspezifikation vor Serienbeginn frei.",
+      "columns": [
+        "Format",
+        "Einsatz",
+        "Kontrolle"
+      ],
+      "rows": [
+        [
+          "Einzelkarton",
+          "Paket oder flexible Kommissionierung",
+          "Bruttogewicht und Fixierung"
+        ],
+        [
+          "Paar- oder Mehrfachkarton",
+          "Großhandel",
+          "Trennung und sichere Handhabung"
+        ],
+        [
+          "Palettierte Kartons",
+          "Lager und Container",
+          "Stapelbild, Überstand und Stabilität"
+        ],
+        [
+          "Kiste oder verstärkter Boden",
+          "Risikostrecke oder Sonderprojekt",
+          "Traglast, Zugang und Zielvorschriften"
+        ]
+      ],
+      "question": "Welche Verpackungsangaben braucht PowerBaseFit für ein Angebot?",
+      "reply": "Nennen Sie Produkte, Mengen, Karton- oder Palettenformat, Kennzeichnung, Ziel und Entladebedingungen. PowerBaseFit verpackt Hanteln, Scheiben und Studiozubehör üblicherweise in Kartons oder nach Kundenwunsch."
+    },
+    "fr": {
+      "answer": "L’emballage export des haltères et disques doit immobiliser les charges lourdes et séparer les surfaces finies pour éviter les frottements. Protégez bords et inserts, convenez du poids brut des cartons et utilisez palettes ou caisses selon le trajet. Validez les spécifications avant la série.",
+      "columns": [
+        "Format",
+        "Usage",
+        "Contrôle"
+      ],
+      "rows": [
+        [
+          "Carton individuel",
+          "Colis ou préparation flexible",
+          "Poids brut et calage"
+        ],
+        [
+          "Carton par paire ou multiple",
+          "Distribution en gros",
+          "Séparation et manutention sûre"
+        ],
+        [
+          "Cartons palettisés",
+          "Entrepôt et conteneur",
+          "Empilage, débord et stabilité"
+        ],
+        [
+          "Caisse ou base renforcée",
+          "Trajet risqué ou projet spécial",
+          "Charge, accès et règles à destination"
+        ]
+      ],
+      "question": "Quelles précisions d’emballage fournir à PowerBaseFit pour un devis ?",
+      "reply": "Indiquez produits, quantités, format de carton ou palette, étiquetage, destination et conditions de déchargement. PowerBaseFit emballe généralement haltères, disques et accessoires de salle en cartons ou selon vos exigences."
+    },
+    "it": {
+      "answer": "L’imballaggio export di manubri e dischi deve bloccare i prodotti pesanti e separare le superfici finite per evitare sfregamenti. Proteggete bordi e inserti, concordate i pesi lordi dei cartoni e usate pallet o casse secondo il percorso. Approvate le specifiche prima della serie.",
+      "columns": [
+        "Formato",
+        "Uso",
+        "Controllo"
+      ],
+      "rows": [
+        [
+          "Cartone singolo",
+          "Pacchi o prelievo flessibile",
+          "Peso lordo e bloccaggio"
+        ],
+        [
+          "Cartone doppio o multiplo",
+          "Ingrosso",
+          "Separazione e movimentazione sicura"
+        ],
+        [
+          "Cartoni su pallet",
+          "Magazzino e container",
+          "Impilamento, sporgenza e stabilità"
+        ],
+        [
+          "Cassa o base rinforzata",
+          "Percorso rischioso o progetto speciale",
+          "Portata, accesso e regole locali"
+        ]
+      ],
+      "question": "Quali dati di imballaggio servono per un preventivo PowerBaseFit?",
+      "reply": "Indicate prodotti, quantità, formato di cartone o pallet, etichette, destinazione e condizioni di scarico. PowerBaseFit imballa solitamente manubri, dischi e accessori da palestra in cartoni o secondo le richieste del cliente."
+    },
+    "sv": {
+      "answer": "Exportemballage för hantlar och viktskivor ska fixera tunga produkter och skilja färdiga ytor åt mot skav. Skydda kanter och insatser, avtala om kartongernas bruttovikt och använd pallar eller lådor när rutten kräver det. Godkänn specifikationen före serieproduktion.",
+      "columns": [
+        "Format",
+        "Användning",
+        "Kontroll"
+      ],
+      "rows": [
+        [
+          "Enkelkartong",
+          "Paket eller flexibel plockning",
+          "Bruttovikt och fixering"
+        ],
+        [
+          "Par- eller flerkartong",
+          "Partihandel",
+          "Separering och säkra lyft"
+        ],
+        [
+          "Kartonger på pall",
+          "Lager och container",
+          "Stapling, överhäng och stabilitet"
+        ],
+        [
+          "Låda eller förstärkt bas",
+          "Riskrutt eller specialprojekt",
+          "Bärighet, åtkomst och destinationsregler"
+        ]
+      ],
+      "question": "Vilka emballageuppgifter behövs för offert från PowerBaseFit?",
+      "reply": "Ange produkter, antal, kartong- eller pallformat, märkningskrav, destination och lossningsvillkor. PowerBaseFit packar normalt hantlar, viktskivor och gymtillbehör i kartonger eller enligt köparens krav."
+    },
+    "pl": {
+      "answer": "Opakowanie eksportowe hantli i talerzy powinno unieruchamiać ciężkie produkty i oddzielać powierzchnie przed otarciem. Zabezpiecz krawędzie i wkładki, uzgodnij masę brutto kartonów i stosuj palety lub skrzynie, gdy wymaga tego trasa. Zatwierdź specyfikację przed produkcją seryjną.",
+      "columns": [
+        "Format",
+        "Zastosowanie",
+        "Kontrola"
+      ],
+      "rows": [
+        [
+          "Pojedynczy karton",
+          "Paczki lub elastyczna kompletacja",
+          "Masa brutto i mocowanie"
+        ],
+        [
+          "Karton na parę lub kilka sztuk",
+          "Hurt",
+          "Separacja i bezpieczne przenoszenie"
+        ],
+        [
+          "Kartony na palecie",
+          "Magazyn i kontener",
+          "Układ, wystawanie i stabilność"
+        ],
+        [
+          "Skrzynia lub wzmocniona podstawa",
+          "Trudna trasa lub specjalny projekt",
+          "Nośność, dostęp i przepisy docelowe"
+        ]
+      ],
+      "question": "Jakie dane o pakowaniu podać w zapytaniu do PowerBaseFit?",
+      "reply": "Podaj produkty, ilości, format kartonu lub palety, wymagania etykiet, cel i warunki rozładunku. PowerBaseFit zwykle pakuje hantle, talerze i akcesoria do siłowni w kartony lub według wymagań kupującego."
+    },
+    "nl": {
+      "answer": "Exportverpakking voor dumbbells en schijven moet zware producten vastzetten en afgewerkte oppervlakken scheiden tegen schuren. Bescherm randen en inzetstukken, spreek brutogewichten per doos af en gebruik pallets of kisten als de route dit vereist. Keur de specificatie vóór serieproductie goed.",
+      "columns": [
+        "Vorm",
+        "Gebruik",
+        "Controle"
+      ],
+      "rows": [
+        [
+          "Enkele doos",
+          "Pakket of flexibel orderpicken",
+          "Brutogewicht en fixatie"
+        ],
+        [
+          "Doos per paar of meerdere stuks",
+          "Groothandel",
+          "Scheiding en veilig tillen"
+        ],
+        [
+          "Dozen op pallets",
+          "Magazijn en container",
+          "Stapeling, overstek en stabiliteit"
+        ],
+        [
+          "Kist of versterkte bodem",
+          "Risicoroute of speciaal project",
+          "Draagvermogen, toegang en lokale regels"
+        ]
+      ],
+      "question": "Welke verpakkingsgegevens horen bij een offerteaanvraag voor PowerBaseFit?",
+      "reply": "Vermeld producten, aantallen, doos- of palletformaat, etikettering, bestemming en losomstandigheden. PowerBaseFit verpakt dumbbells, schijven en fitnessaccessoires meestal in dozen of volgens de wensen van de koper."
+    },
+    "id": {
+      "answer": "Kemasan ekspor dumbbell dan pelat harus menahan barang berat dan memisahkan permukaan jadi agar tidak bergesekan. Lindungi tepi dan sisipan, sepakati berat bruto karton, dan gunakan palet atau peti sesuai rute. Setujui spesifikasi sebelum produksi massal.",
+      "columns": [
+        "Format",
+        "Penggunaan",
+        "Kontrol"
+      ],
+      "rows": [
+        [
+          "Karton tunggal",
+          "Paket atau pengambilan fleksibel",
+          "Berat bruto dan penahan"
+        ],
+        [
+          "Karton pasangan atau beberapa unit",
+          "Grosir",
+          "Pemisahan dan penanganan aman"
+        ],
+        [
+          "Karton di palet",
+          "Gudang dan kontainer",
+          "Susunan, tonjolan, stabilitas"
+        ],
+        [
+          "Peti atau alas diperkuat",
+          "Rute berisiko atau proyek khusus",
+          "Kapasitas, akses, aturan tujuan"
+        ]
+      ],
+      "question": "Data kemasan apa yang diperlukan untuk penawaran PowerBaseFit?",
+      "reply": "Sebutkan produk, jumlah, format karton atau palet, label, tujuan, dan kondisi bongkar. PowerBaseFit biasanya mengemas dumbbell, pelat beban, dan aksesori gym dalam karton atau sesuai permintaan pembeli."
+    },
+    "vi": {
+      "answer": "Bao bì xuất khẩu tạ tay và bánh tạ phải cố định hàng nặng và ngăn cách bề mặt hoàn thiện để tránh cọ xát. Bảo vệ mép và vòng lót, thống nhất khối lượng cả bì mỗi thùng và dùng pallet hoặc kiện gỗ khi tuyến đường yêu cầu. Duyệt quy cách trước sản xuất hàng loạt.",
+      "columns": [
+        "Dạng",
+        "Phù hợp",
+        "Kiểm soát"
+      ],
+      "rows": [
+        [
+          "Thùng đơn",
+          "Bưu kiện hoặc soạn hàng linh hoạt",
+          "Khối lượng cả bì và cố định"
+        ],
+        [
+          "Thùng đôi hoặc nhiều chiếc",
+          "Bán buôn",
+          "Ngăn cách và thao tác an toàn"
+        ],
+        [
+          "Thùng trên pallet",
+          "Kho và container",
+          "Cách xếp, phần nhô và độ ổn định"
+        ],
+        [
+          "Kiện gỗ hoặc đế gia cố",
+          "Tuyến rủi ro hoặc dự án đặc biệt",
+          "Tải trọng, tiếp cận và quy định nơi đến"
+        ]
+      ],
+      "question": "Cần gửi PowerBaseFit thông tin đóng gói gì để báo giá?",
+      "reply": "Nêu sản phẩm, số lượng, dạng thùng hoặc pallet, nhãn, điểm đến và điều kiện dỡ hàng. PowerBaseFit thường đóng tạ tay, bánh tạ và phụ kiện gym trong thùng carton hoặc theo yêu cầu người mua."
+    },
+    "ko": {
+      "answer": "덤벨과 원판의 수출 포장은 무거운 제품을 고정하고 마감면을 분리해 마찰을 막아야 합니다. 가장자리와 인서트를 보호하고 상자 총중량을 합의하며 운송 경로에 따라 팔레트나 나무 상자를 사용하세요. 양산 전에 포장 사양을 승인하세요.",
+      "columns": [
+        "형식",
+        "용도",
+        "관리 항목"
+      ],
+      "rows": [
+        [
+          "개별 상자",
+          "택배 또는 유연한 피킹",
+          "총중량과 내부 고정"
+        ],
+        [
+          "한 쌍 또는 여러 개 포장",
+          "도매 취급",
+          "분리와 안전한 수작업"
+        ],
+        [
+          "팔레트 적재 상자",
+          "창고와 컨테이너",
+          "적재 방식, 돌출, 안정성"
+        ],
+        [
+          "나무 상자 또는 보강 받침",
+          "고위험 경로나 특수 프로젝트",
+          "허용 하중, 접근성, 목적지 규정"
+        ]
+      ],
+      "question": "PowerBaseFit 견적 요청에 어떤 포장 정보를 넣어야 하나요?",
+      "reply": "제품, 수량, 선호 상자나 팔레트 형식, 라벨 요건, 목적지와 하역 조건을 알려주세요. PowerBaseFit는 보통 덤벨, 원판과 운동 액세서리를 종이 상자에 포장하거나 구매자 요구에 따릅니다."
+    }
+  },
+  "oem-free-weight-supplier-quality-agreement-guide": {
+    "es": {
+      "answer": "El acuerdo de calidad OEM debe definir productos, centros de fabricación, documentos aprobados y responsabilidades del pedido. Incluya especificación, muestra aprobada, plan de inspección, aviso de cambios, pruebas de autorización de envío y gestión de no conformidades. Pacte las reglas antes de producir y vincúlelas al pedido.",
+      "columns": [
+        "Elemento",
+        "Definir antes de producir"
+      ],
+      "rows": [
+        [
+          "Producto",
+          "Modelos, materiales, medidas, tolerancias y revisión documental"
+        ],
+        [
+          "Muestra y marca",
+          "Muestra aprobada, diseño y referencia de embalaje"
+        ],
+        [
+          "Cambios",
+          "Quién aprueba cambios de material, proceso o planta"
+        ],
+        [
+          "Inspección y liberación",
+          "Criterios, pruebas de autorización y gestión de no conformidades"
+        ]
+      ],
+      "question": "¿Qué garantía ofrece PowerBaseFit para pesos libres al por mayor?",
+      "reply": "PowerBaseFit ofrece un año de garantía de producto. Si surge un problema técnico durante ese plazo, suministra los repuestos y cubre tanto las piezas como su envío."
+    },
+    "pt-BR": {
+      "answer": "O acordo de qualidade OEM deve definir produtos, locais de fabricação, documentos aprovados e responsabilidades do pedido. Inclua especificação, amostra aprovada, plano de inspeção, aviso de mudanças, evidências de liberação e tratamento de não conformidades. Combine as regras antes da produção e vincule-as ao pedido de compra.",
+      "columns": [
+        "Item",
+        "Definir antes da produção"
+      ],
+      "rows": [
+        [
+          "Produto",
+          "Modelos, materiais, dimensões, tolerâncias e revisão documental"
+        ],
+        [
+          "Amostra e marca",
+          "Amostra aprovada, arte e referência de embalagem"
+        ],
+        [
+          "Mudanças",
+          "Quem aprova alterações de material, processo ou fábrica"
+        ],
+        [
+          "Inspeção e liberação",
+          "Critérios, evidências de liberação e tratamento de não conformidades"
+        ]
+      ],
+      "question": "Qual a garantia da PowerBaseFit para pesos livres no atacado?",
+      "reply": "A PowerBaseFit oferece um ano de garantia do produto. Em caso de problema técnico nesse período, fornece as peças de reposição e cobre as peças e seu envio."
+    },
+    "de": {
+      "answer": "Eine OEM-Qualitätsvereinbarung legt Produkte, Standorte, freigegebene Dokumente und Zuständigkeiten fest. Nehmen Sie Spezifikation, Freigabemuster, Prüfplan, Änderungsmeldungen, Versandfreigabenachweise und den Umgang mit fehlerhafter Ware auf. Vereinbaren Sie die Regeln vor Produktionsbeginn und verknüpfen Sie sie mit der Bestellung.",
+      "columns": [
+        "Punkt",
+        "Vor Fertigung festlegen"
+      ],
+      "rows": [
+        [
+          "Produktspezifikation",
+          "Modelle, Materialien, Maße, Toleranzen und Dokumentstand"
+        ],
+        [
+          "Muster und Marke",
+          "Freigabemuster, Grafik und Verpackungsreferenz"
+        ],
+        [
+          "Änderungen",
+          "Wer Material-, Prozess- oder Standortwechsel genehmigt"
+        ],
+        [
+          "Prüfung und Freigabe",
+          "Prüfkriterien, Freigabenachweis und Umgang mit fehlerhafter Ware"
+        ]
+      ],
+      "question": "Welche Garantie bietet PowerBaseFit für freie Gewichte im Großhandel?",
+      "reply": "PowerBaseFit gewährt ein Jahr Produktgarantie. Bei technischen Problemen in dieser Zeit liefert PowerBaseFit Ersatzteile und übernimmt Teile- und Versandkosten."
+    },
+    "fr": {
+      "answer": "L’accord qualité OEM définit produits, sites de fabrication, documents approuvés et responsabilités de la commande. Incluez spécifications, échantillon validé, plan d’inspection, notification des changements, preuves de libération et traitement des non-conformités. Convenez des règles avant production et rattachez-les au bon de commande.",
+      "columns": [
+        "Point",
+        "À définir avant production"
+      ],
+      "rows": [
+        [
+          "Produit",
+          "Modèles, matériaux, dimensions, tolérances et révision documentaire"
+        ],
+        [
+          "Échantillon et marque",
+          "Échantillon validé, visuel et référence d’emballage"
+        ],
+        [
+          "Changements",
+          "Qui valide les changements de matériau, procédé ou site"
+        ],
+        [
+          "Inspection et libération",
+          "Critères, preuves de libération et traitement des non-conformités"
+        ]
+      ],
+      "question": "Quelle garantie PowerBaseFit propose-t-elle pour les poids libres en gros ?",
+      "reply": "PowerBaseFit garantit les produits un an. En cas de problème technique pendant cette période, elle fournit les pièces de rechange et prend en charge les pièces et leur expédition."
+    },
+    "it": {
+      "answer": "L’accordo qualità OEM definisce prodotti, siti produttivi, documenti approvati e responsabilità dell’ordine. Includete specifiche, campione approvato, piano ispettivo, notifica delle modifiche, prove di autorizzazione alla spedizione e gestione delle non conformità. Concordate le regole prima della produzione e collegatele all’ordine.",
+      "columns": [
+        "Voce",
+        "Definire prima della produzione"
+      ],
+      "rows": [
+        [
+          "Prodotto",
+          "Modelli, materiali, dimensioni, tolleranze e revisione documentale"
+        ],
+        [
+          "Campione e marchio",
+          "Campione approvato, grafica e imballaggio di riferimento"
+        ],
+        [
+          "Modifiche",
+          "Chi approva cambi di materiale, processo o sito"
+        ],
+        [
+          "Ispezione e rilascio",
+          "Criteri, prove di rilascio e gestione delle non conformità"
+        ]
+      ],
+      "question": "Quale garanzia offre PowerBaseFit per i pesi liberi all’ingrosso?",
+      "reply": "PowerBaseFit offre un anno di garanzia sul prodotto. In caso di problemi tecnici nel periodo fornisce i ricambi e copre sia i pezzi sia la loro spedizione."
+    },
+    "sv": {
+      "answer": "Ett kvalitetsavtal med OEM-leverantören anger produkter, tillverkningsställen, godkända dokument och orderansvar. Ta med specifikation, godkänt prov, kontrollplan, ändringsmeddelanden, leveransgodkännanden och hantering av avvikande varor. Avtala reglerna före produktion och koppla dem till inköpsordern.",
+      "columns": [
+        "Punkt",
+        "Bestäm före produktion"
+      ],
+      "rows": [
+        [
+          "Produkt",
+          "Modeller, material, mått, toleranser och dokumentversion"
+        ],
+        [
+          "Prov och profilering",
+          "Godkänt prov, original och förpackningsreferens"
+        ],
+        [
+          "Ändringar",
+          "Vem som godkänner byte av material, process eller fabrik"
+        ],
+        [
+          "Kontroll och frisläppning",
+          "Kriterier, godkännandebevis och avvikelsehantering"
+        ]
+      ],
+      "question": "Vilken garanti ger PowerBaseFit på fria vikter i partihandel?",
+      "reply": "PowerBaseFit ger ett års produktgaranti. Vid tekniska problem under garantitiden levererar PowerBaseFit reservdelar och står för både delarna och frakten."
+    },
+    "pl": {
+      "answer": "Umowa jakościowa z dostawcą OEM określa produkty, zakłady, zatwierdzone dokumenty i odpowiedzialność za zamówienie. Uwzględnij specyfikację, zatwierdzoną próbkę, plan kontroli, zgłaszanie zmian, dowody zwolnienia wysyłki i obsługę niezgodności. Uzgodnij zasady przed produkcją i powiąż z zamówieniem.",
+      "columns": [
+        "Element",
+        "Ustal przed produkcją"
+      ],
+      "rows": [
+        [
+          "Produkt",
+          "Modele, materiały, wymiary, tolerancje i wersja dokumentu"
+        ],
+        [
+          "Próbka i marka",
+          "Zatwierdzona próbka, grafika i wzór opakowania"
+        ],
+        [
+          "Zmiany",
+          "Kto zatwierdza zmiany materiału, procesu lub zakładu"
+        ],
+        [
+          "Kontrola i zwolnienie",
+          "Kryteria, dowody zwolnienia i obsługa niezgodności"
+        ]
+      ],
+      "question": "Jaką gwarancję daje PowerBaseFit na wolne ciężary w hurcie?",
+      "reply": "PowerBaseFit daje roczną gwarancję na produkt. W razie problemów technicznych w tym okresie dostarcza części zamienne i pokrywa koszty części oraz ich wysyłki."
+    },
+    "nl": {
+      "answer": "Een kwaliteitsovereenkomst met de OEM-leverancier bepaalt producten, productielocaties, goedgekeurde documenten en orderverantwoordelijkheden. Neem specificatie, goedgekeurd monster, inspectieplan, wijzigingsmelding, verzendvrijgavebewijs en afhandeling van afwijkende goederen op. Spreek dit vóór productie af en koppel het aan de inkooporder.",
+      "columns": [
+        "Onderdeel",
+        "Vastleggen vóór productie"
+      ],
+      "rows": [
+        [
+          "Product",
+          "Modellen, materialen, maten, toleranties en documentversie"
+        ],
+        [
+          "Monster en merk",
+          "Goedgekeurd monster, ontwerp en verpakkingsreferentie"
+        ],
+        [
+          "Wijzigingen",
+          "Wie wijzigingen in materiaal, proces of locatie goedkeurt"
+        ],
+        [
+          "Inspectie en vrijgave",
+          "Criteria, vrijgavebewijs en afhandeling van afwijkingen"
+        ]
+      ],
+      "question": "Welke garantie biedt PowerBaseFit voor vrije gewichten in de groothandel?",
+      "reply": "PowerBaseFit geeft één jaar productgarantie. Bij een technisch probleem in die periode levert PowerBaseFit vervangende onderdelen en betaalt zowel de onderdelen als de verzending."
+    },
+    "id": {
+      "answer": "Perjanjian mutu pemasok OEM menetapkan produk, lokasi produksi, dokumen disetujui, dan tanggung jawab pesanan. Sertakan spesifikasi, sampel disetujui, rencana inspeksi, pemberitahuan perubahan, bukti pelepasan pengiriman, dan penanganan barang tidak sesuai. Sepakati sebelum produksi dan kaitkan dengan pesanan pembelian.",
+      "columns": [
+        "Butir",
+        "Tentukan sebelum produksi"
+      ],
+      "rows": [
+        [
+          "Produk",
+          "Model, bahan, ukuran, toleransi, revisi dokumen"
+        ],
+        [
+          "Sampel dan merek",
+          "Sampel disetujui, desain, acuan kemasan"
+        ],
+        [
+          "Perubahan",
+          "Pemberi persetujuan perubahan bahan, proses, lokasi"
+        ],
+        [
+          "Inspeksi dan pelepasan",
+          "Kriteria, bukti pelepasan, penanganan ketidaksesuaian"
+        ]
+      ],
+      "question": "Apa garansi PowerBaseFit untuk beban bebas grosir?",
+      "reply": "PowerBaseFit memberikan garansi produk satu tahun. Bila ada masalah teknis selama masa garansi, PowerBaseFit menyediakan suku cadang dan menanggung biaya komponen serta pengirimannya."
+    },
+    "vi": {
+      "answer": "Thỏa thuận chất lượng với nhà cung cấp OEM xác định sản phẩm, nơi sản xuất, tài liệu đã duyệt và trách nhiệm của đơn hàng. Nêu thông số, mẫu duyệt, kế hoạch kiểm tra, thông báo thay đổi, bằng chứng cho xuất hàng và xử lý hàng không phù hợp. Thống nhất trước sản xuất và gắn với đơn mua hàng.",
+      "columns": [
+        "Mục",
+        "Xác định trước sản xuất"
+      ],
+      "rows": [
+        [
+          "Sản phẩm",
+          "Mẫu mã, vật liệu, kích thước, dung sai, phiên bản tài liệu"
+        ],
+        [
+          "Mẫu và thương hiệu",
+          "Mẫu đã duyệt, thiết kế, bao bì tham chiếu"
+        ],
+        [
+          "Thay đổi",
+          "Ai duyệt đổi vật liệu, quy trình, nơi sản xuất"
+        ],
+        [
+          "Kiểm tra và xuất hàng",
+          "Tiêu chí, bằng chứng cho xuất và xử lý hàng không phù hợp"
+        ]
+      ],
+      "question": "PowerBaseFit bảo hành tạ rời bán buôn thế nào?",
+      "reply": "PowerBaseFit bảo hành sản phẩm một năm. Nếu thiết bị gặp vấn đề kỹ thuật trong thời hạn này, PowerBaseFit cung cấp phụ tùng thay thế và chịu chi phí phụ tùng cùng phí vận chuyển."
+    },
+    "ko": {
+      "answer": "OEM 공급자 품질 협약에는 주문 제품, 생산지, 승인 문서와 책임을 명시하세요. 사양, 승인 샘플, 검사 계획, 변경 통지 절차, 출하 승인 증빙과 부적합품 처리를 포함하세요. 생산 전에 합의하고 발주서와 연결하세요.",
+      "columns": [
+        "항목",
+        "생산 전 정의"
+      ],
+      "rows": [
+        [
+          "제품 사양",
+          "모델, 재료, 치수, 허용오차, 문서 개정판"
+        ],
+        [
+          "샘플과 브랜드",
+          "승인 샘플, 시안, 포장 기준"
+        ],
+        [
+          "변경",
+          "재료, 공정, 생산지 변경 승인자"
+        ],
+        [
+          "검사 및 출하",
+          "검사 기준, 승인 증빙과 부적합품 처리"
+        ]
+      ],
+      "question": "PowerBaseFit의 도매 프리웨이트 보증은 어떻게 되나요?",
+      "reply": "PowerBaseFit는 제품을 1년간 보증합니다. 보증 기간 중 기술 문제가 발생하면 교체 부품을 공급하고 부품비와 배송비를 부담합니다."
+    },
+    "ar": {
+      "answer": "تحدد اتفاقية الجودة مع مورّد التصنيع الأصلي المنتجات ومواقع التصنيع والوثائق المعتمدة ومسؤوليات الطلب. أدرج المواصفات والعينة المعتمدة وخطة الفحص وآلية إخطار التغييرات وإثبات السماح بالشحن ومعالجة البضائع غير المطابقة. اتفق عليها قبل الإنتاج واربطها بأمر الشراء.",
+      "columns": [
+        "البند",
+        "ما يحدد قبل الإنتاج"
+      ],
+      "rows": [
+        [
+          "مواصفات المنتج",
+          "الطرازات والمواد والأبعاد والسماحات وإصدار الوثيقة"
+        ],
+        [
+          "العينة والعلامة",
+          "العينة المعتمدة والتصميم ومرجع التغليف"
+        ],
+        [
+          "التغييرات",
+          "من يعتمد تغيير المواد أو العمليات أو الموقع"
+        ],
+        [
+          "الفحص والإفراج",
+          "معايير الفحص وإثبات الإفراج ومعالجة غير المطابق"
+        ]
+      ],
+      "question": "ما ضمان PowerBaseFit للأوزان الحرة بالجملة؟",
+      "reply": "تقدم PowerBaseFit ضماناً للمنتج لمدة سنة. إذا طرأت مشكلة فنية خلال الضمان توفر قطع الغيار وتتحمل تكلفتها وتكلفة شحنها."
+    }
+  }
+}

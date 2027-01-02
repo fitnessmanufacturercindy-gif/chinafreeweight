@@ -165,7 +165,7 @@ function versionFor(copy: GuideCopy, manifest: ContentManifest): LocalizedConten
     canonicalData: { mode: "self" },
     hreflangData: { include: true },
     publishedAt,
-    updatedAt: publishedAt,
+    updatedAt: "2027-01-02T06:30:00.000Z",
     version: 1
   };
 }
@@ -208,7 +208,7 @@ export const freeWeightQualityAgreementEnglishPost = {
   content: englishMarkdown(),
   images: [imageFor(english)],
   publishedAt,
-  updatedAt: publishedAt
+  updatedAt: "2027-01-02T06:30:00.000Z"
 };
 
 export function withFreeWeightQualityAgreementGuide(manifest: ContentManifest): ContentManifest {

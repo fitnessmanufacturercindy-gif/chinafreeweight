@@ -82,72 +82,78 @@ export default function RootDocument({
       }
     })();
   `;
-  const schemaLanguage = schemaLocale;
-  const localizedSchema = schemaLocale === "pt" || schemaLocale === "pt-BR"
+  const schemaLanguage = lang === "ar" ? "ar" : schemaLocale;
+  const localizedSchema = lang === "ar"
+    ? {
+        products: ["دمبل", "أقراص أوزان", "أقراص بامبر", "أرضيات مطاطية للصالات"],
+        websiteName: "PowerBaseFit لتصنيع الأوزان الحرة",
+        businessDescription: "تصنع PowerBaseFit الدمبل وأقراص الأوزان وأقراص البامبر وأرضيات الصالات المطاطية في ديتشو بمقاطعة شاندونغ في الصين، وتنسق توريد الحوامل والمقاعد وقضبان الأوزان وملحقات الكابلات المتوافقة."
+      }
+    : schemaLocale === "pt" || schemaLocale === "pt-BR"
     ? {
         products: ["Halteres", "Anilhas", "Barras", "Acessórios para academia"],
         websiteName: "PowerBaseFit fabricante de equipamentos para academia",
-        businessDescription: "A PowerBaseFit fabrica halteres, anilhas, barras e acessórios para importadores, distribuidores, marcas próprias e projetos de academias."
+        businessDescription: "A PowerBaseFit fabrica halteres, anilhas, anilhas bumper e pisos de borracha para academias em Dezhou, Shandong, China, e coordena o fornecimento de suportes, bancos, barras e acessórios para polias compatíveis."
       }
     : schemaLocale === "es"
       ? {
           products: ["Mancuernas", "Discos de peso", "Barras", "Accesorios de gimnasio"],
           websiteName: "PowerBaseFit fabricante de equipos de gimnasio",
-          businessDescription: "PowerBaseFit fabrica mancuernas, discos de peso, barras y accesorios para importadores, distribuidores, marcas propias y proyectos de gimnasios."
+          businessDescription: "PowerBaseFit fabrica mancuernas, discos de peso, discos bumper y suelos de caucho para gimnasios en Dezhou, Shandong, China, y coordina el suministro de soportes, bancos, barras y accesorios para poleas compatibles."
         }
       : schemaLocale === "de"
         ? {
             products: ["Kurzhanteln", "Gewichtsscheiben", "Bumper Plates", "Fitnesszubeh\u00f6r"],
             websiteName: "PowerBaseFit Hersteller f\u00fcr Fitnessstudio-Ausstattung",
-            businessDescription: "PowerBaseFit fertigt Kurzhanteln, Gewichtsscheiben, Bumper Plates und Zubeh\u00f6r f\u00fcr Importeure, Fachh\u00e4ndler, Eigenmarken und Fitnessstudio-Projekte."
+            businessDescription: "PowerBaseFit fertigt in Dezhou, Shandong, China, Kurzhanteln, Hantelscheiben, Bumper Plates und Gummiböden für Fitnessstudios und koordiniert die Lieferung passender Ständer, Bänke, Langhantelstangen und Kabelzuggriffe."
           }
         : schemaLocale === "fr"
           ? {
               products: ["Haltères", "Disques de musculation", "Bumper plates", "Accessoires de fitness"],
               websiteName: "PowerBaseFit fabricant d’équipements de musculation professionnels",
-              businessDescription: "PowerBaseFit fabrique des haltères, disques, bumper plates et accessoires pour importateurs, distributeurs, marques privées et projets de salles de sport."
+              businessDescription: "PowerBaseFit fabrique des haltères, des disques de musculation, des disques bumper et des sols en caoutchouc pour salles de sport à Dezhou, dans le Shandong, en Chine, et coordonne la fourniture de supports, bancs, barres et accessoires de poulie adaptés."
             }
           : schemaLocale === "vi"
             ? {
                 products: ["Tạ tay", "Bánh tạ", "Đĩa tạ bumper", "Phụ kiện phòng gym"],
                 websiteName: "PowerBaseFit nhà sản xuất thiết bị phòng gym chuyên nghiệp",
-                businessDescription: "PowerBaseFit sản xuất tạ tay, bánh tạ và phụ kiện cho nhà nhập khẩu, nhà phân phối, thương hiệu riêng và dự án phòng gym."
+                businessDescription: "PowerBaseFit sản xuất tạ tay, bánh tạ, bánh tạ bumper và sàn cao su phòng tập tại Đức Châu, Sơn Đông, Trung Quốc, đồng thời điều phối việc cung ứng giá đỡ, ghế tập, đòn tạ và phụ kiện máy kéo cáp phù hợp."
               }
             : schemaLocale === "sv"
               ? {
                   products: ["Hantlar", "Viktskivor", "Bumpervikter", "Gymtillbehör"],
                   websiteName: "PowerBaseFit tillverkare av professionell gymutrustning",
-                  businessDescription: "PowerBaseFit tillverkar hantlar, viktskivor, bumpervikter och tillbehör för importörer, distributörer, egna varumärken och kommersiella gymprojekt."
+                  businessDescription: "PowerBaseFit tillverkar hantlar, viktskivor, bumperskivor och gummigolv för gym i Dezhou i Shandong, Kina, och samordnar leveranser av passande ställ, bänkar, skivstänger och kabeltillbehör."
                 }
             : schemaLocale === "it"
               ? {
                   products: ["Manubri", "Dischi pesi", "Dischi bumper", "Accessori palestra"],
                   websiteName: "PowerBaseFit produttore di attrezzature fitness professionali",
-                  businessDescription: "PowerBaseFit produce manubri, dischi pesi, bumper e accessori per importatori, distributori, marchi privati e progetti palestra."
+                  businessDescription: "PowerBaseFit produce manubri, dischi, dischi bumper e pavimenti in gomma per palestre a Dezhou, nello Shandong, in Cina, e coordina la fornitura di supporti, panche, bilancieri e accessori per cavi compatibili."
                 }
             : schemaLocale === "ko"
               ? {
                   products: ["상업용 덤벨", "웨이트 원판", "범퍼 플레이트", "헬스장 액세서리"],
                   websiteName: "PowerBaseFit 상업용 헬스기구 제조업체",
-                  businessDescription: "PowerBaseFit는 한국 수입업체, 유통사, 자체 브랜드와 헬스장 프로젝트를 위해 덤벨, 원판, 범퍼 플레이트와 액세서리를 제조·공급합니다."
+                  businessDescription: "PowerBaseFit는 중국 산둥성 더저우에서 덤벨, 중량 원판, 범퍼 플레이트와 헬스장용 고무 바닥재를 제조하며 이에 맞는 랙, 벤치, 바벨과 케이블 액세서리 공급을 조율합니다."
                 }
             : schemaLocale === "id"
               ? {
                   products: ["Dumbbell komersial", "Piring beban", "Bumper plate", "Aksesori gym"],
                   websiteName: "PowerBaseFit produsen peralatan gym profesional",
-                  businessDescription: "PowerBaseFit memproduksi dumbbell, piring beban, bumper plate, rack, bench, dan aksesori untuk importir, distributor, merek sendiri, serta proyek gym komersial."
+                  businessDescription: "PowerBaseFit memproduksi dumbbell, pelat beban, bumper plate, dan lantai karet untuk gym di Dezhou, Shandong, Tiongkok, serta mengoordinasikan pasokan rak, bangku, barbel, dan aksesori kabel yang sesuai."
                 }
             : schemaLocale === "pl"
               ? {
                   products: ["Hantle komercyjne", "Obciążenia olimpijskie", "Talerze bumper", "Akcesoria fitness"],
                   websiteName: "PowerBaseFit producent profesjonalnego sprzętu fitness",
-                  businessDescription: "PowerBaseFit produkuje hantle, obciążenia, talerze bumper i akcesoria dla importerów, dystrybutorów, marek własnych oraz projektów siłowni komercyjnych."
+                  businessDescription: "PowerBaseFit produkuje hantle, talerze obciążeniowe, talerze bumper i gumowe podłogi do siłowni w Dezhou w prowincji Shandong w Chinach oraz koordynuje dostawy pasujących stojaków, ławek, gryfów i akcesoriów do wyciągów."
                 }
             : schemaLocale === "nl"
               ? {
                   products: ["Commerciële halters", "Halterschijven", "Bumper plates", "Fitnessaccessoires"],
                   websiteName: "PowerBaseFit fabrikant van professionele fitnessapparatuur",
-                  businessDescription: "PowerBaseFit produceert halters, halterschijven, bumper plates en accessoires voor importeurs, distributeurs, private labels en commerciële fitnessprojecten."
+                  businessDescription: "PowerBaseFit produceert dumbbells, halterschijven, bumper plates en rubberen sportvloeren in Dezhou, Shandong, China, en coördineert de levering van bijpassende rekken, banken, halterstangen en kabelaccessoires."
                 }
           : undefined;
   const schemas = localizedSchema && schemaLanguage

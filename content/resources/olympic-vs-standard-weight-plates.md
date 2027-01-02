@@ -6,14 +6,22 @@ primary_keyword: "Olympic vs standard weight plates"
 secondary_keywords: "Olympic plate hole size, 1-inch standard plates, commercial plate bar fit"
 search_intent: "B2B buyers comparing Olympic-class and standard plate fit"
 published_at: "2026-12-01"
-updated_at: "2026-12-01"
+updated_at: "2027-01-02"
 ---
 
 # Olympic vs Standard Weight Plates: Hole Size, Bar Fit and What Commercial Buyers Should Specify
 
-**Last updated:** 1 December 2026 (Asia/Shanghai).
+**Last updated:** 2 January 2027 (Asia/Shanghai).
 
-**Short answer:** Olympic and standard plates are two bar-fit systems, not two weights of the same plate. Olympic-class plates are made for the thicker sleeves on Olympic and most commercial bars, commonly listed as 50 mm or 2 inch — and 2 inch is 50.8 mm, so those labels name a class, not one exact hole size. Standard plates use a smaller, about 1 inch (25.4 mm) center hole for 1-inch bars and some dumbbell handles. The two systems do not interchange. Write the finished hole, the bar or machine sleeve, and the construction (iron, rubber-coated, bumper or polyurethane) on the purchase order before you request a quote.
+Olympic weight plates and standard weight plates differ mainly in their center holes. Olympic-class plates are commonly listed as 50 mm or 2 inch, while standard plates use about a 1-inch hole. The two systems do not interchange safely. PowerBaseFit weight plates use 50 mm holes.
+
+| Feature | Olympic-class plates | Standard plates |
+|---|---|---|
+| Center hole | Commonly 50 mm or 2 inch (50.8 mm) | About 1 inch (25.4 mm) |
+| Compatible bar | Olympic and most commercial bars | 1-inch standard bars and some dumbbell handles |
+| PowerBaseFit offering | Weight plates with 50 mm holes | No 1-inch standard-hole plate listed in the current catalog |
+
+[Custom Weight Plates OEM](/oem/custom-weight-plates)
 
 PowerBaseFit’s live weight-plate lines use a **50 mm (Olympic) hole**. A 1-inch standard-hole plate is not listed in the current catalog. Finished hole tolerance is still confirmed per model.
 
@@ -110,6 +118,10 @@ The live plate lines use a 50 mm (Olympic) hole. A 1-inch standard-hole plate is
 
 ### What is the MOQ and lead time for OEM or wholesale plates?
 MOQ is confirmed per product and specification. It depends on the model, construction, logo process, color and packaging. Standard orders can usually ship about 10 days after deposit once materials and schedule are confirmed. Custom logos, colors, custom-hole or new-insert work take longer and are confirmed on the order.
+
+### Do PowerBaseFit weight plates fit standard 1-inch bars?
+
+PowerBaseFit weight plates have 50 mm holes intended for Olympic-class bars and are not suitable for standard 1-inch bars. The larger hole would leave the plate loose on a smaller bar.
 
 ## Request a plate quote
 

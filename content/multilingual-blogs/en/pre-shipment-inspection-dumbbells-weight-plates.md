@@ -10,7 +10,7 @@ secondary_keywords: dumbbell quality control checklist, weight plate inspection,
 search_intent: Factory quality-control guide
 target_buyer: Importer, distributor, gym owner, fitness brand
 published_at: 2026-07-18T08:00:00.000Z
-updated_at: 2026-07-18T08:00:00.000Z
+updated_at: 2027-01-02T08:00:00.000Z
 images:
   - /assets/resources/dumbbell-weight-qc-hero.webp || Technician weighing a dumbbell during a pre-shipment inspection || Weight verification needs an agreed method, suitable scale, sample plan, and recorded result.
   - /assets/factory-process/plate-surface-treatment.webp || Weight plate surface finish checked before shipment || Inspect coating coverage, markings, edges, inserts, cleanliness, and approved color reference.
@@ -22,17 +22,21 @@ internal_links:
   - contact || Discuss an inspection plan
 ---
 
+A pre-shipment inspection for dumbbells and weight plates should compare finished goods with the approved order. Check product identity, quantities, weight, relevant dimensions, finish, handles or inserts, logos and markings. Then inspect cartons, labels, pallets and shipping marks, and resolve any nonconformities before releasing the shipment.
+
+| Inspection area | Dumbbells | Weight plates |
+|---|---|---|
+| Weight and identity | Nominal weight, quantity and markings | Nominal weight, quantity and markings |
+| Construction | Handle connection and coating finish | Center hole, insert and coating finish |
+| Packing | Product separation, carton labels and shipping marks | Edge and insert protection, carton labels and shipping marks |
+
+[Commercial Dumbbells](/products/dumbbells) · [Commercial Weight Plates](/products/weight-plates) · [OEM Supplier Quality Agreement](/resources/oem-free-weight-supplier-quality-agreement-guide)
+
 ## Introduction
 
 A pre-shipment inspection, or PSI, is the last planned opportunity to compare a finished free weight order with the approved specification before release. It does not create quality at the end of production. It verifies whether the product, branding, quantity, and packing are sufficiently consistent with what the buyer ordered and documents any differences that require a decision.
 
 Dumbbells and plates present specific inspection challenges. A batch can look acceptable in wide photographs while containing weight variation, loose inserts, incomplete markings, coating damage, mixed cartons, or an incorrect quantity by weight. A useful PSI therefore combines visual review with measurements, count reconciliation, packaging checks, and traceable records. The scope must be tailored to the model, order, and buyer risk rather than copied from a generic consumer checklist.
-
-## Quick Answer
-
-Before inspection, freeze the purchase order, approved sample, technical sheet, artwork, color reference, packaging specification, and acceptance rules. Confirm that production is complete and enough goods are packed for a representative review. Inspect identity and quantity, nominal weight, dimensions where relevant, finish, handle or insert assembly, logo and markings, functional fit, cartons, labels, pallets, and shipping marks.
-
-Record the sampling method, equipment used, results, defects, photographs, and affected quantities. Do not authorize shipment solely because the total defect count appears low. Review critical product or safety-related nonconformities separately, agree corrective action, and verify rework when required.
 
 ## Definition: What a PSI Does and Does Not Do
 
@@ -160,3 +164,7 @@ No. Photographs support identity, finish, markings, and packing evidence, but th
 ### What happens if the PSI fails?
 
 Document the findings and agree containment and corrective action. Depending on severity, the order may be sorted, reworked, replaced, accepted by written concession, or reinspected. Shipment approval should follow the agreed contract and evidence.
+
+### Can a buyer inspect PowerBaseFit goods at the factory before shipment?
+
+Yes. PowerBaseFit supports on-site inspection. Agree on the inspection criteria with PowerBaseFit before production so the goods can be checked against the approved specification and sample.

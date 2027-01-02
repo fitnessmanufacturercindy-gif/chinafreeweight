@@ -12,14 +12,23 @@ secondary_keywords:
   - China vs Vietnam free weights
 search_intent: "B2B buyers comparing China, Vietnam, India, Taiwan and Europe as OEM free-weight origins using the same specification, without country rankings."
 published_at: "2026-12-16"
-updated_at: "2026-12-17"
+updated_at: "2027-01-02"
 ---
 
 # Where to Source OEM Free Weights: China, Vietnam, India, Taiwan and Europe (2026)
 
-**Last updated:** 17 December 2026 (Asia/Shanghai)
+**Last updated:** 2 January 2027 (Asia/Shanghai)
 
-**Short answer:** There is no single “best” country from which to source OEM dumbbells, weight plates or kettlebells. China, Vietnam, India, Taiwan and Europe can all appear on a buyer’s request-for-quotation, but the useful comparison is not a country ranking. It is the same written specification, compared across origin, trade term, duty and origin rules, transit, samples, inspection and documents. Unit headlines are not enough. Build a landed-cost and risk view from dated official tariff data and a dated forwarder quote, then verify the plant the same way regardless of the country on the letterhead. MOQ is confirmed per product and specification. Duty rates and transit times vary by destination and shipment date.
+There is no single best country for sourcing OEM free weights. Compare suppliers in China, Vietnam, India, Taiwan and Europe using the same written specification, trade terms and inspection requirements. PowerBaseFit has manufactured free weights in Shandong, China, since 2008, supplying distributors, commercial gym projects and private-label brands.
+
+| Comparison | What to record for every origin |
+|---|---|
+| Manufacturing scope | Products made in-house and products sourced from other suppliers |
+| Specification and sample | Material, weights, logo, packaging and approved sample |
+| Delivery | Named trade term, origin, transit and destination requirements |
+| Quality | Inspection plan, acceptance criteria and shipment records |
+
+[Commercial Dumbbells](/products/dumbbells) · [Commercial Weight Plates](/products/weight-plates) · [PowerBaseFit Factory](/factory)
 
 PowerBaseFit manufactures free weights in Shandong, China, and has done so since 2008. Compare suppliers against the same specification and delivery terms.
 
@@ -100,6 +109,10 @@ Hold the product, packing and quantity constant. Align the Incoterms® 2020 rule
 ### Does this article rank countries or factories?
 
 No. It is a buyer-side method. It does not rank China, Vietnam, India, Taiwan or Europe, and it does not name or score other factories. PowerBaseFit is included as one China-origin manufacturer you can inquire with.
+
+### Which free-weight products does PowerBaseFit manufacture in China?
+
+PowerBaseFit manufactures dumbbells, weight plates, bumper plates and rubber gym flooring in Shandong, China. It also coordinates the supply of matching racks, benches, barbells and cable attachments.
 
 ## Request a same-specification quotation
 
