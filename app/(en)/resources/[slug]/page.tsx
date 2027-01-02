@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: post.seoTitle,
     description: post.metaDescription,
     keywords: [post.primaryKeyword, ...post.secondaryKeywords],
-    authors: [{ name: "PowerBaseFit Technical Team", url: "/factory" }],
+    authors: [{ name: organizationGuides.has(post.slug) ? siteName : (post.author ?? "PowerBaseFit Technical Team"), url: "/factory" }],
     ...getEnglishPageMetadata(`/resources/${post.slug}`),
     openGraph: {
       type: "article",
@@ -136,7 +136,8 @@ function renderArticleImage(image: ResourceImage, key: string) {
 
 const markdownImage = /^!\[(.*?)\]\((.*?)\)$/;
 
-function renderMarkdown(content: string, images: ResourceImage[], publicPath: string, relatedLinks: ReactNode) {
+function renderMarkdown(content: string, images: ResourceImage[], publicPath: string, relatedLinks: ReactNode, catalog?: ReactNode) {
+  const hasSummary = Boolean(catalog);
   const format = (text: string) => inlineFormat(text, publicPath);
   const lines = content.split("\n");
   const explicitImageSources = new Set(lines.flatMap((line) => {
@@ -181,7 +182,8 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
 
     if (line.startsWith("## ")) {
       h2Count += 1;
-      faqMode = line.includes("Frequently Asked Questions") || /\bFAQ\b/i.test(line);
+      faqMode = line.includes("Frequently Asked Questions") || /\bFAQ\b/i.test(line) ||
+        (hasSummary && /^## Frequently asked questions/i.test(line));
       if ([4, 7].includes(h2Count) && remainingImages[imageIndex]) {
         blocks.push(renderArticleImage(remainingImages[imageIndex], `article-image-${imageIndex}`));
         imageIndex += 1;
@@ -235,6 +237,10 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
           </table>
         </div>
       );
+      if (catalog) {
+        blocks.push(catalog);
+        catalog = undefined;
+      }
       continue;
     }
 
@@ -306,8 +312,29 @@ function renderMarkdown(content: string, images: ResourceImage[], publicPath: st
   return blocks;
 }
 
+const organizationGuides = new Set([
+  "cpu-vs-tpu-vs-rubber-dumbbells",
+  "olympic-vs-standard-weight-plates",
+  "hex-vs-round-dumbbells-commercial-gyms",
+  "training-vs-competition-bumper-plates",
+  "how-to-import-dumbbells-weight-plates-from-china",
+  "evaluate-oem-gym-equipment-factory-china",
+  "pre-shipment-inspection-dumbbells-weight-plates",
+  "exw-fob-cif-ddp-free-weight-import-guide",
+  "landed-cost-wholesale-free-weights",
+  "where-to-source-oem-free-weights-china-vietnam-india-taiwan-europe",
+  "how-are-dumbbells-weighed",
+  "why-is-it-called-a-dumbbell",
+  "verify-oem-free-weight-test-reports-certificates",
+  "export-packaging-dumbbells-weight-plates",
+  "oem-free-weight-supplier-quality-agreement-guide"
+]);
+
 function articleSchemas(post: ResourcePost, faqs: Faq[]) {
   const url = `${siteUrl}/resources/${post.slug}`;
+  const organization = organizationGuides.has(post.slug)
+    ? { "@type": "Organization", "@id": `${siteUrl}#organization`, name: siteName }
+    : undefined;
   const images = [
     { src: post.coverImage, alt: post.coverAlt },
     ...post.articleImages
@@ -323,8 +350,8 @@ function articleSchemas(post: ResourcePost, faqs: Faq[]) {
       image: [`${siteUrl}${post.coverImage}`, ...post.articleImages.map((image) => `${siteUrl}${image.src}`)],
       datePublished: post.publishedAt,
       dateModified: post.updatedAt,
-      author: { "@type": "Organization", name: "PowerBaseFit Technical Team", url: `${siteUrl}/factory` },
-      publisher: {
+      author: organization ?? { "@type": "Organization", name: post.author ?? "PowerBaseFit Technical Team", url: `${siteUrl}/factory` },
+      publisher: organization ?? {
         "@type": "Organization",
         name: siteName,
         logo: { "@type": "ImageObject", url: `${siteUrl}/assets/logo-readable.webp` }
@@ -336,6 +363,7 @@ function articleSchemas(post: ResourcePost, faqs: Faq[]) {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${url}#faq`,
+      ...(organization ? { url } : {}),
       inLanguage: "en",
       mainEntity: faqs.map((faq) => ({
         "@type": "Question",
@@ -382,6 +410,11 @@ export default async function ResourceArticlePage({ params }: PageProps) {
     item.slug !== slug && !linkedGuides.has(`/resources/${item.slug}`)
   ).slice(0, 4);
   const schemas = articleSchemas(post, faqs);
+  const hasSummary = organizationGuides.has(slug);
+  const inlineProducts = hasSummary
+    ? new Set(Array.from(post.content.matchAll(/\]\((\/products\/[^)#?]+)/g), ([, path]) => path))
+    : undefined;
+  const catalog = <CatalogLinks key="catalog" locale="en" article={`/resources/${slug}`} exclude={inlineProducts} />;
   const coverAvif = avifSibling(post.coverImage);
 
   return (
@@ -401,18 +434,19 @@ export default async function ResourceArticlePage({ params }: PageProps) {
             <span>Updated {post.updatedAt}</span>
           </div>
         </div>
-        <figure className="article-hero-media">
+        {!post.inlineCover && <figure className="article-hero-media">
           <picture>
             {coverAvif ? <source srcSet={coverAvif} type="image/avif" sizes="(max-width: 900px) 100vw, 52vw" /> : null}
             <img src={post.coverImage} alt={post.coverAlt} width={post.coverWidth} height={post.coverHeight} fetchPriority="high" decoding="async" sizes="(max-width: 900px) 100vw, 52vw" />
           </picture>
-        </figure>
+        </figure>}
       </section>
 
-      <CatalogLinks locale="en" article={`/resources/${slug}`} />
+      {!hasSummary && catalog}
       <div className="article-layout">
-        <article className="article-content">{renderMarkdown(post.content, post.articleImages, `/resources/${post.slug}`,
-          <BlogRelatedLinks key="mapped-related-links" exclude={inlineGuides} locale="en" englishPath={`/resources/${slug}`} />
+        <article className="article-content">{renderMarkdown(post.content, post.inlineCover ? [post.inlineCover, ...post.articleImages] : post.articleImages, `/resources/${post.slug}`,
+          <BlogRelatedLinks key="mapped-related-links" exclude={inlineGuides} locale="en" englishPath={`/resources/${slug}`} />,
+          hasSummary ? catalog : undefined
         )}</article>
 
         <aside className="article-sidebar" aria-label="Factory and enquiries">

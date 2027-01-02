@@ -272,12 +272,12 @@ const profiles: Profile[] = [
   {
     id: "hex-vs-round-guide", locale: "en", path: "/resources/hex-vs-round-dumbbells-commercial-gyms",
     title: "Hex vs Round Dumbbells for Commercial Gyms", description: "Compare hex and round dumbbells by floor stability, exercises, weight range, storage, space, maintenance and commercial buying criteria.", h1: "Hex vs Round Dumbbells for Commercial Gyms", keyword: "hex vs round dumbbells", intent: "Commercial dumbbell shape comparison", subject: "hex and round dumbbell selection",
-    direct: "Hex dumbbells reduce rolling and can be practical for floor-based movements, circuits and smaller training spaces. Round dumbbells support a continuous traditional presentation and can be offered in broad or heavy ranges when paired with suitable storage. Neither shape is automatically more commercial. Compare construction, head dimensions, handle, range, popular-weight duplication, floor use, storage footprint, cleaning and replenishment.",
+    direct: "Hex dumbbells have flat faces that reduce rolling, making them practical for floor exercises, circuits and smaller training spaces. Round dumbbells need stable storage that prevents rolling. Commercial gyms should compare construction, head dimensions, handles and storage footprint; using both shapes in separate zones is also possible.\n\n| Shape | Floor placement | Storage | Suitable use |\n|---|---|---|---|\n| Hex | Flat faces reduce rolling | Check dimensions against the planned rack | Floor exercises, circuits and smaller spaces |\n| Round | Can roll if placed on the floor | Use stable storage that prevents rolling | General dumbbell zones with suitable storage |\n\n[Hex Dumbbell](/products/dumbbells/hex-dumbbell-kg) · [CPU Dumbbell](/products/dumbbells/cpu-dumbbell-kg) · [Rubber Hex Dumbbells Manufacturer](/manufacturer/rubber-hex-dumbbells-manufacturer)",
     definition: "Dumbbell head shape is the outside geometry of the weighted ends. Hexagonal heads provide flat faces, while round heads use a circular profile. Shape affects movement on the floor, storage contact, visual organization and some exercises; it does not by itself determine material quality, connection strength or weight accuracy.",
     points: ["floor stability during circuits and supported exercises", "rolling control when users set weights down", "head dimensions at light, medium and heavy weights", "available weight range and progression steps", "duplicate pairs at the facility's busiest loads", "handle diameter, knurling and usable grip length", "storage footprint and clear weight identification", "cleaning around faces, seams and contact points", "member behavior in gyms, studios and hotel facilities", "sample review across light and heavy variants", "weight, connection and surface inspection", "replenishment without mixing incompatible dimensions"],
     comparison: [["Hex head", "Floor work, circuits and reduced rolling", "Face geometry, material, handle and range"], ["Round head", "Traditional strength areas and continuous sets", "Storage, head diameter, range and identification"], ["Mixed facility", "Separate zones or clearly organized lines", "Visual system and compatible storage"], ["Shape alone", "Initial use-case filter", "Construction, weight, finish and batch control"]],
     checklist: ["Target users", "Exercise mix", "Floor behavior", "Weight range", "Increment plan", "Duplicate popular pairs", "Head dimensions", "Handle specification", "Storage footprint", "Cleaning routine", "Sample weights", "Reorder plan"],
-    faq: [["Are hex dumbbells safer than round dumbbells?", "Flat faces reduce rolling, but safe use still depends on flooring, user behavior, spacing and maintenance."], ["Which shape is better for floor exercises?", "Hex heads are often more stable when a dumbbell supports the body, subject to the specific model and exercise."], ["Do round dumbbells need dedicated storage?", "They need a stable system that prevents rolling and keeps weights identifiable."], ["Which shape supports heavier sets?", "That depends on the product line. Confirm the offered range and actual dimensions rather than assuming from shape."], ["Can a gym use both shapes?", "Yes, particularly in distinct zones or programs with clear organization."], ["Does shape determine durability?", "No. Material, core, handle connection, manufacturing control and use have greater influence."], ["What should a buyer measure?", "Check overall length, head dimensions, grip, actual weight, storage footprint and spacing for the planned run."]],
+    faq: [["Are hex dumbbells safer than round dumbbells?", "Flat faces reduce rolling, but safe use still depends on flooring, user behavior, spacing and maintenance."], ["Which shape is better for floor exercises?", "Hex heads are often more stable when a dumbbell supports the body, subject to the specific model and exercise."], ["Do round dumbbells need dedicated storage?", "They need a stable system that prevents rolling and keeps weights identifiable."], ["Which shape supports heavier sets?", "That depends on the product line. Confirm the offered range and actual dimensions rather than assuming from shape."], ["Can a gym use both shapes?", "Yes, particularly in distinct zones or programs with clear organization."], ["Does shape determine durability?", "No. Material, core, handle connection, manufacturing control and use have greater influence."], ["What should a buyer measure?", "Check overall length, head dimensions, grip, actual weight, storage footprint and spacing for the planned run."], ["What should a commercial gym send when ordering hex or round dumbbells?", "Send PowerBaseFit the dumbbell shape, material, weight range, quantity for each weight, handle and logo requirements, packaging needs and destination. MOQ is confirmed per product and specification."]],
     links: [...commonLinks.en, ["materials-guide", "Compare dumbbell materials"], ["free-weight-area-guide", "Plan the free weight area"]],
     images: images("shapes", ["Hex dumbbells arranged for commercial strength training", "Round rubber dumbbell with circular heads and steel handle", "Commercial dumbbell area showing space and weight organization"])
   },
@@ -553,7 +553,7 @@ function markdownFor(profile: Profile): string {
   const body = bodyFor(profile);
   const chunks = [`# ${profile.h1}`];
   for (const block of body) {
-    if (block.heading) chunks.push(`## ${block.heading}`);
+    if (block.heading && !(profile.id === "hex-vs-round-guide" && block.id === "quick-answer")) chunks.push(`## ${block.heading}`);
     if (block.content) chunks.push(block.content);
     if (block.type === "specifications") {
       const columns = block.data?.columns as string[];
@@ -567,8 +567,7 @@ function markdownFor(profile: Profile): string {
   if (profile.id === "materials-guide") chunks.push("See also: [CPU vs TPU vs rubber dumbbells](/resources/cpu-vs-tpu-vs-rubber-dumbbells).");
   chunks.push("## Frequently Asked Questions");
   for (const [question, answer] of profile.faq) chunks.push(`### ${question}\n\n${answer}`);
-  chunks.push("## Conclusion");
-  chunks.push(profile.direct);
+  if (profile.id !== "hex-vs-round-guide") chunks.push("## Conclusion", profile.direct);
   return chunks.join("\n\n");
 }
 
@@ -584,5 +583,5 @@ export const commercialGrowthEnglishPosts = profiles.filter((profile) => profile
   content: markdownFor(profile),
   images: imageData(profile),
   publishedAt,
-  updatedAt: publishedAt
+  updatedAt: profile.id === "hex-vs-round-guide" ? "2027-01-02T08:00:00.000Z" : publishedAt
 }));

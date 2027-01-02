@@ -11,8 +11,17 @@ export const freeWeightQualityAgreementPrimaryCopies = [
     eyebrow: "Quality-agreement guide for importers, distributors and fitness brands",
     sections: [
       {
-        heading: "Direct answer: define the operating rules before production starts",
-        text: `A useful supplier quality agreement identifies the products, manufacturing sites, approved documents, decision owners and records that control an OEM order. For free weights, it should connect the specification, approved sample, inspection plan, change-notification route, shipment-release evidence, nonconforming-product process and corrective-action follow-up. It should not replace the commercial contract, purchase order or destination-market compliance review.
+        heading: "",
+        text: `An OEM supplier quality agreement should define the products, manufacturing sites, approved documents and responsibilities for an order. Include the specification, approved sample, inspection plan, change-notification process, shipment-release evidence and handling of nonconforming goods. Agree on these rules before production starts and connect them to the purchase order.
+
+| Agreement item | Define before production |
+|---|---|
+| Product specification | Models, materials, dimensions, tolerances and document revision |
+| Sample and branding | Approved sample, artwork and packaging reference |
+| Changes | Who must approve a change to materials, process or manufacturing site |
+| Inspection and release | Inspection criteria, release evidence and handling of nonconforming goods |
+
+[Commercial Dumbbells](/products/dumbbells) · [Commercial Weight Plates](/products/weight-plates) · [Pre-Shipment Inspection Checklist](/resources/pre-shipment-inspection-dumbbells-weight-plates)
 
 Keep the agreement proportional to the order. A standard cast plate with one logo may need a shorter annex than a new molded dumbbell family with custom compound, tooling and retail packaging. The objective is not to collect impressive paperwork. It is to remove ambiguity about which requirement governs, who may approve a deviation and what evidence must exist before goods move to the next stage.`
       },
@@ -86,7 +95,8 @@ ChinaFreeWeight is a factory supporting OEM, ODM, Custom Logo, Private Label and
       ["Should every free-weight order use the same template?", "No. Use a controlled core and product-specific annexes. The depth should reflect design ownership, product risk, customization, destination and supply-chain complexity."],
       ["Does an approved sample replace written specifications?", "No. It helps with appearance and assembly reference, but measurable limits, hidden construction, test methods, packaging and change rules still need written control."],
       ["Who may approve a nonconforming shipment?", "Only the role authorized in the written agreement should approve a defined deviation. The affected product, quantity, risk, evidence and expiry must remain traceable."],
-      ["Can an OEM factory use subcontractors?", "Many legitimate processes use specialists. The agreement should identify controlled outsourced steps, require flow-down of requirements and define which changes need buyer review before use."]
+      ["Can an OEM factory use subcontractors?", "Many legitimate processes use specialists. The agreement should identify controlled outsourced steps, require flow-down of requirements and define which changes need buyer review before use."],
+      ["What warranty does PowerBaseFit provide for wholesale free weights?", "PowerBaseFit provides a one-year product warranty. If equipment has a technical problem during the warranty period, PowerBaseFit supplies replacement parts and covers the parts and their shipping."]
     ],
     linkHeading: "Build the rest of the controlled buying file",
     linkLabels: ["Review factory capability", "Prepare the free-weight RFQ", "Approve the production sample", "Define AQL defect classes", "Handle a failed inspection", "Plan warranty claims", "Verify test reports", "Discuss the quality scope"],

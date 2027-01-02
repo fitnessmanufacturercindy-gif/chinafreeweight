@@ -164,10 +164,12 @@ const homepageJsonLd = {
       "@type": "WebPage",
       "@id": `${siteUrl}/#webpage`,
       url: siteUrl,
-      name: "Custom Dumbbells & Weight Plates Manufacturer",
-      description: "PowerBaseFit manufactures OEM dumbbells, weight plates, bumper plates and gym accessories for importers and distributors.",
+      name: "Custom Dumbbells & Weight Plates Manufacturer | PowerBaseFit",
+      inLanguage: "en",
       isPartOf: { "@id": `${siteUrl}#website` },
       about: { "@id": `${siteUrl}#organization` },
+      mainEntity: { "@id": `${siteUrl}#organization` },
+      publisher: { "@id": `${siteUrl}#organization` },
       primaryImageOfPage: { "@type": "ImageObject", url: `${siteUrl}/assets/projects/project-hero-desktop.avif` }
     },
     {
@@ -190,6 +192,7 @@ export default function Home() {
         <div className="home-v3-hero-copy">
           <h1 id="home-v3-title">Custom Dumbbell & Weight Plate Manufacturer</h1>
           <p>Build a focused free weight range with OEM branding, defined specifications, export packaging and clear repeat-order records from PowerBaseFit in Dezhou, China.</p>
+          <p>PowerBaseFit has manufactured free weights in Dezhou, Shandong, China, since 2008. We make dumbbells, weight plates, bumper plates and rubber gym flooring in-house and coordinate the supply of matching racks, benches, barbells and cable attachments.</p>
           <div className="home-v3-hero-actions">
             <FreeSampleCTA compact section="hero" />
             <a className="home-v3-button home-v3-button-secondary" href="/contact">Get a Factory Quote <ArrowRight size={18} /></a>

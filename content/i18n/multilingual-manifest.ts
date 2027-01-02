@@ -1,3 +1,4 @@
+import { withBuyerGuideSummaries } from "./buyer-guide-summaries";
 import { withBumperUpdateDates } from "./rubber-competition-bumper";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -94,6 +95,7 @@ import { withBumperPlateHubCorrosionGuide } from "./bumper-plate-hub-corrosion-g
 import { withFreeWeightIncotermsGuide } from "./free-weight-incoterms-guide";
 import { withFreeWeightPaymentTermsGuide } from "./free-weight-payment-terms-guide";
 import { withFreeWeightLotTraceabilityGuide } from "./free-weight-lot-traceability-guide";
+import { withSeaFreightGuide } from "./sea-freight-guide";
 import { withPrivateLabelFreeWeightsOemGuide } from "./private-label-free-weights-oem-guide";
 import { withArabicRubberBumperGuide } from "./arabic-rubber-bumper-guide";
 import { withArabicBlogIndex } from "./arabic-blog-index";
@@ -292,6 +294,6 @@ function withEnglishOlympicGuide(manifest: ContentManifest): ContentManifest {
   };
 }
 
-export const multilingualManifest: ContentManifest = withBumperUpdateDates(withArabicBlogIndex(
-  withArabicRubberBumperGuide(withArabicHomepage(withoutRetiredRacksBenches(withEnglishOlympicGuide(privateLabelFreeWeightsOemGuideManifest))))
-));
+export const multilingualManifest: ContentManifest = withBuyerGuideSummaries(withBumperUpdateDates(withArabicBlogIndex(
+  withArabicRubberBumperGuide(withArabicHomepage(withoutRetiredRacksBenches(withEnglishOlympicGuide(withSeaFreightGuide(privateLabelFreeWeightsOemGuideManifest)))))
+)));

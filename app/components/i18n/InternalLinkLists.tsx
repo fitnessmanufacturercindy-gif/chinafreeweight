@@ -91,6 +91,7 @@ export function BlogIndexLinks({ version }: { version: LocalizedContentVersion }
 }
 
 const categories = ["dumbbells-category", "weight-plates-category", "gym-accessories-category"];
+const seaFreightGuide = "weight-plate-dumbbell-palletizing-sea-freight-loading-guide";
 const launchGuide = "private-label-free-weights-oem-brand-launch-guide";
 
 function publishedLinks(ids: string[], locale: InternalLocale): InternalLink[] {
@@ -108,19 +109,21 @@ function LinkRow({ links }: { links: InternalLink[] }) {
   </ul>;
 }
 
-export function CatalogLinks({ locale, article }: {
+export function CatalogLinks({ locale, article, exclude }: {
+  exclude?: Set<string>;
   locale: InternalLocale;
   article?: ContentEntity | string;
 }) {
   const products = article ? resolveBlogLinks(article, locale).products : [];
-  if (products.length) return <LinkRow links={products} />;
+  const include = ({ href }: InternalLink) => !exclude?.has(href);
+  if (products.length) return <LinkRow links={products.filter(include)} />;
 
   const topic = typeof article === "string" ? article : article?.id ?? "";
   const fallback = /cable|kettlebell|accessor/.test(topic) ? [categories[2]]
     : /barbell|plate|olympic/.test(topic) ? [categories[1]]
     : /dumbbell/.test(topic) ? [categories[0]] : categories.slice(0, 2);
   const links = publishedLinks(fallback, locale === "ar" ? "en" : locale);
-  return <LinkRow links={links} />;
+  return <LinkRow links={links.filter(include)} />;
 }
 
 export function SupportingLinks({ content }: { content: PublishedContent }) {
@@ -132,7 +135,10 @@ export function SupportingLinks({ content }: { content: PublishedContent }) {
   if (needsCategories || (mirror && entity.type === "projects")) ids.push(...categories.slice(0, 2));
   if (mirror && entity.type === "landing") ids.push(categories[0]);
   if (entity.id === "case-compact-chrome-dumbbell-set" && (locale === "pl" || locale === "ar")) ids.push("chrome-dumbbell");
-  if (entity.type === "oem") ids.push(launchGuide);
+  if (entity.type === "oem") ids.push(launchGuide, seaFreightGuide);
+  if (locale === "ar" && entity.id === "wholesale-free-weight-container-loading-guide") {
+    return <LinkRow links={publishedLinks([seaFreightGuide], locale)} />;
+  }
   return <LinkRow links={publishedLinks(ids, locale === "ar" ? "en" : locale)} />;
 }
 
@@ -141,6 +147,6 @@ export function EnglishProjectLinks({ pink, chrome, oem }: { pink?: boolean; chr
   if (pink || chrome) ids.push("projects");
   if (pink) ids.push("case-custom-pink-cpu-dumbbells-weight-plates");
   if (chrome) ids.push("case-chrome-dumbbell-distributor-fulfillment");
-  if (oem) ids.push(launchGuide);
+  if (oem) ids.push(launchGuide, seaFreightGuide);
   return <LinkRow links={publishedLinks(ids, "en")} />;
 }

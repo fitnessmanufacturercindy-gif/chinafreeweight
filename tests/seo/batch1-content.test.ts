@@ -15,6 +15,7 @@ import { readFrontmatter } from "../../lib/content/read-frontmatter";
 import { buildLanguageCluster } from "../../lib/seo/hreflang";
 
 const updated = "2026-12-01";
+const guideUpdated = "2027-01-02";
 const olympic = "/resources/olympic-vs-standard-weight-plates";
 const incoterms = "/resources/exw-fob-cif-ddp-free-weight-import-guide";
 const materials = "/resources/rubber-vs-urethane-dumbbells-commercial-gyms";
@@ -84,7 +85,7 @@ test("Batch 1 sitemap dates and the existing Olympic entity's reciprocal hreflan
   for (const path of batchPaths) {
     const entry = entries.get(path);
     assert.ok(entry?.lastModified, path);
-    assert.equal(new Date(entry.lastModified).toISOString().slice(0, 10), updated, path);
+    assert.equal(new Date(entry.lastModified).toISOString().slice(0, 10), path.startsWith("/resources/") ? guideUpdated : updated, path);
   }
   assert.ok(entries.has(materials));
   const cluster = buildLanguageCluster("olympic-vs-standard-guide", contentRepository, siteUrl);
@@ -98,7 +99,7 @@ test("Batch 1 sitemap dates and the existing Olympic entity's reciprocal hreflan
   }
   const metadata = await resourceRoute.generateMetadata({ params: Promise.resolve({ slug: olympic.split("/").at(-1)! }) });
   assert.deepEqual(metadata.alternates?.languages, cluster);
-  assert.equal(contentRepository.resolvePublishedPath("en", incoterms)?.version.updatedAt, updated);
+  assert.equal(contentRepository.resolvePublishedPath("en", incoterms)?.version.updatedAt, guideUpdated);
 });
 
 test("Batch 1 pages render approved metadata, dates, FAQ schema and internal links", async (context) => {
@@ -123,7 +124,7 @@ test("Batch 1 pages render approved metadata, dates, FAQ schema and internal lin
     assert.ok(questions.length > 0, path);
     assert.deepEqual(faq?.mainEntity.map((item: { name: string }) => item.name), questions, path);
     for (const item of faq.mainEntity) assert.ok(item.acceptedAnswer.text, path);
-    assert.match(html, /<strong>Last updated:<\/strong> 1 December 2026 \(Asia\/Shanghai\)/, path);
+    assert.match(html, oem ? /<strong>Last updated:<\/strong> 1 December 2026 \(Asia\/Shanghai\)/ : /<strong>Last updated:<\/strong> 2 January 2027 \(Asia\/Shanghai\)/, path);
     for (const href of internalLinks(source)) {
       assert.ok(html.includes(`href="${href.replaceAll("&", "&amp;")}"`), `${path}: ${href}`);
     }
@@ -135,7 +136,7 @@ test("Batch 1 pages render approved metadata, dates, FAQ schema and internal lin
       assert.doesNotMatch(html, /\[[^\]]+\]\(\/|\*\*[^*]+\*\*/, path);
     } else {
       const article = schemas.find((schema) => schema["@type"] === "BlogPosting");
-      assert.equal(article?.dateModified, updated, path);
+      assert.equal(article?.dateModified, guideUpdated, path);
       assert.equal(article.datePublished.slice(0, 10), path === incoterms ? "2026-11-21" : updated, path);
     }
   }

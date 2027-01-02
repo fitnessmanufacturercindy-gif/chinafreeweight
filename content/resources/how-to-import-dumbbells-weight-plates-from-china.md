@@ -6,14 +6,20 @@ primary_keyword: "import dumbbells from China"
 secondary_keywords: "import weight plates from China, HS 9506.91 gym equipment, China free weight import duties"
 search_intent: "B2B buyers planning a first or repeat container of dumbbells or weight plates from China"
 published_at: "2026-12-01"
-updated_at: "2026-12-01"
+updated_at: "2027-01-02"
 ---
 
 # How to Import Dumbbells and Weight Plates from China: A B2B Buyer's Guide to HS Codes, Duties, Documents and Inspection
 
-**Last updated:** 1 December 2026 (Asia/Shanghai). Duty rates in the snapshot below were checked on 28 November 2026 and change often; verify them with a customs broker before you order.
+**Last updated:** 2 January 2027 (Asia/Shanghai). Duty rates in the snapshot below were checked on 28 November 2026 and change often; verify them with a customs broker before you order.
 
-**Short answer:** Import dumbbells and weight plates from China in eight steps: specify and sample, agree an Incoterm and payment terms, inspect before paying the balance, ship by sea, and clear customs under HS 9506.91 with a broker. PowerBaseFit quotations are most often issued under FOB or EXW. Check duty on the order date: on 2026-11-28 the US rate on China-origin 9506.91 goods was 24.6%.
+To import weight plates and dumbbells from China, define the specification, evaluate the factory and approve a sample. Then agree on contract and trade terms, arrange production and pre-shipment inspection, and ship the goods. Finally, clear customs and arrange delivery, checking current duties with a customs broker.
+
+| Stage | Buyer action | Record |
+|---|---|---|
+| Prepare | Specify products, evaluate the factory and approve a sample | RFQ and sample approval |
+| Contract and produce | Agree trade terms, MOQ and packaging; follow with inspection | Purchase order and inspection report |
+| Ship and clear | Arrange freight, customs clearance and delivery | Commercial invoice, packing list and bill of lading |
 
 Duty is the part that changes fastest, so recheck it before you place each order. This guide is written for wholesalers, equipment dealers, commercial gyms and private-label brands buying in container quantities. It is a map of the whole process. Where one of our existing guides already covers a step in depth, we link to it instead of repeating it.
 
@@ -185,6 +191,10 @@ By sea, in full containers where possible. Free weights are very heavy for their
 ### Could US tariffs on Chinese dumbbells change soon?
 
 Yes. On 2026-11-25 USTR proposed additional Section 301 tariffs of up to 20% on many Chinese goods; they are not in effect and comments are due 2027-01-05. Lock the Incoterm, price validity and who bears tariff changes in the purchase order, and re-check rates when you ship.
+
+### Which documents should an importer prepare for a weight plate shipment?
+
+Prepare the commercial invoice, packing list and bill of lading supplied for the shipment. Ask your customs broker which additional documents the destination country requires before the goods are shipped.
 
 ## Ready to import free weights from China?
 
