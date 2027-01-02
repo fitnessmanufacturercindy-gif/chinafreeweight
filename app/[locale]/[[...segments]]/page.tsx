@@ -4,7 +4,7 @@ import { catalogWhatsAppMessage, localizedWhatsAppLabels, localizedWhatsAppMessa
 import { sitemapPageUrl } from "../../../lib/seo/sitemap-eligibility";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import LocalizedPageTemplate from "../../components/i18n/LocalizedPageTemplate";
+import LocalizedPageTemplate, { OrderedArticle } from "../../components/i18n/LocalizedPageTemplate";
 import IndonesianMirrorPage from "../../components/i18n/IndonesianMirrorPage";
 import { getLocaleByInternalLocale, getLocaleByRouteLocale } from "../../../i18n/locale-registry";
 import { contentRepository } from "../../../lib/content/repository";
@@ -70,7 +70,7 @@ export default async function LocalizedPage({ params }: LocalizedPageProps) {
         productName={isProduct ? version.h1 : undefined}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      {content.version.locale === "id" || content.version.locale === "pl" || content.version.locale === "nl" ? <IndonesianMirrorPage content={content} /> : <LocalizedPageTemplate content={content} />}
+      {version.schemaData.extra?.orderedArticle ? <OrderedArticle content={content} /> : content.version.locale === "id" || content.version.locale === "pl" || content.version.locale === "nl" ? <IndonesianMirrorPage content={content} /> : <LocalizedPageTemplate content={content} />}
     </>
   );
 }

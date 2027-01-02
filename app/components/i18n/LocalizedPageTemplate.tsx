@@ -62,6 +62,35 @@ function articleImage(
   );
 }
 
+export function OrderedArticle({ content: { entity, version } }: { content: PublishedContent }) {
+  return (
+    <main className="localized-page">
+      <article>
+        <nav className="localized-breadcrumbs">
+          {version.schemaData.breadcrumbs?.map((item, index) => <span key={item.path}>{index ? " / " : ""}<a href={item.path}>{item.name}</a></span>)}
+        </nav>
+        <header className="localized-hero">
+          <h1>{version.h1}</h1>
+          <p>{version.author?.name}</p>
+          <div className="localized-hero-actions"><LanguageSwitcher contentId={entity.id} currentLocale={version.locale} /></div>
+        </header>
+        <div className="localized-content">
+          {version.body.map(({ id, heading, data }) => (
+            <Fragment key={id}>
+              {heading && <h2>{heading}</h2>}
+              {typeof data?.markdown === "string" && renderLocalizedMarkdown(data.markdown, version.publicPath)}
+              {typeof data?.image === "number" && articleImage(version.images[data.image], "localized-inline-image", data.image === 0)}
+              {data?.component === "faq" && version.faq.map(item => (
+                <div key={item.id}><h3>{item.question}</h3>{renderLocalizedMarkdown(item.answer, version.publicPath)}</div>
+              ))}
+            </Fragment>
+          ))}
+        </div>
+      </article>
+    </main>
+  );
+}
+
 export default function LocalizedPageTemplate({ content }: { content: PublishedContent }) {
   const { entity, version } = content;
   const override = getBumperOverride(entity.versions.en?.publicPath, version.locale);

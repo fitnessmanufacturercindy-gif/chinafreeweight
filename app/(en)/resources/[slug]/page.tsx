@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: post.seoTitle,
     description: post.metaDescription,
     keywords: [post.primaryKeyword, ...post.secondaryKeywords],
-    authors: [{ name: "PowerBaseFit Technical Team", url: "/factory" }],
+    authors: [{ name: post.author ?? "PowerBaseFit Technical Team", url: "/factory" }],
     ...getEnglishPageMetadata(`/resources/${post.slug}`),
     openGraph: {
       type: "article",
@@ -317,7 +317,7 @@ function articleSchemas(post: ResourcePost, faqs: Faq[]) {
       image: [`${siteUrl}${post.coverImage}`, ...post.articleImages.map((image) => `${siteUrl}${image.src}`)],
       datePublished: post.publishedAt,
       dateModified: post.updatedAt,
-      author: { "@type": "Organization", name: "PowerBaseFit Technical Team", url: `${siteUrl}/factory` },
+      author: { "@type": "Organization", name: post.author ?? "PowerBaseFit Technical Team", url: `${siteUrl}/factory` },
       publisher: {
         "@type": "Organization",
         name: siteName,
@@ -391,17 +391,17 @@ export default async function ResourceArticlePage({ params }: PageProps) {
             <span>Updated {post.updatedAt}</span>
           </div>
         </div>
-        <figure className="article-hero-media">
+        {!post.inlineCover && <figure className="article-hero-media">
           <picture>
             {coverAvif ? <source srcSet={coverAvif} type="image/avif" sizes="(max-width: 900px) 100vw, 52vw" /> : null}
             <img src={post.coverImage} alt={post.coverAlt} width={post.coverWidth} height={post.coverHeight} fetchPriority="high" decoding="async" sizes="(max-width: 900px) 100vw, 52vw" />
           </picture>
-        </figure>
+        </figure>}
       </section>
 
       <CatalogLinks locale="en" article={`/resources/${slug}`} />
       <div className="article-layout">
-        <article className="article-content">{renderMarkdown(post.content, post.articleImages, `/resources/${post.slug}`,
+        <article className="article-content">{renderMarkdown(post.content, post.inlineCover ? [post.inlineCover, ...post.articleImages] : post.articleImages, `/resources/${post.slug}`,
           <BlogRelatedLinks key="mapped-related-links" exclude={inlineGuides} locale="en" englishPath={`/resources/${slug}`} />
         )}</article>
 
