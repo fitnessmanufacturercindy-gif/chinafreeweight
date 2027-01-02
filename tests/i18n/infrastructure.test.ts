@@ -39,6 +39,7 @@ function hasPrimaryNode(graph: SchemaNode[], primary: string, language: string):
   return graph.some((node) => node["@type"] === primary && node.inLanguage === language);
 }
 const timestamp = "2026-07-14T00:00:00.000Z";
+const seaFreightGuideId = "weight-plate-dumbbell-palletizing-sea-freight-loading-guide";
 const privateLabelGuideId = "private-label-free-weights-oem-brand-launch-guide";
 const originalMediaGuideIds = new Set([
   "fixed-vs-adjustable-dumbbells-commercial-guide",
@@ -112,11 +113,12 @@ const originalMediaGuideIds = new Set([
   "wholesale-free-weight-payment-terms-guide",
   "oem-free-weight-lot-batch-traceability-guide",
   privateLabelGuideId,
+  seaFreightGuideId,
   "case-custom-logo-fitness-chain-strength-equipment"
 ]);
 const usesOriginalMediaSet = (entityId: string) => originalMediaGuideIds.has(entityId);
 const expectedOriginalImageCount = (entityId: string) =>
-  entityId === privateLabelGuideId ? 4 :
+  [privateLabelGuideId, seaFreightGuideId].includes(entityId) ? 4 :
   ["cable-attachment-swivel-rotation-inspection-guide", "cast-iron-weight-plate-manufacturing-guide", "weight-plate-edge-rim-handling-guide"].includes(entityId) ? 1 : ["dumbbell-head-handle-construction-guide", "kg-lb-free-weight-ordering-guide", "fixed-vs-adjustable-dumbbells-commercial-guide", "olympic-barbell-finish-coating-guide", "olympic-plate-hole-barbell-sleeve-fit-guide", "commercial-barbell-knurling-specification-guide", "bumper-plate-thickness-sleeve-capacity-guide", "olympic-barbell-straightness-sleeve-runout-guide", "bumper-plate-bounce-shore-hardness-test-guide", "cable-attachment-load-rating-inspection-guide", "fixed-dumbbell-handle-specification-guide", "weight-plate-outside-diameter-profile-guide", "rubber-coating-adhesion-dumbbell-plate-guide", "olympic-barbell-tensile-yield-strength-guide", "cable-attachment-handle-grip-specification-guide", "bumper-plate-hub-insert-retention-guide", "olympic-barbell-sleeve-retention-end-cap-guide", "olympic-barbell-collar-buying-inspection-guide", "olympic-barbell-bearing-bushing-sleeve-rotation-guide", "weight-plate-grip-openings-handling-guide", "triceps-rope-attachment-buying-inspection-guide", "lat-pulldown-bar-buying-inspection-guide", "olympic-barbell-whip-stiffness-guide", "cast-iron-weight-plate-finish-coating-guide", "olympic-barbell-smooth-grooved-sleeve-guide", "custom-color-free-weights-approval-guide", "olympic-barbell-mass-weight-tolerance-guide", "olympic-weight-plate-flatness-warp-inspection-guide", "change-plates-fractional-plates-buying-guide", "commercial-dumbbell-rack-compatibility-guide", "olympic-barbell-shaft-diameter-guide", "low-odor-rubber-free-weights-guide", "weight-plate-markings-readability-durability-guide", "hex-dumbbell-head-alignment-anti-roll-inspection-guide"].includes(entityId) ? 3 : 5;
 const expandedGuideIds = new Set([
   "olympic-vs-standard-guide",
@@ -131,7 +133,7 @@ const expandedGuideIds = new Set([
   "export-packaging-free-weights",
   "oem-free-weight-supplier-quality-agreement-guide"
 ]);
-const expectedGuideFaqCount = (entityId: string) => expandedGuideIds.has(entityId) ? 6 : ["bumper-plate-thickness-sleeve-capacity-guide", "olympic-barbell-straightness-sleeve-runout-guide", "bumper-plate-bounce-shore-hardness-test-guide", "cable-attachment-load-rating-inspection-guide", "fixed-dumbbell-handle-specification-guide", "rubber-coating-adhesion-dumbbell-plate-guide", "olympic-barbell-tensile-yield-strength-guide", "cable-attachment-handle-grip-specification-guide", "bumper-plate-hub-insert-retention-guide", "olympic-barbell-sleeve-retention-end-cap-guide", "olympic-barbell-whip-stiffness-guide", "cast-iron-weight-plate-finish-coating-guide", "olympic-barbell-smooth-grooved-sleeve-guide", "custom-color-free-weights-approval-guide", "olympic-barbell-mass-weight-tolerance-guide", "olympic-weight-plate-flatness-warp-inspection-guide", "change-plates-fractional-plates-buying-guide", "commercial-dumbbell-rack-compatibility-guide", "olympic-barbell-shaft-diameter-guide", "low-odor-rubber-free-weights-guide", "weight-plate-markings-readability-durability-guide", "hex-dumbbell-head-alignment-anti-roll-inspection-guide"].includes(entityId) ? 7 : ["dumbbell-head-handle-construction-guide", "kg-lb-free-weight-ordering-guide", "weight-plate-outside-diameter-profile-guide", privateLabelGuideId].includes(entityId) ? 6 : entityId === "bulk-oem-steel-dumbbells-guide" ? 10 : ["cable-attachment-compatibility-oem-guide", "weight-plate-tolerance-bulk-order-guide", "commercial-olympic-barbell-buying-guide", "fixed-vs-adjustable-dumbbells-commercial-guide", "olympic-barbell-finish-coating-guide", "olympic-plate-hole-barbell-sleeve-fit-guide", "commercial-barbell-knurling-specification-guide"].includes(entityId) ? 8 : 5;
+const expectedGuideFaqCount = (entityId: string) => expandedGuideIds.has(entityId) ? 6 : ["bumper-plate-thickness-sleeve-capacity-guide", "olympic-barbell-straightness-sleeve-runout-guide", "bumper-plate-bounce-shore-hardness-test-guide", "cable-attachment-load-rating-inspection-guide", "fixed-dumbbell-handle-specification-guide", "rubber-coating-adhesion-dumbbell-plate-guide", "olympic-barbell-tensile-yield-strength-guide", "cable-attachment-handle-grip-specification-guide", "bumper-plate-hub-insert-retention-guide", "olympic-barbell-sleeve-retention-end-cap-guide", "olympic-barbell-whip-stiffness-guide", "cast-iron-weight-plate-finish-coating-guide", "olympic-barbell-smooth-grooved-sleeve-guide", "custom-color-free-weights-approval-guide", "olympic-barbell-mass-weight-tolerance-guide", "olympic-weight-plate-flatness-warp-inspection-guide", "change-plates-fractional-plates-buying-guide", "commercial-dumbbell-rack-compatibility-guide", "olympic-barbell-shaft-diameter-guide", "low-odor-rubber-free-weights-guide", "weight-plate-markings-readability-durability-guide", "hex-dumbbell-head-alignment-anti-roll-inspection-guide"].includes(entityId) ? 7 : ["dumbbell-head-handle-construction-guide", "kg-lb-free-weight-ordering-guide", "weight-plate-outside-diameter-profile-guide", privateLabelGuideId, seaFreightGuideId].includes(entityId) ? 6 : entityId === "bulk-oem-steel-dumbbells-guide" ? 10 : ["cable-attachment-compatibility-oem-guide", "weight-plate-tolerance-bulk-order-guide", "commercial-olympic-barbell-buying-guide", "fixed-vs-adjustable-dumbbells-commercial-guide", "olympic-barbell-finish-coating-guide", "olympic-plate-hole-barbell-sleeve-fit-guide", "commercial-barbell-knurling-specification-guide"].includes(entityId) ? 8 : 5;
 
 const expectedEditorialImageCount = (entityId: string) =>
   ["rubber-dumbbell-shore-hardness-guide", "rubber-dumbbell-surface-bloom-guide", "cable-attachment-chrome-plating-corrosion-guide", "custom-dumbbell-end-cap-logo-retention-guide", "olympic-barbell-export-packaging-guide", "olympic-barbell-maintenance-cleaning-guide", "urethane-dumbbell-surface-defects-guide", "neoprene-vinyl-dumbbell-wholesale-guide", "commercial-weight-plate-storage-planning-guide", "private-label-free-weight-gtin-packaging-guide", "free-weight-aql-defect-classification-guide", "free-weight-moq-mixed-sku-order-guide", "custom-free-weight-production-lead-time-guide", "fixed-vs-rotating-dumbbell-handle-guide", "cable-attachment-weld-quality-inspection-guide", "fixed-dumbbell-impact-validation-guide", "oem-free-weight-test-report-verification-guide", "custom-free-weight-tooling-ownership-guide", "free-weight-failed-inspection-corrective-action-guide", "wholesale-free-weight-warranty-claims-guide", "wholesale-free-weight-container-loading-guide", "oem-free-weight-supplier-quality-agreement-guide", "bumper-plate-cracks-edge-splits-inspection-guide", "private-label-cable-attachment-logo-branding-guide", "rubber-dumbbell-mold-line-flash-inspection-guide", "bumper-plate-hub-rust-corrosion-inspection-guide", "wholesale-free-weight-incoterms-import-guide", "wholesale-free-weight-payment-terms-guide", "oem-free-weight-lot-batch-traceability-guide"].includes(entityId) ? 1 : expectedOriginalImageCount(entityId);
@@ -209,20 +211,20 @@ test("published locale routing: all twelve launch languages are public", () => {
 });
 
 test("production manifest: only reviewed content in the public languages is published", () => {
-  assert.equal(contentRepository.listPublished({ locale: "pt-BR" }).length, 164);
-  assert.equal(contentRepository.listPublished({ locale: "es" }).length, 164);
-  assert.equal(contentRepository.listPublished({ locale: "de" }).length, 168);
-  assert.equal(contentRepository.listPublished({ locale: "fr" }).length, 163);
-  assert.equal(contentRepository.listPublished({ locale: "en" }).length, 171);
-  assert.equal(contentRepository.listPublished({ locale: "vi" }).length, 163);
-  assert.equal(contentRepository.listPublished({ locale: "sv" }).length, 163);
-  assert.equal(contentRepository.listPublished({ locale: "it" }).length, 163);
-  assert.equal(contentRepository.listPublished({ locale: "ar" }).length, 76);
-  assert.equal(contentRepository.listPublished({ locale: "ko" }).length, 156);
-  assert.equal(contentRepository.listPublished({ locale: "id" }).length, 161);
-  assert.equal(contentRepository.listPublished({ locale: "pl" }).length, 162);
-  assert.equal(contentRepository.listPublished({ locale: "nl" }).length, 161);
-  assert.equal(contentRepository.listPublished().length, 2035);
+  assert.equal(contentRepository.listPublished({ locale: "pt-BR" }).length, 165);
+  assert.equal(contentRepository.listPublished({ locale: "es" }).length, 165);
+  assert.equal(contentRepository.listPublished({ locale: "de" }).length, 169);
+  assert.equal(contentRepository.listPublished({ locale: "fr" }).length, 164);
+  assert.equal(contentRepository.listPublished({ locale: "en" }).length, 172);
+  assert.equal(contentRepository.listPublished({ locale: "vi" }).length, 164);
+  assert.equal(contentRepository.listPublished({ locale: "sv" }).length, 164);
+  assert.equal(contentRepository.listPublished({ locale: "it" }).length, 164);
+  assert.equal(contentRepository.listPublished({ locale: "ar" }).length, 77);
+  assert.equal(contentRepository.listPublished({ locale: "ko" }).length, 157);
+  assert.equal(contentRepository.listPublished({ locale: "id" }).length, 162);
+  assert.equal(contentRepository.listPublished({ locale: "pl" }).length, 163);
+  assert.equal(contentRepository.listPublished({ locale: "nl" }).length, 162);
+  assert.equal(contentRepository.listPublished().length, 2048);
   assert.equal(contentRepository.listPublished().some(({ version }) => !["en", "pt-BR", "es", "de", "fr", "vi", "sv", "it", "ar", "ko", "id", "pl", "nl"].includes(version.locale)), false);
 });
 
@@ -361,7 +363,7 @@ test("growth content: products and blogs meet useful Portuguese depth targets", 
   const blogWords = portuguese.filter(({ entity }) => entity.type === "blog").map(words);
   assert.equal(productWords.length, 53);
   assert.ok(productWords.every((count) => count >= 700 && count <= 1500), JSON.stringify(productWords));
-  assert.equal(blogWords.length, 98);
+  assert.equal(blogWords.length, 99);
   assert.ok(blogWords.every((count) => count >= 1200 && count <= 3600), JSON.stringify(blogWords));
 });
 
@@ -384,7 +386,7 @@ test("Spanish expansion: products and blogs meet localized depth targets", () =>
   const blogs = spanish.filter(({ entity }) => entity.type === "blog").map(words);
   assert.equal(products.length, 53);
   assert.ok(products.every((count) => count >= 700 && count <= 1500), JSON.stringify(products));
-  assert.equal(blogs.length, 98);
+  assert.equal(blogs.length, 99);
   assert.ok(blogs.every((count) => count >= 1200 && count <= 3600), JSON.stringify(blogs));
 });
 
@@ -700,20 +702,20 @@ test("multilingual sitemap retains all English routes and adds every published l
   const dutchUrls = urls.filter((url) => new URL(url).pathname === "/nl" || new URL(url).pathname.startsWith("/nl/"));
   const arabicUrls = urls.filter((url) => new URL(url).pathname === "/ar" || new URL(url).pathname.startsWith("/ar/"));
   const englishUrls = urls.filter((url) => !portugueseUrls.includes(url) && !spanishUrls.includes(url) && !germanUrls.includes(url) && !frenchUrls.includes(url) && !vietnameseUrls.includes(url) && !swedishUrls.includes(url) && !italianUrls.includes(url) && !arabicUrls.includes(url) && !koreanUrls.includes(url) && !indonesianUrls.includes(url) && !polishUrls.includes(url) && !dutchUrls.includes(url));
-  assert.equal(englishUrls.length, 181);
-  assert.equal(portugueseUrls.length, 164);
-  assert.equal(spanishUrls.length, 164);
-  assert.equal(germanUrls.length, 168);
-  assert.equal(frenchUrls.length, 163);
-  assert.equal(vietnameseUrls.length, 163);
-  assert.equal(swedishUrls.length, 163);
-  assert.equal(italianUrls.length, 163);
-  assert.equal(arabicUrls.length, 76);
-  assert.equal(koreanUrls.length, 156);
-  assert.equal(indonesianUrls.length, 161);
-  assert.equal(polishUrls.length, 162);
-  assert.equal(dutchUrls.length, 161);
-  assert.equal(new Set(urls).size, 2045);
+  assert.equal(englishUrls.length, 182);
+  assert.equal(portugueseUrls.length, 165);
+  assert.equal(spanishUrls.length, 165);
+  assert.equal(germanUrls.length, 169);
+  assert.equal(frenchUrls.length, 164);
+  assert.equal(vietnameseUrls.length, 164);
+  assert.equal(swedishUrls.length, 164);
+  assert.equal(italianUrls.length, 164);
+  assert.equal(arabicUrls.length, 77);
+  assert.equal(koreanUrls.length, 157);
+  assert.equal(indonesianUrls.length, 162);
+  assert.equal(polishUrls.length, 163);
+  assert.equal(dutchUrls.length, 162);
+  assert.equal(new Set(urls).size, 2058);
   assert.ok(urls.includes(configuredSiteUrl));
   assert.ok(urls.includes(`${configuredSiteUrl}/products/dumbbells`));
   assert.ok(urls.includes(`${configuredSiteUrl}/resources/how-to-choose-commercial-dumbbells`));
@@ -775,20 +777,20 @@ test("main sitemap contains all public URLs with the complete products hub clust
   const indonesian = entries.filter((entry) => /^\/id(?:\/|$)/.test(new URL(entry.url).pathname));
   const polish = entries.filter((entry) => /^\/pl(?:\/|$)/.test(new URL(entry.url).pathname));
   const dutch = entries.filter((entry) => /^\/nl(?:\/|$)/.test(new URL(entry.url).pathname));
-  assert.equal(english.length, 181);
-  assert.equal(portuguese.length, 164);
-  assert.equal(spanish.length, 164);
-  assert.equal(german.length, 168);
-  assert.equal(french.length, 163);
-  assert.equal(vietnamese.length, 163);
-  assert.equal(swedish.length, 163);
-  assert.equal(italian.length, 163);
-  assert.equal(arabic.length, 76);
-  assert.equal(korean.length, 156);
-  assert.equal(indonesian.length, 161);
-  assert.equal(polish.length, 162);
-  assert.equal(dutch.length, 161);
-  assert.equal(new Set(entries.map((entry) => entry.url)).size, 2045);
+  assert.equal(english.length, 182);
+  assert.equal(portuguese.length, 165);
+  assert.equal(spanish.length, 165);
+  assert.equal(german.length, 169);
+  assert.equal(french.length, 164);
+  assert.equal(vietnamese.length, 164);
+  assert.equal(swedish.length, 164);
+  assert.equal(italian.length, 164);
+  assert.equal(arabic.length, 77);
+  assert.equal(korean.length, 157);
+  assert.equal(indonesian.length, 162);
+  assert.equal(polish.length, 163);
+  assert.equal(dutch.length, 162);
+  assert.equal(new Set(entries.map((entry) => entry.url)).size, 2058);
   for (const path of ["/products", "/pt/produtos", "/es/productos", "/de/produkte", "/fr/produits", "/vi/san-pham", "/sv/produkter", "/it/prodotti", "/ko/products", "/id/produk", "/pl/produkty", "/nl/producten"]) {
     const entry = entries.find((item) => new URL(item.url).pathname === path);
     assert.deepEqual(entry?.alternates?.languages, {
@@ -831,7 +833,7 @@ test("Indonesian launch meets coverage, editorial, media, SEO and similarity gat
   const counts = new Map<string, number>();
   for (const { entity } of pages) counts.set(entity.type, (counts.get(entity.type) ?? 0) + 1);
   assert.deepEqual(Object.fromEntries([...counts].sort()), {
-    blog: 96,
+    blog: 97,
     blog_index: 1,
     case: 1,
     contact: 1,
@@ -843,13 +845,13 @@ test("Indonesian launch meets coverage, editorial, media, SEO and similarity gat
     product_category: 4,
     projects: 1
   });
-  assert.equal(new Set(pages.map(({ version }) => version.publicPath)).size, 161);
-  assert.equal(new Set(pages.map(({ version }) => version.title)).size, 161);
-  assert.equal(new Set(pages.map(({ version }) => version.h1)).size, 161);
+  assert.equal(new Set(pages.map(({ version }) => version.publicPath)).size, 162);
+  assert.equal(new Set(pages.map(({ version }) => version.title)).size, 162);
+  assert.equal(new Set(pages.map(({ version }) => version.h1)).size, 162);
   const editorialSignatures = pages.map(({ version }) => version.body.slice(0, 6).map((block) => `${block.heading ?? ""}|${(block.content ?? "").slice(0, 180)}`).join("||"));
-  assert.equal(new Set(editorialSignatures).size, 161, "every Indonesian page must have a distinct below-hero editorial lead");
+  assert.equal(new Set(editorialSignatures).size, 162, "every Indonesian page must have a distinct below-hero editorial lead");
   const headingSignatures = pages.map(({ version }) => version.body.slice(0, 8).map((block) => block.heading ?? "").join("||"));
-  assert.equal(new Set(headingSignatures).size, 161, "every Indonesian page must have a distinct visible section sequence");
+  assert.equal(new Set(headingSignatures).size, 162, "every Indonesian page must have a distinct visible section sequence");
 
   const visibleText = (version: LocalizedContentVersion) => [
     version.title,
@@ -944,7 +946,7 @@ test("Polish launch meets active-page coverage, content, English-asset and metad
   const counts = new Map<string, number>();
   for (const { entity } of pages) counts.set(entity.type, (counts.get(entity.type) ?? 0) + 1);
   assert.deepEqual(Object.fromEntries([...counts].sort()), {
-    blog: 96,
+    blog: 97,
     blog_index: 1,
     contact: 1,
     factory: 1,
@@ -955,10 +957,10 @@ test("Polish launch meets active-page coverage, content, English-asset and metad
     product_category: 4,
     projects: 1
   });
-  assert.equal(new Set(pages.map(({ version }) => version.publicPath)).size, 160);
-  assert.equal(new Set(pages.map(({ version }) => version.title)).size, 160);
-  assert.equal(new Set(pages.map(({ version }) => version.h1)).size, 160);
-  assert.equal(new Set(pages.map(({ version }) => version.body.slice(0, 8).map((block) => block.heading ?? "").join("||"))).size, 160, "distinct Polish section signatures");
+  assert.equal(new Set(pages.map(({ version }) => version.publicPath)).size, 161);
+  assert.equal(new Set(pages.map(({ version }) => version.title)).size, 161);
+  assert.equal(new Set(pages.map(({ version }) => version.h1)).size, 161);
+  assert.equal(new Set(pages.map(({ version }) => version.body.slice(0, 8).map((block) => block.heading ?? "").join("||"))).size, 161, "distinct Polish section signatures");
 
   const visibleText = (version: LocalizedContentVersion) => [
     version.title,
@@ -1022,7 +1024,7 @@ test("Dutch launch meets active-page coverage, localized content, source assets 
   const counts = new Map<string, number>();
   for (const { entity } of pages) counts.set(entity.type, (counts.get(entity.type) ?? 0) + 1);
   assert.deepEqual(Object.fromEntries([...counts].sort()), {
-    blog: 96,
+    blog: 97,
     blog_index: 1,
     case: 1,
     contact: 1,
@@ -1034,10 +1036,10 @@ test("Dutch launch meets active-page coverage, localized content, source assets 
     product_category: 4,
     projects: 1
   });
-  assert.equal(new Set(pages.map(({ version }) => version.publicPath)).size, 161);
-  assert.equal(new Set(pages.map(({ version }) => version.title)).size, 161);
-  assert.equal(new Set(pages.map(({ version }) => version.h1)).size, 161);
-  assert.equal(new Set(pages.map(({ version }) => version.body.slice(0, 8).map((block) => `${block.heading ?? ""}|${(block.content ?? "").slice(0, 80)}`).join("||"))).size, 161, "distinct Dutch section signatures");
+  assert.equal(new Set(pages.map(({ version }) => version.publicPath)).size, 162);
+  assert.equal(new Set(pages.map(({ version }) => version.title)).size, 162);
+  assert.equal(new Set(pages.map(({ version }) => version.h1)).size, 162);
+  assert.equal(new Set(pages.map(({ version }) => version.body.slice(0, 8).map((block) => `${block.heading ?? ""}|${(block.content ?? "").slice(0, 80)}`).join("||"))).size, 162, "distinct Dutch section signatures");
 
   const visibleText = (version: LocalizedContentVersion) => [
     version.title,
@@ -1133,9 +1135,9 @@ test("German launch: published pages pass depth, media, metadata, schema and lin
   const german = contentRepository.listPublished({ locale: "de" }).filter(({ entity }) => entity.type !== "case");
   const products = german.filter(({ entity }) => entity.type === "product");
   const guides = german.filter(({ entity }) => entity.type === "blog");
-  assert.equal(german.length, 166);
+  assert.equal(german.length, 167);
   assert.equal(products.length, 64);
-  assert.equal(guides.length, 91);
+  assert.equal(guides.length, 92);
 
   const values = (value: unknown): string[] => {
     if (typeof value === "string") return [value];
@@ -1214,9 +1216,9 @@ test("French launch: active published pages pass depth, media, metadata, schema 
   const french = contentRepository.listPublished({ locale: "fr" }).filter(({ entity }) => entity.type !== "case");
   const products = french.filter(({ entity }) => entity.type === "product");
   const guides = french.filter(({ entity }) => entity.type === "blog");
-  assert.equal(french.length, 161);
+  assert.equal(french.length, 162);
   assert.equal(products.length, 64);
-  assert.equal(guides.length, 86);
+  assert.equal(guides.length, 87);
 
   const values = (value: unknown): string[] => {
     if (typeof value === "string") return [value];
@@ -1295,9 +1297,9 @@ test("Vietnamese launch: active published pages pass depth, media, metadata, sch
   const vietnamese = contentRepository.listPublished({ locale: "vi" }).filter(({ entity }) => entity.type !== "case");
   const products = vietnamese.filter(({ entity }) => entity.type === "product");
   const guides = vietnamese.filter(({ entity }) => entity.type === "blog");
-  assert.equal(vietnamese.length, 161);
+  assert.equal(vietnamese.length, 162);
   assert.equal(products.length, 64);
-  assert.equal(guides.length, 86);
+  assert.equal(guides.length, 87);
 
   const values = (value: unknown): string[] => {
     if (typeof value === "string") return [value];
@@ -1376,9 +1378,9 @@ test("Swedish launch: active published pages pass depth, media, metadata, schema
   const swedish = contentRepository.listPublished({ locale: "sv" }).filter(({ entity }) => entity.type !== "case");
   const products = swedish.filter(({ entity }) => entity.type === "product");
   const guides = swedish.filter(({ entity }) => entity.type === "blog");
-  assert.equal(swedish.length, 161);
+  assert.equal(swedish.length, 162);
   assert.equal(products.length, 64);
-  assert.equal(guides.length, 86);
+  assert.equal(guides.length, 87);
 
   const values = (value: unknown): string[] => {
     if (typeof value === "string") return [value];
@@ -1457,9 +1459,9 @@ test("Italian launch: active published pages pass localization, depth, media, me
   const italian = contentRepository.listPublished({ locale: "it" }).filter(({ entity }) => entity.type !== "case");
   const products = italian.filter(({ entity }) => entity.type === "product");
   const guides = italian.filter(({ entity }) => entity.type === "blog");
-  assert.equal(italian.length, 161);
+  assert.equal(italian.length, 162);
   assert.equal(products.length, 64);
-  assert.equal(guides.length, 86);
+  assert.equal(guides.length, 87);
 
   const values = (value: unknown): string[] => {
     if (typeof value === "string") return [value];
@@ -1911,4 +1913,28 @@ test("structured data: no Product item without offers, review or aggregateRating
     checked += 1;
   }
   assert.ok(checked > 100);
+});
+
+test("sea freight guide publishes one complete article and FAQ per language", () => {
+  const guides = contentRepository.listPublished().filter(({ entity }) => entity.id === seaFreightGuideId);
+  assert.equal(guides.length, 13);
+  const entries = new Map(sitemap().map(entry => [entry.url, entry]));
+  const english = `${configuredSiteUrl}/resources/${seaFreightGuideId}`;
+  for (const guide of guides) {
+    const { version } = guide;
+    const url = sitemapPageUrl(version.publicPath, configuredSiteUrl);
+    const languages = entries.get(url)?.alternates?.languages;
+    assert.equal(languages?.["x-default"], english, version.publicPath);
+    assert.equal(Object.keys(languages ?? {}).length, 14);
+    assert.equal(version.canonicalData.mode, "self");
+    assert.deepEqual(version.body.filter(block => block.type === "gallery").map(block => block.data?.image), [0, 1, 2, 3]);
+    assert.equal(version.images.length, 4);
+    assert.ok(version.images.every(image => image.alt && image.caption && existsSync(join("public", image.src))));
+    assert.equal(version.body.filter(block => block.type === "specifications").length, 3);
+    const graph = buildLocalizedSchemaGraph(guide, configuredSiteUrl);
+    assert.ok(graph.some(node => node["@type"] === "BlogPosting"));
+    const faqs = graph.filter(node => node["@type"] === "FAQPage");
+    assert.equal(faqs.length, 1);
+    assert.ok(Array.isArray(faqs[0].mainEntity) && faqs[0].mainEntity.length === 6);
+  }
 });
